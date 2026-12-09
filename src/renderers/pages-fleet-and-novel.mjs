@@ -32,6 +32,7 @@ import { escapeHtml, renderCosmicShell } from './shell.mjs';
  *      rewriting legacy `/books/...` and `?track=...` URLs to modern clean routes.
  *   3. Converts `***bold-italic***`, `**bold**`, `*italic*`, and `` `inline code` ``
  *      using Regular Expression capture groups (`$1` inserts the matched text inside the stars/backticks).
+ *   4. Converts `<shout>` / `<caps>` into CSS-only capital spans (`.text-shout` / `.text-caps`).
  *
  * @param {string} raw - Unformatted inline Markdown string.
  * @returns {string} HTML string with inline formatting tags applied.
@@ -84,6 +85,13 @@ function formatInlineMarkdown(raw) {
   html = html.replace(/\*\*\*([^*]+)\*\*\*/g, '<strong><em>$1</em></strong>');
   html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   html = html.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+  // `<shout>` & `<caps>` screen-reader-friendly capitals. By this point `escapeHtml()` has
+  // turned the `<` and `>` around the tag names into the safe text codes `&lt;` and `&gt;`,
+  // so we look for those escaped forms. The words inside stay in normal sentence case;
+  // the `.text-shout` / `.text-caps` CSS rules in `cosmic.css` draw them as CAPITALS, while
+  // screen readers still read the normal words instead of spelling them out letter by letter.
+  html = html.replace(/&lt;shout&gt;([\s\S]*?)&lt;\/shout&gt;/gi, '<span class="text-shout">$1</span>');
+  html = html.replace(/&lt;caps&gt;([\s\S]*?)&lt;\/caps&gt;/gi, '<span class="text-caps">$1</span>');
   // Restore stashed escaped punctuation and inline code spans.
   html = html.replace(/\uE000ESC(\d+)\uE001/g, (_, idx) => escapedPunct[Number(idx)] ?? '');
   html = html.replace(/\uE000CODE(\d+)\uE001/g, (_, idx) => codeSpans[Number(idx)] ?? '');

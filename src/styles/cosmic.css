@@ -974,3 +974,24 @@ html[data-bs-theme="light"] .rs-network-bar {
 
 
 
+
+/* ==========================================================================
+ * Screen-Reader-Friendly Capitals for Novel Prose (`<shout>` & `<caps>`)
+ * ==========================================================================
+ * The novel text stays in normal sentence case ("No! Stop!"); `text-transform:
+ * uppercase` only changes how the letters LOOK ("NO! STOP!"), just like
+ * Bootstrap's `.text-uppercase`. Screen readers read the real words, so they never
+ * spell a shouted word out letter by letter or mistake it for an acronym.
+ *   - `.text-shout` = a character yelling: capitals plus extra weight.
+ *   - `.text-caps`  = signs, screens, and system alerts: capitals only.
+ * Matches `.text-shout` / `.text-caps` in the Book Reader's `03-typography.css`. */
+.text-shout {
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.text-caps {
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
