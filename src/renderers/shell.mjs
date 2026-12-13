@@ -70,6 +70,12 @@ export function renderCosmicShell({
   // Enforce strict SEO length budgets (<= 60 char title, <= 155 char description) and escape HTML entities.
   const safeTitle = escapeHtml(title.slice(0, 60));
   const safeDesc = escapeHtml(description.slice(0, 155));
+  const cleanOgPath = String(ogImage).split(/[?#]/)[0].toLowerCase();
+  const ogImageMime = cleanOgPath.endsWith('.png')
+    ? 'image/png'
+    : cleanOgPath.endsWith('.webp')
+      ? 'image/webp'
+      : 'image/jpeg';
   const isErrorPage = canonicalPath === '/404';
   const canonicalUrl = `https://stardust.raggiesoft.com${canonicalPath === '/' ? '' : canonicalPath}`;
 
@@ -130,6 +136,8 @@ export function renderCosmicShell({
     <meta property="og:title" content="${safeTitle}" />
     <meta property="og:description" content="${safeDesc}" />
     <meta property="og:image" content="${escapeHtml(ogImage)}" />
+    <meta property="og:image:secure_url" content="${escapeHtml(ogImage)}" />
+    <meta property="og:image:type" content="${ogImageMime}" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="${safeTitle}" />
