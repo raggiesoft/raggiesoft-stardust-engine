@@ -227,7 +227,7 @@ export function renderStardustHome(stardustAlbums) {
           <div>
             <h3>2. Discography &amp; Playlists (/discography)</h3>
             <p style="font-size: 0.9rem; color: var(--text-secondary);">
-              Explore all ${stardustAlbums.length} albums and curated playlists (<em>The Cosmic Tidal Lock Sound™</em> and <em>Before the Distance: The Story of John &amp; Erin</em>), with direct links to stream and download free <strong>CC BY-SA 4.0 128kbps MP3 archives</strong> on <a href="https://music.raggiesoft.com/the-stardust-engine">music.raggiesoft.com</a>.
+              Explore all ${stardustAlbums.length} albums and curated playlists (<em>The Cosmic Tidal Lock Sound™</em> and <em>Before the Distance: The Story of John &amp; Erin</em>), with direct links to stream in High Quality and download free <strong>CC BY-SA 4.0 MP3 archives</strong> on <a href="https://music.raggiesoft.com/the-stardust-engine">music.raggiesoft.com</a>.
             </p>
           </div>
           <div class="btn-row">
@@ -467,7 +467,7 @@ export function renderDiscographyPage(stardustAlbums) {
       <span class="eyebrow">Chronological Catalog (1987–2016) • CC BY-SA 4.0 Free Downloads</span>
       <h1 id="discog-heading">Complete Discography &amp; Curated Story Playlists</h1>
       <p class="lead">
-        All audio playback, synchronized lyrics, and free <strong>CC BY-SA 4.0 128kbps MP3 downloads</strong> (both full album downloads and individual songs) are hosted in <a href="https://music.raggiesoft.com/the-stardust-engine">The Listening Room</a>.
+        All High-Quality &amp; Data-Saver audio playback, synchronized lyrics, and free <strong>CC BY-SA 4.0 MP3 downloads</strong> (both full album downloads and individual songs) are hosted in <a href="https://music.raggiesoft.com/the-stardust-engine">The Listening Room</a>.
       </p>
       <div class="btn-row">
         <a href="https://music.raggiesoft.com/playlists/cosmic-tidal-lock-sound" class="btn btn-gold" target="_blank" rel="noopener noreferrer">
