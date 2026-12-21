@@ -565,7 +565,7 @@ export function renderNovelPage(narrativesRoot) {
             <span class="badge" style="margin-bottom: 0.35rem;">Volume 01 • 7 Chronological Books (1978–2018)</span>
             <h2 style="font-size: 1.2rem; margin: 0 0 0.35rem;">The Stardust Engine</h2>
             <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0 0 0.75rem;">
-              From 1978 Blacksburg (` + '`124 Draper Road`' + ` &amp; Aunt Martha's farmhouse on Progress Street NE) to the 1992 Beverly Hills Mansion &amp; <em>Friction</em> trial, 2016's <em>Live at the Crucible</em>, and 2018's <em>The Nine-Figure Refusal</em>.
+              From 1978 Blacksburg (` + '`Draper Road`' + ` &amp; Aunt Martha's farmhouse on Progress Street NE) to the 1992 Beverly Hills Mansion &amp; <em>Friction</em> trial, 2016's <em>Live at the Crucible</em>, and 2018's <em>The Nine-Figure Refusal</em>.
             </p>
             <div class="btn-row">
               <a href="https://books.raggiesoft.com/stardust-engine" class="btn btn-primary" target="_blank" rel="noopener noreferrer">📚 Open on Book Reader ↗</a>
