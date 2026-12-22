@@ -18,8 +18,10 @@
  *      to The Stardust Engine for `/dsp-verification` ISRC/UPC tables.
  *   3. `raggiesoft-narratives/books/{stardust-engine,erin}` — Markdown (`*.md`)
  *      scenes and `ovab.json` metadata compiled into the `/novel` Cosmic Reader.
- *   4. `src/data/ported-pages.json` — 64 deep biographical, fleet, CPI transit,
- *      and Nine-Figure Refusal forensic exhibit dossiers.
+ *   4. `src/data/ported-pages-{1,2}.json` (+ optional `ported-pages.json`) —
+ *      64 deep biographical, fleet, CPI transit, and Nine-Figure Refusal
+ *      forensic exhibit dossiers (sharded under 550 KB per file so IDE diff
+ *      buffers never truncate individual JSON files over 1 MB).
  *   5. `src/styles/cosmic.css` — Dual Exoplanet (Light) / Deep Space (Dark) stylesheet.
  *
  * Dual Static Output & CDN Mirroring:
@@ -355,15 +357,25 @@ function buildStardustSite() {
   const narrativesRoot = fs.existsSync(path.join(workspaceRoot, 'raggiesoft-novels'))
     ? path.join(workspaceRoot, 'raggiesoft-novels')
     : path.join(workspaceRoot, 'raggiesoft-narratives');
-  const portedPagesPath = path.join(projectRoot, 'src', 'data', 'ported-pages.json');
-
   const catalog = fs.existsSync(catalogPath)
     ? JSON.parse(fs.readFileSync(catalogPath, 'utf-8'))
     : [];
   const stardustAlbums = catalog.filter((a) => a.artistSlug === 'the-stardust-engine');
-  const portedPages = fs.existsSync(portedPagesPath)
-    ? JSON.parse(fs.readFileSync(portedPagesPath, 'utf-8'))
-    : [];
+
+  // Load all ported dossier shards (`ported-pages-1.json`, `ported-pages-2.json`,
+  // and any overflow entries in `ported-pages.json`). Sharding keeps each JSON
+  // file well under 1 MB so IDE diff-preview buffers never truncate long lines.
+  const portedShardNames = ['ported-pages-1.json', 'ported-pages-2.json', 'ported-pages.json'];
+  const portedPages = [];
+  for (const shardName of portedShardNames) {
+    const shardPath = path.join(projectRoot, 'src', 'data', shardName);
+    if (fs.existsSync(shardPath)) {
+      const parsedShard = JSON.parse(fs.readFileSync(shardPath, 'utf-8'));
+      if (Array.isArray(parsedShard)) {
+        portedPages.push(...parsedShard);
+      }
+    }
+  }
 
   const portedByRoute = new Map(portedPages.map((p) => [p.route, p]));
   const archiveIndexHtml = renderMasterArchiveDirectoryHtml(portedPages);
