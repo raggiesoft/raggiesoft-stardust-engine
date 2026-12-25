@@ -226,10 +226,10 @@ function renderMarkdownScene(md) {
 export function renderFleetPage() {
   const bodyHtml = `
     <section class="hero-card" aria-labelledby="fleet-heading">
-      <span class="eyebrow">Stardust Strategic Assets, LLC • Class A CDL Family Fleet</span>
+      <span class="eyebrow">Stardust Strategic Assets, LLC • Class A CDL &amp; In-House Mechanic Family Fleet</span>
       <h1 id="fleet-heading">The Rolling Sanctuary Fleet</h1>
       <p class="lead">
-        After the December 1990 I-81 black-ice tour bus crash left Ryan O'Connell paralyzed at T10, the family vowed that no outside contractor would ever control their safety or accessibility again. <strong>Tyler Wright, Evan Wright, and Holly O'Connell</strong> all earned their <strong>Class A Commercial Driver's Licenses (with Passenger and Airbrake endorsements)</strong> to personally pilot the band's custom barrier-free fleet.
+        Because <strong>Ryan O'Connell</strong> can no longer drive following his December 10, 1990 I-81 T10 spinal cord injury and <strong>Cassidy O'Connell</strong> has never been medically cleared to drive, 100% of driving for the household falls to the remaining three cousins. Vowing that no outside driver or unfamiliar roadside shop would ever hold their safety in a stranger's hands, <strong>Tyler Wright, Evan Wright, and Holly O'Connell</strong> all earned both their <strong>Class A Commercial Driver's Licenses (with Passenger and Airbrake endorsements)</strong> and <strong>ASE heavy-vehicle &amp; motorcoach mechanic certifications</strong>—personally driving, inspecting, and repairing every engine, airbrake system, and hydraulic wheelchair lift inside the Stardust Studios maintenance bay.
       </p>
     </section>
 
