@@ -54,6 +54,10 @@ import {
   renderEmancipationBoxSetPage,
   renderEmancipationDiscPages
 } from '../src/renderers/pages-emancipation-box-set.mjs';
+import {
+  renderLiveAtTheCruciblePage,
+  renderLiveAtTheCrucibleDiscPages
+} from '../src/renderers/pages-live-at-the-crucible.mjs';
 import { renderCosmicShell, escapeHtml } from '../src/renderers/shell.mjs';
 
 // Derive directory paths from ES Module `import.meta.url`:
@@ -500,6 +504,11 @@ function buildStardustSite() {
   for (const discPage of emancipationDiscPages) {
     writeStaticOutput(discPage.relFile, discPage.html);
   }
+  writeStaticOutput('live-at-the-crucible/index.html', renderLiveAtTheCruciblePage(stardustAlbums));
+  const crucibleDiscPages = renderLiveAtTheCrucibleDiscPages(stardustAlbums);
+  for (const discPage of crucibleDiscPages) {
+    writeStaticOutput(discPage.relFile, discPage.html);
+  }
   writeStaticOutput(
     'lore/index.html',
     renderDeepLorePage().replace('</main>', `${archiveIndexHtml}\n    </main>`)
@@ -635,6 +644,8 @@ function buildStardustSite() {
     '/discography',
     '/emancipation-box-set',
     ...emancipationDiscPages.map((d) => d.route),
+    '/live-at-the-crucible',
+    ...crucibleDiscPages.map((d) => d.route),
     '/lore',
     '/fleet',
     '/novel',

@@ -98,6 +98,7 @@ export function renderCosmicShell({
     { href: '/band', label: 'The Band' },
     { href: '/discography', label: 'Discography' },
     { href: '/emancipation-box-set', label: 'Box Set' },
+    { href: '/live-at-the-crucible', label: 'Crucible Live' },
     { href: '/lore', label: 'Lore' },
     { href: '/story', label: 'Story (64)' },
     { href: '/fleet', label: 'Fleet' },

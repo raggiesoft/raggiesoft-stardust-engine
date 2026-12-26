@@ -113,6 +113,9 @@ export function renderStardustHome(stardustAlbums) {
         <a href="/emancipation-box-set" class="btn btn-gold">
           📦 Explore the 7-Disc Emancipation Box Set Dossier →
         </a>
+        <a href="/live-at-the-crucible" class="btn btn-gold">
+          🏟️ Explore the 5-Disc Live at the Crucible Dossier →
+        </a>
         <a href="/novel" class="btn">
           📖 Read the Band Novel in the Cosmic Reader →
         </a>
@@ -468,7 +471,9 @@ export function renderDiscographyPage(stardustAlbums) {
                       ? `<a href="/emancipation-box-set/disc-6-without-the-leash" class="btn btn-gold">🗂️ Open Disc 6 Dossier →</a>`
                       : album.slug === '2012-live-in-minneapolis'
                         ? `<a href="/emancipation-box-set/disc-7-live-in-minneapolis" class="btn btn-gold">🗂️ Open Disc 7 Dossier →</a>`
-                        : ''
+                        : album.slug === '2016-live-at-the-crucible'
+                          ? `<a href="/live-at-the-crucible" class="btn btn-gold">🗂️ Open Complete 5-Disc Concert Dossier →</a>`
+                          : ''
             }
             ${
               album.freeArchiveUrl
@@ -536,6 +541,9 @@ export function renderDiscographyPage(stardustAlbums) {
       <div class="btn-row">
         <a href="/emancipation-box-set" class="btn btn-gold">
           📦 Explore From Plastic Sky to Emancipation (7-Disc Dossier) →
+        </a>
+        <a href="/live-at-the-crucible" class="btn btn-gold">
+          🏟️ Explore Live at the Crucible (5-Disc Concert Dossier) →
         </a>
         <a href="https://music.raggiesoft.com/playlists/cosmic-tidal-lock-sound" class="btn" target="_blank" rel="noopener noreferrer">
           🪐 Curated Playlist: The Cosmic Tidal Lock Sound™ ↗
