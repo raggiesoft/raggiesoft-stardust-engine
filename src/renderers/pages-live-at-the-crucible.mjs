@@ -7,7 +7,7 @@
  * What is this file?
  *   This ES Module compiles the complete public showcase website on
  *   `stardust.raggiesoft.com` for The Stardust Engine's career-spanning
- *   5-disc, 10-act, 59-song live concert recording, *Live at the Crucible*
+ *   5-disc, 10-act, 60-song live concert recording, *Live at the Crucible*
  *   (recorded Saturday, May 21, 2016 inside Commonwealth Polytechnic
  *   Institute's 65,000-seat stadium in Blacksburg, Virginia):
  *
@@ -15,9 +15,9 @@
  *      Master 5-disc live concert overview featuring a 100% flush-left
  *      interior sidebar (`left: 0`), the May 21, 2016 event clock (`4:00 PM`
  *      Tailgate, `5:00 PM` Gates, `6:00–8:05 PM` Half 1, `8:05–8:40 PM`
- *      35-Minute Sunset Halftime Intermission, `8:40–11:10 PM` Half 2), an
+ *      35-Minute Sunset Halftime Intermission, `8:40–11:18 PM` Half 2), an
  *      uncropped 5-disc sleeve gallery, 6 defining concert highlights, and
- *      all 59 songs grouped across Discs 1–5 with a Sunset Halftime divider
+ *      all 60 songs grouped across Discs 1–5 with a Sunset Halftime divider
  *      between Disc 2 and Disc 3!
  *   2. `renderLiveAtTheCrucibleDiscPages(stardustAlbums)`
  *      (`/live-at-the-crucible/disc-1-...` through `disc-5-...`):
@@ -249,7 +249,7 @@ const CRUCIBLE_DISC_METADATA = {
     slug: 'disc-5-saturday-night-lights-operation-anvil',
     shortTitle: 'Disc 5: Saturday Night Lights & Operation Anvil',
     shortLabel: 'Disc 5: Huckleberry & Anvil',
-    eraBadge: '10:35–11:12 PM • Acts IX & X (Grand Finale)',
+    eraBadge: '10:35–11:18 PM • Acts IX & X (Grand Finale)',
     accentClass: 'card-accent-gold',
     iconClass: 'ph-duotone ph-fire',
     headline:
@@ -262,9 +262,9 @@ const CRUCIBLE_DISC_METADATA = {
       'Cover artwork for Live at the Crucible: Operation Anvil (Disc 5) by The Stardust Engine — showing blazing fourth-quarter floodlights, sweeping rainbow LED wristbands, 300 Marching Forgers, and midnight fireworks over the Gothic arches',
     seoTitle: 'Disc 5: Operation Anvil | Live at the Crucible',
     seoDescription:
-      'Explore Disc 5 of Live at the Crucible (Operation Anvil, 10 tracks): Saturday Night Lights, Forger Nation\'s Huckleberry Trail takeover & 300-horn Electric Color!',
+      'Explore Disc 5 of Live at the Crucible (Operation Anvil, 11 tracks): Huckleberry Trail, 300-horn Electric Color & The Flight Path with Crimson Node!',
     summary:
-      'Throws all four Ironstone floodlight towers on at 100% fourth-quarter daylight for the concert debut of "Saturday Night Lights: The Crucible," "Progress Street," "Route 1: Midnight Headlights," and Forger Nation\'s spontaneous 65,000-voice takeover of "Neon on the Huckleberry Trail"—sprinting through "Neon Hearts," "My Anchor Holds," "Reignition," "Where the Stars Still Burn," and the pitch-black "Last Bus Home" false ending before all 300 CPI Marching Forgers silently retake the stage in the dark for Operation Anvil\'s 1:40 Stadium Rock reclamation of "Electric Color."',
+      'Throws all four Ironstone floodlight towers on at 100% fourth-quarter daylight for the concert debut of "Saturday Night Lights: The Crucible," "Progress Street," "Route 1: Midnight Headlights," and Forger Nation\'s spontaneous 65,000-voice takeover of "Neon on the Huckleberry Trail"—sprinting through "Neon Hearts," "My Anchor Holds," "Reignition," "Where the Stars Still Burn," and two unforgettable false endings ("Last Bus Home" into Operation Anvil\'s 300-horn Stadium Rock reclamation of "Electric Color") before welcoming Charlottesville labelmates Crimson Node onto stage alongside all 300 CPI Marching Forgers for the true 60th-song concert finale, "The Flight Path."',
     standaloneSlug: '2016-live-at-the-crucible-operation-anvil',
     standaloneLabel: 'Open Standalone "Operation Anvil" Live Album',
     companionBookUrl:
@@ -273,7 +273,7 @@ const CRUCIBLE_DISC_METADATA = {
     extendedEssay: [
       'At 10:35 PM, the instant "Worlds Apart" fades out on Disc 4, every massive floodlight bank high atop the east and west Ironstone towers blazes back on at one hundred percent fourth-quarter power. With sixty-five thousand fans holding four fingers high in the night air, Ryan and Cassidy keep a twelve-year promise by playing 2004\'s stadium jump-around anthem "Saturday Night Lights: The Crucible" live at a concert for the very first time—sprinting straight through "Progress Street: Where the Fire Began" and "Route 1: Midnight Headlights."',
       'Then Marcus Vance hands Ryan his twelve-string electric guitar, and without a single word of introduction, Ryan chimes the opening arpeggio of "Neon on the Huckleberry Trail." Primed two and a half hours earlier when they hijacked "Empty Arenas" before Halftime, sixty-five thousand Blacksburg neighbors, students, and alumni—from undergrads in The Anvil to eighty-year-old Class of 1956 alumnus Santa Walt Pendleton at the Section 104 railing—drown out the stage monitors completely, prompting Ryan\'s joyous shout ("Take it, Forger Nation! It\'s yours!") as brother and sister step back and let the valley carry the chorus.',
-      'Following "Neon Hearts," candlelight-gold "My Anchor Holds," "Reignition: Lights Up on Progress Street," and the sweeping horizon of "Where the Stars Still Burn," Ryan flips his amplifier toggle switch down on "Last Bus Home: Lights Out on Progress Street" and plunges the stadium into pitch black. Ninety seconds later—after all three hundred CPI Marching Forgers file silently back onto the darkened risers under their $300,000 tuition-escrow NDA ("Exercise 87-B")—the band and three hundred brass horns detonate seventy-seven seconds of unrecognizable 1980s Stadium Rock thunder before cutting to Tyler\'s lone kick drum at 1:40 for Cassidy to reclaim "Electric Color" in a thirty-tier rainbow wristband finale.'
+      'Following "Neon Hearts," candlelight-gold "My Anchor Holds," "Reignition: Lights Up on Progress Street," and the sweeping horizon of "Where the Stars Still Burn," Disc 5 stages two back-to-back false endings before the true curtain call. First, Ryan flips his amplifier toggle switch down on "Last Bus Home: Lights Out on Progress Street" (False Ending #1), plunging the stadium into pitch black while all three hundred CPI Marching Forgers file silently back onto the darkened risers under their $300,000 tuition-escrow NDA ("Exercise 87-B") to reclaim "Electric Color" in thirty-tier rainbow glory. And when Cassidy shouts "Goodnight!" at the end of "Electric Color" (False Ending #2), none of the three hundred Marching Forgers pack up their horns: fourteen years after five CPI Ironheads wore UP Navy Blue and Old Gold into Charlottesville\'s Chancellery to introduce Crimson Node right after "Electric Color," Crimson Node rolls out onto The Crucible stage wearing CPI Maroon and Burnt Orange cotton tees—fusing two drum kits, two wheelchair command rigs, and three hundred Marching Forgers on "The Flight Path" as Song #60.'
     ],
     sessionHighlights: [
       {
@@ -282,14 +282,14 @@ const CRUCIBLE_DISC_METADATA = {
         body: 'In out-of-state arenas, 99% of the crowd listened politely to a song about a six-mile paved bike path. Inside The Crucible, sixty-five thousand locals claim "Neon on the Huckleberry Trail" so loudly that Ryan and Cassidy step completely off their mics.'
       },
       {
-        badge: 'Tracks 5-06 to 5-09 • Candlelight, Fireworks & False Blackout',
-        title: '"My Anchor Holds," "Where the Stars Still Burn" & Lights Out',
-        body: 'From couples swaying under warm gold beams on "My Anchor Holds" to fireworks over "Reignition" and "Where the Stars Still Burn," Ryan\'s audible toggle-switch click at the end of "Last Bus Home" convinces thousands the four-and-a-half-hour show is over.'
+        badge: 'Tracks 5-09 & 5-10 • Two Back-to-Back False Endings',
+        title: '"Last Bus Home" Blackout Into 300-Horn "Electric Color"',
+        body: 'After Ryan\'s toggle-switch click on "Last Bus Home" (False Ending #1), three hundred Marching Forgers unleash 77 seconds of mystery 1980s rock-and-brass thunder until 1:40—when Cassidy reveals "Electric Color" and shouts "Goodnight!" (False Ending #2).'
       },
       {
-        badge: 'Track 5-10 • Operation Anvil ("Exercise 87-B")',
-        title: '77 Seconds of Mystery Brass & The 1:40 Reveal of "Electric Color"',
-        body: 'Rehearsed in total secrecy for eight weeks without the vocal melody on the sheet music, three hundred Marching Forgers and dual arena guitars unleash a brand-new 1980s rock overture until 1:40—when Cassidy sings "Woke up this morning, the world was gray" to the loudest roar in Blacksburg history.'
+        badge: 'Track 5-11 • The True Ending (Song #60 of 60)',
+        title: 'Crimson Node & 300 Marching Forgers on "The Flight Path"',
+        body: 'Returning the favor from May 2002 at The Chancellery, Charlottesville labelmates Crimson Node roll out in CPI Maroon and Burnt Orange cotton tees with dual drum kits and dual wheelchair rigs while all 300 Marching Forgers join in on "The Flight Path."'
       }
     ]
   }
@@ -363,7 +363,7 @@ function formatHoursMinutes(sec) {
 }
 
 /**
- * Groups all 59 tracks of *Live at the Crucible* (`2016-live-at-the-crucible`)
+ * Groups all 60 tracks of *Live at the Crucible* (`2016-live-at-the-crucible`)
  * into enriched `Disc 1..5` objects shared by both `/live-at-the-crucible` and
  * the 5 dedicated `/live-at-the-crucible/disc-X-...` subpages.
  *
@@ -786,7 +786,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
     {
       album: crucible,
       title: 'Live at the Crucible',
-      badge: 'Complete 5-Disc Live Album • 59 Songs',
+      badge: 'Complete 5-Disc Live Album • 60 Songs',
       accent: 'card-accent-gold',
       url: CRUCIBLE_LISTENING_URL,
       blurb:
@@ -831,11 +831,11 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
     {
       album: disc5Album,
       title: 'Live at the Crucible: Operation Anvil',
-      badge: 'Standalone Disc 5 Live Album • 10 Songs',
+      badge: 'Standalone Disc 5 Live Album • 11 Songs',
       accent: 'card-accent-gold',
       url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-operation-anvil',
       blurb:
-        '10:35 PM fourth-quarter floodlights & midnight fireworks: "Saturday Night Lights," Forger Nation\'s takeover of "Neon on the Huckleberry Trail," "Last Bus Home," and Operation Anvil\'s 300-horn "Electric Color" finale.'
+        '10:35 PM fourth-quarter floodlights & midnight fireworks: "Saturday Night Lights," Forger Nation\'s takeover of "Neon on the Huckleberry Trail," two false endings ("Last Bus Home" & 300-horn "Electric Color"), and the true finale welcoming Crimson Node and all 300 Marching Forgers on "The Flight Path."'
     },
     {
       album: forgersCall,
@@ -975,7 +975,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
           <span class="eyebrow">30th-Anniversary Hometown Tour Finale &bull; Saturday, May 21, 2016</span>
           <h1 id="crucible-hero-heading">Live at the Crucible</h1>
           <p style="margin: -0.4rem 0 0.9rem; font-size: 1.05rem; font-weight: 700; color: var(--accent-gold);">
-            5-Disc, 10-Act, 59-Song Live Concert Recording &bull; Blacksburg, Virginia
+            5-Disc, 10-Act, 60-Song Live Concert Recording &bull; Blacksburg, Virginia
           </p>
 
           <div class="badge-row">
@@ -1146,10 +1146,10 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
 
         <article class="card card-accent-gold">
           <div>
-            <div class="badge-row"><span class="badge">Disc 5 &bull; Huckleberry Trail &amp; Operation Anvil</span></div>
-            <h3>6. Fourth-Quarter Floodlights, <em>&ldquo;Huckleberry Trail&rdquo;</em> &amp; The 1:40 <em>&ldquo;Electric Color&rdquo;</em> Reveal</h3>
+            <div class="badge-row"><span class="badge">Disc 5 &bull; Two False Endings &amp; The True Ending</span></div>
+            <h3>6. Operation Anvil&rsquo;s <em>&ldquo;Electric Color&rdquo;</em> Into Crimson Node &amp; 300 Horns on <em>&ldquo;The Flight Path&rdquo;</em></h3>
             <p style="font-size: 0.91rem; color: var(--text-secondary); margin: 0;">
-              All four floodlight towers blaze to 100% power for <em>&ldquo;Saturday Night Lights,&rdquo;</em> <em>&ldquo;Progress Street,&rdquo;</em> <em>&ldquo;Route 1,&rdquo;</em> and Forger Nation&rsquo;s thunderous takeover of <em>&ldquo;Neon on the Huckleberry Trail&rdquo;</em> (<em>&ldquo;Take it, Forger Nation! It&rsquo;s yours!&rdquo;</em>). After the pitch-black false ending of <em>&ldquo;Last Bus Home: Lights Out on Progress Street,&rdquo;</em> all 300 Marching Forgers silently retake the stage in the dark to unleash seventy-seven seconds of unrecognizable 1980s rock-and-brass overture (<em>&ldquo;Exercise 87-B&rdquo;</em>) before cutting to Tyler&rsquo;s lone kick drum at 1:40 for Cassidy to reclaim <em>&ldquo;Electric Color.&rdquo;</em>
+              After Forger Nation&rsquo;s thunderous takeover of <em>&ldquo;Neon on the Huckleberry Trail,&rdquo;</em> Disc 5 delivers two back-to-back false endings: first the pitch-black blackout of <em>&ldquo;Last Bus Home,&rdquo;</em> then all 300 Marching Forgers retaking the stage in the dark for seventy-seven seconds of mystery 1980s rock-and-brass overture into the 1:40 reveal of <em>&ldquo;Electric Color.&rdquo;</em> And even after Cassidy shouts <em>&ldquo;Goodnight!&rdquo;</em>, none of the 300 Marching Forgers leave the risers—as Charlottesville labelmates <strong>Crimson Node</strong> roll out in CPI Maroon and Burnt Orange cotton tees with dual drum kits and dual wheelchair rigs to join all 300 Marching Forgers on Song #60, <em>&ldquo;The Flight Path.&rdquo;</em>
             </p>
           </div>
         </article>
@@ -1205,7 +1205,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
       </div>
     </section>
 
-    <!-- INTERACTIVE 5-DISC / 59-SONG COMPLETE CONCERT DOSSIER -->
+    <!-- INTERACTIVE 5-DISC / 60-SONG COMPLETE CONCERT DOSSIER -->
     <section id="complete-track-dossier" class="section-block" aria-labelledby="crucible-master-tracklist-heading">
       <div class="section-header">
         <span class="eyebrow">Complete Track-by-Track Concert Ledger &bull; Discs 1–5 (${tracks.length} Songs)</span>
@@ -1295,7 +1295,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
   return renderCosmicShell({
     title: 'Live at the Crucible | 5-Disc Live Concert Dossier',
     description:
-      'Complete 5-disc, 10-act, 59-song dossier for The Stardust Engine\'s May 21, 2016 Live at the Crucible concert album. Stream & read lyrics free!',
+      'Complete 5-disc, 10-act, 60-song dossier for The Stardust Engine\'s May 21, 2016 Live at the Crucible concert album. Stream & read lyrics free!',
     canonicalPath: '/live-at-the-crucible',
     ogImage: crucibleOgImage,
     sidebarHtml,
