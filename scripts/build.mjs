@@ -50,7 +50,10 @@ import {
   renderFleetPage,
   renderNovelPage
 } from '../src/renderers/pages-fleet-and-novel.mjs';
-import { renderEmancipationBoxSetPage } from '../src/renderers/pages-emancipation-box-set.mjs';
+import {
+  renderEmancipationBoxSetPage,
+  renderEmancipationDiscPages
+} from '../src/renderers/pages-emancipation-box-set.mjs';
 import { renderCosmicShell, escapeHtml } from '../src/renderers/shell.mjs';
 
 // Derive directory paths from ES Module `import.meta.url`:
@@ -493,6 +496,10 @@ function buildStardustSite() {
   writeStaticOutput('band/index.html', renderBandMembersPage());
   writeStaticOutput('discography/index.html', renderDiscographyPage(stardustAlbums));
   writeStaticOutput('emancipation-box-set/index.html', renderEmancipationBoxSetPage(stardustAlbums));
+  const emancipationDiscPages = renderEmancipationDiscPages(stardustAlbums);
+  for (const discPage of emancipationDiscPages) {
+    writeStaticOutput(discPage.relFile, discPage.html);
+  }
   writeStaticOutput(
     'lore/index.html',
     renderDeepLorePage().replace('</main>', `${archiveIndexHtml}\n    </main>`)
@@ -627,6 +634,7 @@ function buildStardustSite() {
     '/band',
     '/discography',
     '/emancipation-box-set',
+    ...emancipationDiscPages.map((d) => d.route),
     '/lore',
     '/fleet',
     '/novel',
