@@ -55,7 +55,7 @@ const DISC_DOSSIER_METADATA = {
     coverArtUrl:
       'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1987-electric-color/album-art.jpg',
     ogImageUrl:
-      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1987-electric-color/social-preview.jpg',
+      'https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-1-electric-color-og.jpg',
     coverAlt:
       'Cover artwork for Disc 1: Electric Color (Original Summer 1987 Studio Album) by The Stardust Engine',
     seoTitle: 'Disc 1: Electric Color (1987) | Emancipation Box Set',
@@ -102,7 +102,7 @@ const DISC_DOSSIER_METADATA = {
     coverArtUrl:
       'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1989-neon-hearts/album-art.jpg',
     ogImageUrl:
-      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1989-neon-hearts/social-preview.jpg',
+      'https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-2-neon-hearts-og.jpg',
     coverAlt:
       'Cover artwork for Disc 2: Neon Hearts (Original April 1989 Studio Album) by The Stardust Engine',
     seoTitle: 'Disc 2: Neon Hearts (1989) | Emancipation Box Set',
@@ -149,7 +149,7 @@ const DISC_DOSSIER_METADATA = {
     coverArtUrl:
       'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1990-live-in-chicago/album-art.jpg',
     ogImageUrl:
-      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1990-live-in-chicago/social-preview.jpg',
+      'https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-3-live-in-chicago-og.jpg',
     coverAlt:
       'Cover artwork for Disc 3: Live in Chicago (Original 1990 Concert Release) by The Stardust Engine',
     seoTitle: 'Disc 3: Live in Chicago (1990) | Emancipation Box Set',
@@ -331,7 +331,7 @@ const DISC_DOSSIER_METADATA = {
     coverArtUrl:
       'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-live-in-minneapolis/album-art.jpg',
     ogImageUrl:
-      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-live-in-minneapolis/social-preview.jpg',
+      'https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-7-live-in-minneapolis-og.jpg',
     coverAlt:
       'Cover artwork for Disc 7: Live in Minneapolis — showing Evan, Cassidy, Tyler, and Ryan performing onstage in eyeglasses and maroon Blacksburg sweatshirts at Northern Lakes Arena',
     seoTitle: 'Disc 7: Live in Minneapolis | Emancipation Box Set',
