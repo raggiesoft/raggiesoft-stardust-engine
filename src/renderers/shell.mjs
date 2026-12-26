@@ -56,6 +56,8 @@ export function escapeHtml(str) {
  * @param {string} [opts.canonicalPath='/'] - Route path starting with `/` (or `'/404'`).
  * @param {string} [opts.ogImage] - Full URL to a 1200x630 OpenGraph preview banner.
  * @param {boolean} [opts.noindex=false] - Emits `noindex, follow` on legacy overview/404 pages.
+ * @param {string} [opts.sidebarHtml=''] - Optional flush-left (`left: 0`) interior sidebar rail HTML.
+ * @param {string} [opts.mobileDrawerExtraHtml=''] - Optional extra mobile drawer `<li>` items when sidebar collapses.
  * @param {string} opts.bodyHtml - Inner `<main id="content">` HTML markup.
  * @returns {string} Complete HTML5 document string.
  */
@@ -65,6 +67,8 @@ export function renderCosmicShell({
   canonicalPath = '/',
   ogImage = 'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/social-preview.jpg',
   noindex = false,
+  sidebarHtml = '',
+  mobileDrawerExtraHtml = '',
   bodyHtml
 }) {
   // Enforce strict SEO length budgets (<= 60 char title, <= 155 char description) and escape HTML entities.
@@ -93,6 +97,7 @@ export function renderCosmicShell({
     { href: '/', label: 'Home' },
     { href: '/band', label: 'The Band' },
     { href: '/discography', label: 'Discography' },
+    { href: '/emancipation-box-set', label: 'Box Set' },
     { href: '/lore', label: 'Lore' },
     { href: '/story', label: 'Story (64)' },
     { href: '/fleet', label: 'Fleet' },
@@ -108,10 +113,28 @@ export function renderCosmicShell({
     })
     .join('\n            ');
 
+  // When `sidebarHtml` is supplied on an interior dossier route (such as `/emancipation-box-set`),
+  // pin `<aside class="rs-flush-sidebar">` 100% flush to the left viewport edge (`left: 0`)
+  // inside `.rs-interior-shell` directly beneath `<header class="site-header">`.
+  const mainShellHtml = sidebarHtml
+    ? `<div class="rs-interior-shell">
+      <aside class="rs-flush-sidebar" aria-label="Page section navigation">
+        ${sidebarHtml}
+      </aside>
+      <main id="content" class="rs-interior-main" tabindex="-1">
+        <div class="container">
+          ${bodyHtml}
+        </div>
+      </main>
+    </div>`
+    : `<main id="content" class="container" tabindex="-1">
+      ${bodyHtml}
+    </main>`;
+
   // Return the complete HTML5 document string (all JS comments kept above this template literal
   // so zero `//` text or commented HTML tags leak into the output webpage).
   return `<!doctype html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en-US" data-bs-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -244,7 +267,7 @@ export function renderCosmicShell({
     <link rel="stylesheet" href="https://assets.raggiesoft.com/common/vendor/bootstrap/bootstrap.min.css" />
     <link rel="stylesheet" href="https://assets.raggiesoft.com/fonts/phosphor/phosphor.min.css" />
     <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-logo.css" />
-    <link rel="stylesheet" href="/assets/cosmic.css?v=20261017e" />
+    <link rel="stylesheet" href="/assets/cosmic.css?v=20261226a" />
     <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261214b" />
     <!-- Google Analytics 4 (GA4) Telemetry Integration (G-P9RG9JVYB6) + Social Click-ID Attribution -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-P9RG9JVYB6"></script>
@@ -361,6 +384,7 @@ export function renderCosmicShell({
         <nav id="primary-navigation" class="primary-nav" aria-label="Primary Cosmic Navigation">
           <ul class="nav-links">
             ${navHtml}
+            ${mobileDrawerExtraHtml}
             <li>
               <a href="https://music.raggiesoft.com/the-stardust-engine" class="nav-cta" target="_blank" rel="noopener noreferrer">
                 🎧 Listen ↗
@@ -394,9 +418,7 @@ export function renderCosmicShell({
       </div>
     </header>
 
-    <main id="content" class="container" tabindex="-1">
-      ${bodyHtml}
-    </main>
+    ${mainShellHtml}
 
     <footer class="site-footer" role="contentinfo">
       <div class="container">
@@ -451,7 +473,7 @@ export function renderCosmicShell({
       </div>
     </footer>
 
-    <script src="/assets/cosmic-client.js?v=20261017e" defer></script>
+    <script src="/assets/cosmic-client.js?v=20261226a" defer></script>
     <script src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261216a" defer></script>
   </body>
 </html>`;

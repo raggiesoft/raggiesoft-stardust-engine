@@ -110,12 +110,57 @@ export function renderStardustHome(stardustAlbums) {
         <a href="https://music.raggiesoft.com/the-stardust-engine" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
           🎧 Stream All ${stardustAlbums.length} Releases (${totalTracks} Songs) in The Listening Room ↗
         </a>
-        <a href="/novel" class="btn btn-gold">
+        <a href="/emancipation-box-set" class="btn btn-gold">
+          📦 Explore the 7-Disc Emancipation Box Set Dossier →
+        </a>
+        <a href="/novel" class="btn">
           📖 Read the Band Novel in the Cosmic Reader →
         </a>
         <a href="https://books.raggiesoft.com/stardust-engine" class="btn btn-emerald" target="_blank" rel="noopener noreferrer">
           📚 Open Companion Novel on books.raggiesoft.com ↗
         </a>
+      </div>
+    </section>
+
+    <!-- 20TH-ANNIVERSARY BOX SET SHOWCASE: FROM PLASTIC SKY TO EMANCIPATION -->
+    <section class="section-block" aria-labelledby="emancipation-home-spotlight-heading">
+      <div class="section-header">
+        <span class="eyebrow">20th-Anniversary Archival Box Set &bull; 7 Discs &bull; 73 Songs</span>
+        <h2 id="emancipation-home-spotlight-heading">From Plastic Sky to Emancipation (1979–1992 Vault Collection)</h2>
+      </div>
+      <div class="card card-accent-gold" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; align-items: center;">
+        <div style="text-align: center;">
+          <a href="/emancipation-box-set">
+            <img
+              src="https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-from-plastic-sky-to-emancipation/album-art.jpg"
+              alt="Box set cover artwork for From Plastic Sky to Emancipation by The Stardust Engine"
+              style="width: 100%; max-width: 230px; border-radius: 0.8rem; border: 2px solid var(--accent-gold); box-shadow: 0 12px 30px rgba(0,0,0,0.45);"
+              loading="lazy"
+            />
+          </a>
+        </div>
+        <div>
+          <div class="badge-row" style="margin-bottom: 0.5rem;">
+            <span class="badge">September 19, 2012 Hiatus Release</span>
+            <span class="badge">7 Compact Discs &bull; 73 Songs</span>
+            <span class="badge">Includes Live in Minneapolis</span>
+          </div>
+          <h3 style="margin: 0 0 0.5rem; font-size: 1.35rem;">Every Draper Road Cassette, Restored Guitar Mix, Club Pressing &amp; The Minneapolis Vault Grail</h3>
+          <p style="font-size: 0.94rem; color: var(--text-secondary); margin: 0 0 0.85rem;">
+            Unsealed twenty years to the day after Holly O&rsquo;Connell reclaimed 100% of the band&rsquo;s masters from Apex Records, this towering seven-disc retrospective traces every step from fifteen-year-old Ryan and twelve-year-old Cassidy&rsquo;s 1979 upright-piano-and-acoustic-guitar drafts (with ten-year-old Holly pressing <em>Record</em>) through the uncensored 1987–1989 studio restorations, twelve-inch club and arena remixes, and the legendary October 17, 1989 Northern Lakes Arena soundboard master <strong><em>Live in Minneapolis</em></strong>.
+          </p>
+          <div class="btn-row">
+            <a href="https://music.raggiesoft.com/the-stardust-engine/2012-from-plastic-sky-to-emancipation" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              🎧 Listen Now at The Listening Room! ↗
+            </a>
+            <a href="/emancipation-box-set" class="btn btn-gold">
+              🗂️ Open Full 7-Disc Box Set Dossier →
+            </a>
+            <a href="https://music.raggiesoft.com/the-stardust-engine/2012-live-in-minneapolis" class="btn" target="_blank" rel="noopener noreferrer">
+              ⚡ Stream Live in Minneapolis ↗
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -413,27 +458,38 @@ export function renderDiscographyPage(stardustAlbums) {
               🎧 Stream &amp; Lyrics on music.raggiesoft.com ↗
             </a>
             ${
+              album.slug === '2012-from-plastic-sky-to-emancipation'
+                ? `<a href="/emancipation-box-set" class="btn btn-gold">🗂️ Open Complete 7-Disc Dossier →</a>`
+                : ''
+            }
+            ${
               album.freeArchiveUrl
-                ? `<a href="${escapeHtml(album.freeArchiveUrl)}" class="btn btn-emerald" download target="_blank" rel="noopener noreferrer">⬇ Free 128kbps MP3 (.zip)</a>`
+                ? `<a href="${escapeHtml(album.freeArchiveUrl)}" class="btn btn-emerald" download target="_blank" rel="noopener noreferrer">⬇ Free Album Download (.zip)</a>`
                 : ''
             }
           </div>
         </article>`;
   };
 
-  // Define the three discography sections matching `album.albumType` (`'studio'`, `'live'`, `'compilation'`).
+  // Define the four discography sections matching `album.albumType` (`'studio'`, `'live'`, `'box-set'`, `'compilation'`).
   const categoryDefs = [
     {
       id: 'studio',
       eyebrow: 'Studio Releases • 1987–2015',
-      title: '🎙️ Studio Albums & Singles',
-      description: 'Original studio albums, concept suites, and singles recorded across Blacksburg, The Fortress, and the Planetarium.'
+      title: '🎙️ Studio Albums, Deluxe Editions & Singles',
+      description: 'Original studio albums, 20th-Anniversary 2-Disc Deluxe Editions, concept suites, and singles recorded across Blacksburg, The Fortress, and the Planetarium.'
     },
     {
       id: 'live',
-      eyebrow: 'Concert Recordings • 1990–2017',
+      eyebrow: 'Concert Recordings • 1989–2017',
       title: '⚡ Live Concert Recordings',
-      description: 'Full-length live concert albums from Chicago, Charlottesville, Virginia Beach, Norfolk, The Crucible in Blacksburg, and the 2015–2016 Reignition World Tour indoor arena recordings (Reignition Live).'
+      description: 'Full-length live concert albums from Chicago, Minneapolis (Northern Lakes Arena), Charlottesville, Virginia Beach, Norfolk, The Crucible in Blacksburg, and the Reignition World Tour.'
+    },
+    {
+      id: 'box-set',
+      eyebrow: 'Multi-Disc Vault Retrospectives • 1979–2012',
+      title: '📦 Box Sets & Complete Era Collections',
+      description: 'Comprehensive multi-disc archival box sets gathering complete album eras, home worktapes, club mixes, uncensored restorations, and unsealed concert masters.'
     },
     {
       id: 'compilation',
@@ -470,7 +526,10 @@ export function renderDiscographyPage(stardustAlbums) {
         All High-Quality &amp; Data-Saver audio playback, synchronized lyrics, and free <strong>CC BY-SA 4.0 MP3 downloads</strong> (both full album downloads and individual songs) are hosted in <a href="https://music.raggiesoft.com/the-stardust-engine">The Listening Room</a>.
       </p>
       <div class="btn-row">
-        <a href="https://music.raggiesoft.com/playlists/cosmic-tidal-lock-sound" class="btn btn-gold" target="_blank" rel="noopener noreferrer">
+        <a href="/emancipation-box-set" class="btn btn-gold">
+          📦 Explore From Plastic Sky to Emancipation (7-Disc Dossier) →
+        </a>
+        <a href="https://music.raggiesoft.com/playlists/cosmic-tidal-lock-sound" class="btn" target="_blank" rel="noopener noreferrer">
           🪐 Curated Playlist: The Cosmic Tidal Lock Sound™ ↗
         </a>
         <a href="https://music.raggiesoft.com/playlists/john-and-erin" class="btn btn-primary" target="_blank" rel="noopener noreferrer">

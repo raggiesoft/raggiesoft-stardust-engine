@@ -995,3 +995,424 @@ html[data-bs-theme="light"] .rs-network-bar {
   text-transform: uppercase;
   letter-spacing: 0.03em;
 }
+
+/* ==========================================================================
+ * Flush-Left Interior Sidebar Shell (`left: 0`) & Emancipation Box Set Dossier
+ * ==========================================================================
+ * PLAIN-ENGLISH CSS LAYOUT EXPLANATION (100-LEVEL GUIDE):
+ *   Why `.rs-interior-shell` uses full-bleed Flexbox (`width: 100%`):
+ *     Instead of trapping `<aside>` inside a centered `max-width: 1240px` box,
+ *     `.rs-interior-shell` spans the entire browser width so `.rs-flush-sidebar`
+ *     sits 100% flush against the left edge of the viewport (`left: 0`) right
+ *     below the sticky single-row `<header class="site-header">`.
+ *   How Sticky Positioning works:
+ *     `position: sticky; top: 3.35rem; align-self: flex-start;` pins the sidebar
+ *     in view while the visitor scrolls through all 73 songs, while
+ *     `max-height: calc(100vh - 3.35rem); overflow-y: auto;` gives the sidebar
+ *     its own gentle scrollbar on short laptop screens.
+ *   Responsive Mobile Collapse (`<= 1080px`):
+ *     Hides `.rs-flush-sidebar` (`display: none`) and reveals `.mobile-disc-strip`
+ *     plus `.rs-mobile-boxset-jumps` inside the single-hamburger top drawer! */
+.rs-interior-shell {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  flex: 1;
+}
+
+.rs-flush-sidebar {
+  left: 0;
+  width: 280px;
+  flex-shrink: 0;
+  background-color: var(--bg-surface);
+  border-right: 1px solid var(--border-strong);
+  position: sticky;
+  top: 3.35rem;
+  align-self: flex-start;
+  height: calc(100vh - 3.35rem);
+  overflow-y: auto;
+  padding: 1.15rem 1rem 2rem;
+}
+
+.rs-interior-main {
+  flex: 1;
+  min-width: 0;
+  padding: 2rem 0 4rem;
+}
+
+.rs-sidebar-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.rs-sidebar-cta-box {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-left: 4px solid var(--accent-gold);
+  border-radius: 0.75rem;
+  padding: 0.85rem 0.9rem;
+}
+
+.rs-sidebar-kicker {
+  display: block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-gold);
+  margin-bottom: 0.2rem;
+}
+
+.rs-sidebar-title {
+  display: block;
+  font-size: 0.95rem;
+  line-height: 1.25;
+  color: var(--text-primary);
+  margin-bottom: 0.2rem;
+}
+
+.rs-sidebar-meta {
+  margin: 0 0 0.65rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.rs-sidebar-listen-btn {
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+  font-size: 0.8rem;
+  padding: 0.5rem 0.7rem;
+}
+
+.rs-sidebar-group-heading {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+  margin: 0.75rem 0 0.35rem;
+  padding: 0 0.4rem;
+}
+
+.rs-sidebar-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.2rem;
+}
+
+.rs-sidebar-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  padding: 0.42rem 0.55rem;
+  border-radius: 0.45rem;
+  font-size: 0.81rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-decoration: none;
+  border: 1px solid transparent;
+}
+
+.rs-sidebar-list a:hover,
+.rs-sidebar-list a:focus-visible {
+  background-color: var(--bg-elevated);
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+}
+
+.rs-sidebar-count {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.1rem 0.4rem;
+  border-radius: 999px;
+  background-color: var(--bg-elevated);
+  color: var(--text-muted);
+  border: 1px solid var(--border-subtle);
+}
+
+.rs-mobile-boxset-jumps {
+  display: none;
+}
+
+.mobile-disc-strip {
+  display: none;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+@media (max-width: 1080px) {
+  .rs-flush-sidebar {
+    display: none;
+  }
+  .mobile-disc-strip {
+    display: flex;
+  }
+  .rs-mobile-boxset-jumps {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    border-top: 1px solid var(--border-subtle);
+    border-bottom: 1px solid var(--border-subtle);
+    margin: 0.25rem 0;
+  }
+  .rs-mobile-boxset-label {
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--accent-gold);
+    margin-bottom: 0.4rem;
+  }
+  .rs-mobile-boxset-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .rs-mobile-disc-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.3rem 0.55rem;
+    border-radius: 0.4rem;
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border-strong);
+    color: var(--text-primary);
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+}
+
+/* Box Set Hero, Filter Bar, Disc Sections & 73 Track Dossier Rows */
+.boxset-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 310px) minmax(0, 1fr);
+  gap: 1.85rem;
+  align-items: start;
+}
+
+@media (max-width: 820px) {
+  .boxset-hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .boxset-hero-art-col {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+}
+
+.boxset-hero-cover {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 0.95rem;
+  border: 2px solid var(--accent-gold);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+  display: block;
+}
+
+.boxset-filter-bar {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 0.95rem;
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 1.75rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.boxset-disc-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.boxset-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.8rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-elevated);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.boxset-tab-btn.is-active,
+.boxset-tab-btn[aria-pressed="true"] {
+  background-color: var(--accent-cyan);
+  color: var(--bg-canvas);
+  border-color: transparent;
+}
+
+.boxset-search-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.boxset-search-label {
+  font-size: 0.83rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.boxset-search-input {
+  flex: 1 1 260px;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-size: 0.88rem;
+}
+
+.boxset-filter-status {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+}
+
+.boxset-disc-section {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 1.05rem;
+  padding: 1.5rem;
+  scroll-margin-top: 4.5rem;
+}
+
+.boxset-disc-header {
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 1.15rem;
+  margin-bottom: 1.15rem;
+}
+
+.boxset-track-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.boxset-track-row {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  padding: 0.95rem 1.1rem;
+  scroll-margin-top: 4.75rem;
+}
+
+.boxset-track-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.boxset-track-title-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  min-width: 0;
+  flex: 1 1 280px;
+}
+
+.boxset-track-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.85rem;
+  padding: 0.22rem 0.45rem;
+  border-radius: 0.4rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--accent-gold);
+  flex-shrink: 0;
+}
+
+.boxset-track-heading-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.boxset-track-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.boxset-track-title a {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.boxset-track-title a:hover,
+.boxset-track-title a:focus-visible {
+  color: var(--accent-cyan);
+  text-decoration: underline;
+}
+
+.boxset-version-badge {
+  border-color: var(--accent-cyan);
+  color: var(--accent-cyan);
+}
+
+.boxset-track-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+
+.boxset-track-duration {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.boxset-track-play-btn {
+  padding: 0.38rem 0.78rem;
+  font-size: 0.8rem;
+}
+
+.boxset-track-story {
+  margin: 0.65rem 0 0;
+  padding-top: 0.6rem;
+  border-top: 1px dashed var(--border-subtle);
+  font-size: 0.88rem;
+  line-height: 1.62;
+  color: var(--text-secondary);
+}
+
+.boxset-track-row[hidden],
+.boxset-disc-section[hidden] {
+  display: none !important;
+}

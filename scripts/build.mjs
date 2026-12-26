@@ -50,6 +50,7 @@ import {
   renderFleetPage,
   renderNovelPage
 } from '../src/renderers/pages-fleet-and-novel.mjs';
+import { renderEmancipationBoxSetPage } from '../src/renderers/pages-emancipation-box-set.mjs';
 import { renderCosmicShell, escapeHtml } from '../src/renderers/shell.mjs';
 
 // Derive directory paths from ES Module `import.meta.url`:
@@ -265,6 +266,83 @@ function buildCosmicClientJs() {
       updateMotionLabel();
     });
   }
+
+  // --- 5. EMANCIPATION BOX SET 73-SONG LIVE DISC & KEYWORD FILTER ---
+  // Progressive enhancement on /emancipation-box-set: filters [data-boxset-track]
+  // rows by disc tab and search input while announcing the live count to screen readers.
+  var discTabBtns = document.querySelectorAll('[data-boxset-disc-filter]');
+  var boxsetSearchInput = document.getElementById('boxset-track-search');
+  var boxsetStatusEl = document.getElementById('boxset-filter-status');
+  var boxsetTrackRows = document.querySelectorAll('[data-boxset-track]');
+  var boxsetDiscSections = document.querySelectorAll('[data-boxset-disc-section]');
+
+  if (boxsetTrackRows.length > 0 && (discTabBtns.length > 0 || boxsetSearchInput)) {
+    var activeBoxDisc = 'all';
+
+    function applyBoxSetFilter() {
+      var query = boxsetSearchInput ? String(boxsetSearchInput.value || '').trim().toLowerCase() : '';
+      var visibleSongs = 0;
+      var visibleDiscs = 0;
+
+      for (var dIdx = 0; dIdx < boxsetDiscSections.length; dIdx++) {
+        var discSec = boxsetDiscSections[dIdx];
+        var secDiscId = discSec.getAttribute('data-boxset-disc-section') || '';
+        var discAllowed = activeBoxDisc === 'all' || activeBoxDisc === secDiscId;
+        var rowsInDisc = discSec.querySelectorAll('[data-boxset-track]');
+        var matchesInThisDisc = 0;
+
+        for (var rIdx = 0; rIdx < rowsInDisc.length; rIdx++) {
+          var row = rowsInDisc[rIdx];
+          var hay = row.getAttribute('data-search') || '';
+          var rowMatch = discAllowed && (!query || hay.indexOf(query) !== -1);
+          if (rowMatch) {
+            row.removeAttribute('hidden');
+            matchesInThisDisc++;
+            visibleSongs++;
+          } else {
+            row.setAttribute('hidden', 'hidden');
+          }
+        }
+
+        if (matchesInThisDisc > 0) {
+          discSec.removeAttribute('hidden');
+          visibleDiscs++;
+        } else {
+          discSec.setAttribute('hidden', 'hidden');
+        }
+      }
+
+      if (boxsetStatusEl) {
+        boxsetStatusEl.textContent =
+          'Showing ' +
+          visibleSongs +
+          ' ' +
+          (visibleSongs === 1 ? 'song' : 'songs') +
+          ' across ' +
+          visibleDiscs +
+          ' ' +
+          (visibleDiscs === 1 ? 'disc' : 'discs');
+      }
+    }
+
+    for (var bIdx = 0; bIdx < discTabBtns.length; bIdx++) {
+      (function (btn) {
+        btn.addEventListener('click', function () {
+          activeBoxDisc = btn.getAttribute('data-boxset-disc-filter') || 'all';
+          for (var k = 0; k < discTabBtns.length; k++) {
+            var isChosen = discTabBtns[k] === btn;
+            discTabBtns[k].classList.toggle('is-active', isChosen);
+            discTabBtns[k].setAttribute('aria-pressed', isChosen ? 'true' : 'false');
+          }
+          applyBoxSetFilter();
+        });
+      })(discTabBtns[bIdx]);
+    }
+
+    if (boxsetSearchInput) {
+      boxsetSearchInput.addEventListener('input', applyBoxSetFilter);
+    }
+  }
 })();
 `;
 }
@@ -414,6 +492,7 @@ function buildStardustSite() {
   writeStaticOutput('index.html', renderStardustHome(stardustAlbums));
   writeStaticOutput('band/index.html', renderBandMembersPage());
   writeStaticOutput('discography/index.html', renderDiscographyPage(stardustAlbums));
+  writeStaticOutput('emancipation-box-set/index.html', renderEmancipationBoxSetPage(stardustAlbums));
   writeStaticOutput(
     'lore/index.html',
     renderDeepLorePage().replace('</main>', `${archiveIndexHtml}\n    </main>`)
@@ -547,6 +626,7 @@ function buildStardustSite() {
     '/',
     '/band',
     '/discography',
+    '/emancipation-box-set',
     '/lore',
     '/fleet',
     '/novel',
