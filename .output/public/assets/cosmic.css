@@ -1007,7 +1007,7 @@ html[data-bs-theme="light"] .rs-network-bar {
  *     below the sticky single-row `<header class="site-header">`.
  *   How Sticky Positioning works:
  *     `position: sticky; top: 3.35rem; align-self: flex-start;` pins the sidebar
- *     in view while the visitor scrolls through all 73 songs, while
+ *     in view while the visitor scrolls through all 72 songs, while
  *     `max-height: calc(100vh - 3.35rem); overflow-y: auto;` gives the sidebar
  *     its own gentle scrollbar on short laptop screens.
  *   Responsive Mobile Collapse (`<= 1080px`):
@@ -1201,7 +1201,7 @@ html[data-bs-theme="light"] .rs-network-bar {
   }
 }
 
-/* Box Set Hero, Filter Bar, Disc Sections & 73 Track Dossier Rows */
+/* Box Set Hero, Filter Bar, Disc Sections & 72 Track Dossier Rows */
 .boxset-hero-grid {
   display: grid;
   grid-template-columns: minmax(220px, 310px) minmax(0, 1fr);

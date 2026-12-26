@@ -125,7 +125,7 @@ export function renderStardustHome(stardustAlbums) {
     <!-- 20TH-ANNIVERSARY BOX SET SHOWCASE: FROM PLASTIC SKY TO EMANCIPATION -->
     <section class="section-block" aria-labelledby="emancipation-home-spotlight-heading">
       <div class="section-header">
-        <span class="eyebrow">20th-Anniversary Archival Box Set &bull; 7 Discs &bull; 73 Songs</span>
+        <span class="eyebrow">20th-Anniversary Archival Box Set &bull; 7 Discs &bull; 72 Songs</span>
         <h2 id="emancipation-home-spotlight-heading">From Plastic Sky to Emancipation (1979–1992 Vault Collection)</h2>
       </div>
       <div class="card card-accent-gold" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; align-items: center;">
@@ -142,7 +142,7 @@ export function renderStardustHome(stardustAlbums) {
         <div>
           <div class="badge-row" style="margin-bottom: 0.5rem;">
             <span class="badge">September 19, 2012 Hiatus Release</span>
-            <span class="badge">7 Compact Discs &bull; 73 Songs</span>
+            <span class="badge">7 Compact Discs &bull; 72 Songs</span>
             <span class="badge">Includes Live in Minneapolis</span>
           </div>
           <h3 style="margin: 0 0 0.5rem; font-size: 1.35rem;">Every Draper Road Cassette, Restored Guitar Mix, Club Pressing &amp; The Minneapolis Vault Grail</h3>
@@ -460,7 +460,15 @@ export function renderDiscographyPage(stardustAlbums) {
             ${
               album.slug === '2012-from-plastic-sky-to-emancipation'
                 ? `<a href="/emancipation-box-set" class="btn btn-gold">🗂️ Open Complete 7-Disc Dossier →</a>`
-                : ''
+                : album.slug === '2012-sunset-boulevard-neon'
+                  ? `<a href="/emancipation-box-set/disc-4-sunset-boulevard-neon" class="btn btn-gold">🗂️ Open Disc 4 Dossier →</a>`
+                  : album.slug === '2012-draper-and-progress-blueprints'
+                    ? `<a href="/emancipation-box-set/disc-5-draper-progress-blueprints" class="btn btn-gold">🗂️ Open Disc 5 Dossier →</a>`
+                    : album.slug === '2012-without-the-leash'
+                      ? `<a href="/emancipation-box-set/disc-6-without-the-leash" class="btn btn-gold">🗂️ Open Disc 6 Dossier →</a>`
+                      : album.slug === '2012-live-in-minneapolis'
+                        ? `<a href="/emancipation-box-set/disc-7-live-in-minneapolis" class="btn btn-gold">🗂️ Open Disc 7 Dossier →</a>`
+                        : ''
             }
             ${
               album.freeArchiveUrl

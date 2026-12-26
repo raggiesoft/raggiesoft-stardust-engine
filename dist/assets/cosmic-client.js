@@ -151,7 +151,7 @@
     });
   }
 
-  // --- 5. EMANCIPATION BOX SET 73-SONG LIVE DISC & KEYWORD FILTER ---
+  // --- 5. EMANCIPATION BOX SET 72-SONG LIVE DISC & KEYWORD FILTER ---
   // Progressive enhancement on /emancipation-box-set: filters [data-boxset-track]
   // rows by disc tab and search input while announcing the live count to screen readers.
   var discTabBtns = document.querySelectorAll('[data-boxset-disc-filter]');

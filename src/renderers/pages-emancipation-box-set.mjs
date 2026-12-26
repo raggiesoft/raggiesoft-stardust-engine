@@ -6,7 +6,7 @@
  * PLAIN-ENGLISH OVERVIEW (100-LEVEL JAVASCRIPT & STATIC HTML GUIDE):
  * What is this file?
  *   This ES Module compiles the complete public showcase website on
- *   `stardust.raggiesoft.com` for The Stardust Engine's 7-disc, 73-song
+ *   `stardust.raggiesoft.com` for The Stardust Engine's 7-disc, 72-song
  *   20th-Anniversary archival box set, *From Plastic Sky to Emancipation*,
  *   along with its three companion September 19, 2012 Burnout Hiatus releases
  *   (*Live in Minneapolis*, *Electric Color [Deluxe Edition]*, and
@@ -15,7 +15,7 @@
  *   1. `renderEmancipationBoxSetPage(stardustAlbums)` (`/emancipation-box-set`):
  *      Master 7-disc overview featuring the 100% flush-left interior sidebar
  *      (`left: 0`), the 4 simultaneous September 19, 2012 releases, a 7-disc
- *      cover-sleeve gallery, 6 historical vault pillars, and all 73 songs
+ *      cover-sleeve gallery, 6 historical vault pillars, and all 72 songs
  *      grouped by disc—with each disc's 1:1 album cover art placed on the
  *      right end of its disc header and linked directly to its own page!
  *   2. `renderEmancipationDiscPages(stardustAlbums)` (`/emancipation-box-set/disc-1`
@@ -77,7 +77,7 @@ const DISC_DOSSIER_METADATA = {
       {
         badge: 'Track 1-01 • Six Weeks at #2',
         title: 'Blocked From #1 by "La Rumba Loca"',
-        body: 'Even though the bouncy studio-mandated synth-pop arrangement of "Electric Color" had stripped away Ryan\'s co-lead vocals (compare Disc 5, Tracks 13–14), the cousins had worked tirelessly on it—and sitting around Aunt Martha\'s kitchen table watching a three-chord summer novelty craze ("La Rumba Loca") block their debut single from #1 for six straight weeks genuinely stung all five of them.'
+        body: 'Even though the bouncy studio-mandated synth-pop arrangement of "Electric Color" had stripped away Ryan\'s co-lead vocals (compare Disc 5, Tracks 12–13), the cousins had worked tirelessly on it—and sitting around Aunt Martha\'s kitchen table watching a three-chord summer novelty craze ("La Rumba Loca") block their debut single from #1 for six straight weeks genuinely stung all five of them.'
       },
       {
         badge: 'Tracks 1-10 & 1-11 • Studio A Censorship',
@@ -194,7 +194,7 @@ const DISC_DOSSIER_METADATA = {
     iconClass: 'ph-duotone ph-sliders',
     headline: 'Sunset Boulevard Neon — Singles, Radio Edits & Extended Mixes',
     coverArtUrl:
-      'https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-4-sunset-boulevard-neon.jpg',
+      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-sunset-boulevard-neon/album-art.jpg',
     ogImageUrl:
       'https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-4-sunset-boulevard-neon-og.jpg',
     coverAlt:
@@ -204,6 +204,8 @@ const DISC_DOSSIER_METADATA = {
       'Explore Disc 4 of From Plastic Sky to Emancipation: 1987–1989 12-inch club mixes, dance mixes, Cassidy\'s favorite Neon Dub, and confiscated radio edits!',
     summary:
       'Gathers Sunset Boulevard\'s twelve-inch nightclub pressings and seven-inch broadcast reels: the Cassidy-only Los Angeles club mix of "Electric Color," the roller-rink dance mix of "Dancing in the Neon," Apex\'s six-figure "Light Up the Night" radio single alongside Cassidy\'s favorite echoing B-side Neon Dub, the confiscated razor-spliced "Hollow Sound" promo reel, and late-October 1989\'s face-saving "Chain Reaction" Arena Mix.',
+    standaloneSlug: '2012-sunset-boulevard-neon',
+    standaloneLabel: 'Open Standalone Sunset Boulevard Neon Album',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-3-ignition-the-1-00-cross-license-the-apex-years-1986-1989/ignition-the-1-00-cross-license-the-apex-years-1986-1989',
     companionBookLabel: 'Read Book 1, Chapters 3–4: The 1987–1989 Single & Club Push',
@@ -239,29 +241,31 @@ const DISC_DOSSIER_METADATA = {
     iconClass: 'ph-duotone ph-piano-keys',
     headline: 'Draper Road & Progress Street Blueprints — Early Worktapes & Rejected Songs',
     coverArtUrl:
-      'https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-5-draper-and-progress-blueprints.jpg',
+      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-draper-and-progress-blueprints/album-art.jpg',
     ogImageUrl:
       'https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-5-draper-and-progress-blueprints-og.jpg',
     coverAlt:
       'Cover artwork for Disc 5: Draper & Progress Blueprints — showing Aunt Martha\'s walnut upright piano, Ryan\'s acoustic guitar, Holly\'s shoebox cassette recorder with the red Record key pressed, a coin-filled mason jar, starship blueprint, and hot chocolate',
     seoTitle: 'Disc 5: Draper & Progress Blueprints | Emancipation Box',
     seoDescription:
-      'Explore Disc 5 of From Plastic Sky to Emancipation: 18 early Draper Rd & Progress St worktapes recorded by Holly O\'Connell (1979–1989). Stream free!',
+      'Explore Disc 5 of From Plastic Sky to Emancipation: 17 early Draper Rd & Progress St worktapes recorded by Holly O\'Connell (1979–1989). Stream free!',
     summary:
       'Opens the family\'s home cassette archive—preserved across the early years on Draper Road and Progress Street NE because youngest sister Holly O\'Connell was officially in charge of recording every take of every song from age ten onward. Follows "The Stardust Engine" across seven evolutionary takes (Takes 1, 4, 9 for Mom and Dad, 10 for all four parents together, 12 for Evan and Tyler on the basement stairs, 13\'s first four-cousin jam, and 16\'s 1:15 AM rock breakthrough) straight into late-1986\'s Sunset Strip glam-rock misfire ("The Rejected Mix") and both brother-and-sister upright-piano duet takes of "Electric Color."',
+    standaloneSlug: '2012-draper-and-progress-blueprints',
+    standaloneLabel: 'Open Standalone Draper & Progress Blueprints Album',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-2-the-analog-years-the-sonic-signature-1979-1985/the-analog-years-the-sonic-signature-1979-1985',
     companionBookLabel: 'Read Book 1, Chapter 2: Draper Road, Holloway\'s & Take 16',
     extendedEssay: [
-      'Disc 5 is the emotional heart of From Plastic Sky to Emancipation. Every single song in The Stardust Engine\'s catalog begins behind closed doors in Stage 1 with Cassidy at the scarred walnut upright piano and Ryan on steel-string acoustic guitar—and every single tape across these eighteen tracks survived for one reason: from the rainy spring of 1979 on Draper Road (age ten) through the Progress Street NE basement and garage years (1985–1990), youngest sister Holly O\'Connell was officially in charge of recording every take of every song. Nobody touched the shoebox recorder or the four-track cassette keys unless Holly had set the microphone levels and hand-lettered the index card.',
+      'Disc 5 is the emotional heart of From Plastic Sky to Emancipation. Every single song in The Stardust Engine\'s catalog begins behind closed doors in Stage 1 with Cassidy at the scarred walnut upright piano and Ryan on steel-string acoustic guitar—and every single tape across these seventeen tracks survived for one reason: from the rainy spring of 1979 on Draper Road (age ten) through the Progress Street NE basement and garage years (1985–1990), youngest sister Holly O\'Connell was officially in charge of recording every take of every song. Nobody touched the shoebox recorder or the four-track cassette keys unless Holly had set the microphone levels and hand-lettered the index card.',
       'Because "The Stardust Engine" was the very first song Ryan and Cassidy ever wrote—and carried the longest six-year gap in band history before identical twin cousins Evan and Tyler Wright stepped in on bass and drums—Tracks 5-01 through 5-07 let you hear the band\'s namesake anthem grow up in real time: slow 78 BPM First Draft Take 1 after visiting Holloway\'s pawn shop; Take 4 sketching an early seed of Cassidy\'s Pride and Joy; full-speed Take 9 when parents Daniel and Sarah O\'Connell came home early and stood silently in the foyer in awe; Take 10 played minutes later once Aunt Martha and Uncle Jack Wright joined Mom and Dad in the parlor (putting all four parents in the room with zero cousins present, prompting Martha and Jack to insist Evan and Tyler hear it next!); August 1985\'s Sibling Showcase Take 12 locking in the rough-draft Pride and Joy on Ryan\'s acoustic guitar for the twins sitting on the basement stairs; First Cousins Jam Take 13 twenty minutes later; and December 12, 1985\'s 1:15 AM electric rock breakthrough on Take 16.',
-      'Placing Track 5-08 ("The Stardust Engine [The Rejected Mix]") immediately after Take 16 finally solves a five-year Lost Sounds fan mystery—revealing how a baffled 1986 West Hollywood Sunset Strip glam-rock engineer spliced out Cassidy\'s four-second chorus chime pocket as "dead air" over double-kick drums and thirty-five seconds of shred before Apex swung 180 degrees into plastic synth-pop. Rounding out Disc 5 are the withheld October 1986 garage tape of "Ignition," three rejected 1986 rock/John-and-Erin cuts, both brother-and-sister upright-piano vocal duet blueprints of "Electric Color" (before Los Angeles ordered "Cassidy only"), 1987\'s "Midnight Drivers (Basement Demo)," both February 1989 reels of "The Promise," and the tender Stage-1 sketch of "Neon Hearts."'
+      'Placing Track 5-08 ("The Stardust Engine [The Rejected Mix]") immediately after Take 16 finally solves a five-year Lost Sounds fan mystery—revealing how a baffled 1986 West Hollywood Sunset Strip glam-rock engineer spliced out Cassidy\'s four-second chorus chime pocket as "dead air" over double-kick drums and thirty-five seconds of shred before Apex swung 180 degrees into plastic synth-pop. Rounding out Disc 5 are three rejected 1986 rock and John-and-Erin cuts ("Radio Silence," "Sanctuary in the Storm," and "Not Her"—while the band\'s October 1986 CPI stadium entrance anthem remained deliberately unissued outside The Crucible until its 2016 30th-Anniversary homecoming), both brother-and-sister upright-piano vocal duet blueprints of "Electric Color" (before Los Angeles ordered "Cassidy only"), 1987\'s "Midnight Drivers (Basement Demo)," both February 1989 reels of "The Promise," and the tender Stage-1 sketch of "Neon Hearts."'
     ],
     sessionHighlights: [
       {
         badge: 'Holly\'s Early-Years Chain of Command • 1979–1990',
-        title: 'One Ten-Year-Old Archivist Guarding Every Take',
-        body: 'From the physical click of Holly\'s thumb stopping the Draper Road shoebox cassette player at the end of Takes 9 and 10 to Ryan calling "Holly, is the four-track rolling?" in the cold Progress Street garage on "Ignition (Demo Take 3)," Disc 5 exists because recording every take of every song was Holly\'s domain from day one.'
+        title: 'One Young Archivist Guarding Every Single Take',
+        body: 'From the physical click of ten-year-old Holly\'s thumb stopping the Draper Road shoebox cassette player at the end of Takes 9 and 10 to seventeen-year-old Holly rolling back-to-back four-track basement blueprints of "Electric Color" and "Midnight Drivers" on Progress Street, Disc 5 exists because recording every take of every song was Holly\'s domain from day one.'
       },
       {
         badge: 'Tracks 5-03, 5-04, 5-05 & 5-06 • Family Milestones',
@@ -269,7 +273,7 @@ const DISC_DOSSIER_METADATA = {
         body: 'Hear the exact chain reaction that formed the band: Mom and Dad discovering Ryan and Cassidy on Take 9 (and Dad laying a $10 overtime bill beside Holly\'s $141.85 keyboard jar), all four parents listening together on Take 10 so Aunt Martha and Uncle Jack send Evan and Tyler in, Take 12\'s showcase for the twins, and Take 13\'s very first four-cousin jam!'
       },
       {
-        badge: 'Tracks 5-08, 5-13 & 5-14 • Before Studio A Interfered',
+        badge: 'Tracks 5-08, 5-12 & 5-13 • Before Studio A Interfered',
         title: 'The Sunset Strip Glam Misfire & Brother-Sister "Electric Color"',
         body: 'Contrast 1986\'s Sunset Strip glam-rock test ("The Rejected Mix," which erased Cassidy\'s chorus pocket) with Takes 1 and 2 of "Electric Color" on Aunt Martha\'s walnut upright piano—proving their #2 hit began as a joyful brother-and-sister vocal duet before Vance Sterling cut Ryan\'s voice off the single.'
       }
@@ -284,7 +288,7 @@ const DISC_DOSSIER_METADATA = {
     iconClass: 'ph-duotone ph-guitar',
     headline: 'Without the Leash — Uncensored Mixes & The Emancipation Vault',
     coverArtUrl:
-      'https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-6-without-the-leash.jpg',
+      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-without-the-leash/album-art.jpg',
     ogImageUrl:
       'https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-6-without-the-leash-og.jpg',
     coverAlt:
@@ -294,6 +298,8 @@ const DISC_DOSSIER_METADATA = {
       'Explore Disc 6 of From Plastic Sky to Emancipation: uncensored 1987–1989 rock restorations, the shelved Band Club Mix, paired Empty Arenas & 1992 demos!',
     summary:
       'Un-mutes every guitar amplifier, drum kit, fierce Cassidy rock vocal, and sibling duet Sunset Boulevard banned: the band\'s beloved 3:17 rock ballad master of "Another Night," Cassidy\'s fiery 2:56 garage-rock lead on "Out of Time," the stadium-shaking "Same Old Song" and "Shadow Dancing" guitar restorations, the midnight "After the Show" full-band rehearsal, Ryan and Cassidy\'s shelved 4:23 "Electric Color" Band Club Mix, both halves of "Empty Arenas" back-to-back (1990 into 2004), and the September 1992 emancipation demos.',
+    standaloneSlug: '2012-without-the-leash',
+    standaloneLabel: 'Open Standalone Without the Leash Album',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-3-emancipation-the-warehouse-years-1991-1995/chapter-1-beverly-hills-the-friction-ambush-september-1992/part-2-shot-12-she-s-my-sister-the-september-18-walkout',
     companionBookLabel: 'Read Book 3: The Walkout & Master Reclamation Day',
@@ -376,7 +382,7 @@ const DISC_DOSSIER_METADATA = {
  */
 const FALLBACK_TRACK_STORIES = {
   '1-01-electric-color':
-    'The summer 1987 synth-pop breakthrough single that climbed to #2 nationwide—held out of the #1 spot for six consecutive weeks by the inescapable summer novelty hit "La Rumba Loca." Although originally written in Blacksburg as a brother-and-sister upright-piano duet (heard on Disc 5, Tracks 13–14), producer Vance Sterling vetoed Ryan\'s vocals in Los Angeles ("No—Cassidy only").',
+    'The summer 1987 synth-pop breakthrough single that climbed to #2 nationwide—held out of the #1 spot for six consecutive weeks by the inescapable summer novelty hit "La Rumba Loca." Although originally written in Blacksburg as a brother-and-sister upright-piano duet (heard on Disc 5, Tracks 12–13), producer Vance Sterling vetoed Ryan\'s vocals in Los Angeles ("No—Cassidy only").',
   '1-02-plastic-sky':
     'An early glimpse of Ryan and Cassidy smuggling double-edged lyrics past Sunset Boulevard: beneath shimmering 1987 analog arpeggios sits a quiet portrait of homesick Virginia students staring up at artificial Hollywood studio lights.',
   '1-03-my-anchor-holds':
@@ -435,11 +441,11 @@ const FALLBACK_TRACK_STORIES = {
     'Performed in urgent onstage sensory triage with Ryan standing spine-to-spine beside Cassidy\'s riser to ground her after Slot 4, trimming two lines of Verse 1 to beat the eight-o\'clock clock.',
   '3-07-electric-color-live-in-chicago':
     'Closes the compromised twenty-five-minute Chicago truck tape that Apex wrapped in a despised pastel newlywed cartoon cover in May 1990.',
-  '5-10-radio-silence':
+  '5-09-radio-silence':
     'Tracked onto cassette by Holly O\'Connell on Progress Street in 1986, this moody, driving synth-rock cut was turned down by Sunset Boulevard A&R for refusing to fit daytime teen-pop playlists.',
-  '5-16-the-promise-corporate-demo':
+  '5-15-the-promise-corporate-demo':
     'February 1989\'s "Reel One" from the aborted Cobalt Cola / Cydele gospel-pop scramble: five non-religious science and pre-law kids toeing the contractual line to avoid delivery default, complete with Ryan\'s squeaky-clean eight-bar direct-box solo.',
-  '5-17-the-promise-sabotage-demo':
+  '5-16-the-promise-sabotage-demo':
     'February 1989\'s legendary "Reel Two": asked for "a little more conviction out of the bridge," Ryan stepped on a hidden overdrive box, hit a flattened-fifth blues tritone, and unleashed sixty bars of roaring rock-and-roll guitar straight through Apex\'s choir arrangement until Vance Sterling cut the tape and locked his pedals in the office safe.',
   '6-07-empty-arenas-early-demo':
     'Quietly recorded by Holly O\'Connell onto the Progress Street cassette deck on acoustic guitar and upright piano in late 1990 when tour venues went dark—a fragile, haunted snapshot of wondering whether anyone would ever come hear them play again, answered immediately by Track 6-08 right after it.',
@@ -522,7 +528,7 @@ function formatHoursMinutes(sec) {
 }
 
 /**
- * Groups all 73 tracks of *From Plastic Sky to Emancipation* into enriched
+ * Groups all 72 tracks of *From Plastic Sky to Emancipation* into enriched
  * `Disc 1..7` objects shared by both the master overview and the 7 disc pages.
  *
  * @param {Array<any>} stardustAlbums
@@ -534,6 +540,9 @@ function buildBoxSetModel(stardustAlbums) {
   const minneapolis = findAlbum('2012-live-in-minneapolis');
   const ecDeluxe = findAlbum('2012-electric-color-deluxe-edition');
   const nhDeluxe = findAlbum('2012-neon-hearts-deluxe-edition');
+  const sunsetNeon = findAlbum('2012-sunset-boulevard-neon');
+  const draperBlueprints = findAlbum('2012-draper-and-progress-blueprints');
+  const withoutLeash = findAlbum('2012-without-the-leash');
 
   const tracks = Array.isArray(boxSet?.tracks) ? boxSet.tracks : [];
   const boxSetCoverUrl =
@@ -594,6 +603,9 @@ function buildBoxSetModel(stardustAlbums) {
     minneapolis,
     ecDeluxe,
     nhDeluxe,
+    sunsetNeon,
+    draperBlueprints,
+    withoutLeash,
     tracks,
     discs,
     totalBoxHumanRuntime,
@@ -712,7 +724,7 @@ function buildEmancipationNavigation({
         <ul class="rs-sidebar-list">
           <li><a href="#overview"><i class="ph ph-compass" aria-hidden="true"></i> Why Unsealed in 2012</a></li>
           <li><a href="#disc-pages-gallery"><i class="ph ph-squares-four" aria-hidden="true"></i> 7 Individual Disc Pages</a></li>
-          <li><a href="#companion-releases"><i class="ph ph-disc" aria-hidden="true"></i> All 4 Sept. 19 Releases</a></li>
+          <li><a href="#companion-releases"><i class="ph ph-disc" aria-hidden="true"></i> All 7 Sept. 19 Releases</a></li>
           <li><a href="#six-pillars"><i class="ph ph-scales" aria-hidden="true"></i> 6 Historical Vault Pillars</a></li>
           <li><a href="#complete-track-dossier"><i class="ph ph-magnifying-glass" aria-hidden="true"></i> Search All ${totalTrackCount} Songs</a></li>
         </ul>
@@ -853,6 +865,9 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
     minneapolis,
     ecDeluxe,
     nhDeluxe,
+    sunsetNeon,
+    draperBlueprints,
+    withoutLeash,
     tracks,
     discs,
     totalBoxHumanRuntime,
@@ -871,7 +886,7 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
     {
       album: boxSet,
       title: 'From Plastic Sky to Emancipation',
-      badge: '7-Disc Box Set • 73 Songs',
+      badge: '7-Disc Box Set • 72 Songs',
       accent: 'card-accent-gold',
       url: BOX_SET_LISTENING_URL,
       blurb:
@@ -880,20 +895,47 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
     {
       album: minneapolis,
       title: 'Live in Minneapolis',
-      badge: 'Standalone Live Album • 7 Songs (36:22)',
+      badge: 'Standalone Live Album (Disc 7) • 7 Songs',
       accent: 'card-accent-cyan',
       url: 'https://music.raggiesoft.com/the-stardust-engine/2012-live-in-minneapolis',
       blurb:
         'Issued simultaneously as its own standalone concert album with dedicated stage artwork: Gordy\'s untouched October 17, 1989 Northern Lakes Arena soundboard recording—the band\'s most famous FM radio bootleg for twenty-three years.'
     },
     {
+      album: sunsetNeon,
+      title: 'Sunset Boulevard Neon',
+      badge: 'Standalone Bonus Album (Disc 4) • 8 Songs',
+      accent: 'card-accent-violet',
+      url: 'https://music.raggiesoft.com/the-stardust-engine/2012-sunset-boulevard-neon',
+      blurb:
+        'Disc 4 issued as its own standalone album: 1987–1989 twelve-inch club and dance mixes, Cassidy\'s beloved B-side "Light Up the Night (Neon Dub Mix)," the confiscated "Hollow Sound" radio splice, and the six-minute "Chain Reaction" Arena Mix.'
+    },
+    {
+      album: draperBlueprints,
+      title: 'Draper & Progress Blueprints',
+      badge: 'Standalone Bonus Album (Disc 5) • 17 Songs',
+      accent: 'card-accent-gold',
+      url: 'https://music.raggiesoft.com/the-stardust-engine/2012-draper-and-progress-blueprints',
+      blurb:
+        'Disc 5 issued as its own standalone album: Holly O\'Connell\'s 1979–1989 home cassette archive, featuring seven evolutionary takes of "The Stardust Engine," 1986\'s Sunset Strip "Rejected Mix," brother-and-sister "Electric Color" blueprints, and "The Promise" reels.'
+    },
+    {
+      album: withoutLeash,
+      title: 'Without the Leash',
+      badge: 'Standalone Bonus Album (Disc 6) • 10 Songs',
+      accent: 'card-accent-emerald',
+      url: 'https://music.raggiesoft.com/the-stardust-engine/2012-without-the-leash',
+      blurb:
+        'Disc 6 issued as its own standalone album: every uncensored 1987–1989 rock restoration ("Another Night," Cassidy\'s fierce "Out of Time," "Same Old Song," "Shadow Dancing," "After the Show"), the Band Club Mix, paired "Empty Arenas," and 1992 demos.'
+    },
+    {
       album: ecDeluxe,
       title: 'Electric Color (Deluxe Edition)',
-      badge: '2-Disc Deluxe Edition • 36 Songs',
-      accent: 'card-accent-emerald',
+      badge: '2-Disc Deluxe Edition • 35 Songs',
+      accent: 'card-accent-cyan',
       url: 'https://music.raggiesoft.com/the-stardust-engine/2012-electric-color-deluxe-edition',
       blurb:
-        'Pairs the original thirteen-song 1987 debut album on Disc 1 with twenty-three bonus recordings on Disc 2—leading off with "Another Night (Restored Guitar Mix)," Cassidy\'s fierce "Out of Time," both club mixes, and all seven early takes of "The Stardust Engine."'
+        'Pairs the original thirteen-song 1987 debut album on Disc 1 with twenty-two bonus recordings on Disc 2—leading off with "Another Night (Restored Guitar Mix)," Cassidy\'s fierce "Out of Time," both club mixes, and all seven early takes of "The Stardust Engine."'
     },
     {
       album: nhDeluxe,
@@ -1033,7 +1075,7 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
             On <strong>September 19, 1992</strong>—twenty-four hours after walking out of a downtown Los Angeles warehouse shoot—twenty-three-year-old manager and law clerk <strong>Holly O&rsquo;Connell</strong> and entertainment attorney <strong>David Gideon</strong> walked out of court owning 100% of <strong>The Stardust Engine&rsquo;s</strong> master reels, publishing, trademarks, and Sunset Boulevard vault canisters.
           </p>
           <p style="font-size: 0.95rem; color: var(--text-secondary); margin: 0 0 1.25rem; max-width: 76ch;">
-            Twenty years later to the day—on <strong>Wednesday, September 19, 2012</strong>, resting quietly at home in Blacksburg seven years into their decade-long <strong>Burnout Hiatus (2005–2014)</strong> with zero pressure to tour or record new songs—Ryan, Cassidy, Holly, Evan, and Tyler unsealed every steel canister on that 1992 freight pallet alongside Holly&rsquo;s childhood cassette archive to let all seventy-three recordings tell the truth for themselves.
+            Twenty years later to the day—on <strong>Wednesday, September 19, 2012</strong>, resting quietly at home in Blacksburg seven years into their decade-long <strong>Burnout Hiatus (2005–2014)</strong> with zero pressure to tour or record new songs—Ryan, Cassidy, Holly, Evan, and Tyler unsealed every steel canister on that 1992 freight pallet alongside Holly&rsquo;s childhood cassette archive to let all seventy-two recordings tell the truth for themselves.
           </p>
 
           <div class="btn-row">
@@ -1128,13 +1170,13 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
       </div>
     </section>
 
-    <!-- ALL FOUR SEPTEMBER 19, 2012 EMANCIPATION DAY RELEASES -->
+    <!-- ALL SEVEN SEPTEMBER 19, 2012 EMANCIPATION DAY RELEASES -->
     <section id="companion-releases" class="section-block" aria-labelledby="quartet-heading">
       <div class="section-header">
-        <span class="eyebrow">Four Simultaneous Hiatus Releases &bull; Switch Seamless Editions in The Listening Room</span>
-        <h2 id="quartet-heading">The September 19, 2012 Emancipation Quartet</h2>
+        <span class="eyebrow">Seven Simultaneous Hiatus Releases &bull; Stream Each Bonus Disc Standalone in The Listening Room</span>
+        <h2 id="quartet-heading">The Complete September 19, 2012 Emancipation Suite</h2>
         <p style="margin: 0; color: var(--text-secondary);">
-          Alongside the flagship 7-disc box set, Engine Room Records issued three standalone companion editions on the exact same morning—and you can bounce effortlessly between original albums, Deluxe Editions, and the Box Set using <strong>Other Versions</strong> inside The Listening Room.
+          Alongside the flagship 7-disc box set, Engine Room Records issued every archival bonus volume—<em>Sunset Boulevard Neon</em>, <em>Draper &amp; Progress Blueprints</em>, <em>Without the Leash</em>, and <em>Live in Minneapolis</em>—plus both 2-Disc Deluxe Editions as standalone albums so listeners can stream or collect each disc on its own and bounce effortlessly between editions using <strong>Other Versions</strong> inside The Listening Room.
         </p>
       </div>
 
@@ -1340,7 +1382,7 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
   return renderCosmicShell({
     title: 'From Plastic Sky to Emancipation | 7-Disc Box Set Dossier',
     description:
-      'Complete 7-disc, 73-song dossier for The Stardust Engine\'s From Plastic Sky to Emancipation box set. Stream free now in The Listening Room!',
+      'Complete 7-disc, 72-song dossier for The Stardust Engine\'s From Plastic Sky to Emancipation box set. Stream free now in The Listening Room!',
     canonicalPath: '/emancipation-box-set',
     ogImage: boxSetOgImage,
     sidebarHtml,
