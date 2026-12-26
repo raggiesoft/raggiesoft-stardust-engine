@@ -61,18 +61,20 @@ const CRUCIBLE_DISC_METADATA = {
     accentClass: 'card-accent-gold',
     iconClass: 'ph-duotone ph-lightning',
     headline:
-      'Disc 1 — Terrestrial Velocity: The Alma Mater Opening, Without the Leash & The Architect\'s Shield',
-    coverArtUrl: DEFAULT_CRUCIBLE_COVER_URL,
-    ogImageUrl: DEFAULT_CRUCIBLE_OG_URL,
+      'Disc 1 — Live at the Crucible: The Anvil Strike (Acts I & II)',
+    coverArtUrl:
+      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-the-anvil-strike/album-art.jpg',
+    ogImageUrl:
+      'https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-1-alma-mater-without-the-leash-og.jpg',
     coverAlt:
-      'Cover artwork for Live at the Crucible Disc 1: Terrestrial Velocity (The Alma Mater Opening & Without the Leash) by The Stardust Engine',
-    seoTitle: 'Disc 1: Alma Mater & Without the Leash | Crucible Live',
+      'Cover artwork for Live at the Crucible: The Anvil Strike (Disc 1) by The Stardust Engine — showing 6:00 PM golden-hour Blue Ridge sunlight, twin maroon-and-orange stage pyrotechnics, and 300 CPI Marching Forgers behind the band',
+    seoTitle: 'Disc 1: The Anvil Strike | Live at the Crucible',
     seoDescription:
-      'Explore Disc 1 of Live at the Crucible (14 live tracks): 300 CPI Marching Forgers, Without the Leash rock restorations & a 3-song tribute to Holly!',
+      'Explore Disc 1 of Live at the Crucible (The Anvil Strike, 14 tracks): 300 CPI Marching Forgers, Without the Leash restorations & The Holly Trilogy!',
     summary:
       'Kicks off at 6:00 PM in warm Blacksburg sunlight as all 300 uniformed members of the CPI Marching Forgers join Ryan, Cassidy, Evan, and Tyler for "Ignition: The Forger\'s Call," "CPI Tech Triumph," and 300 brass horns answering Cassidy\'s chorus call on "The Stardust Engine"—before unleashing the uncensored Without the Leash rock restorations ("Same Old Song," Cassidy\'s fierce "Out of Time" straight into "Not Your Doll," "Another Night," "Shadow Dancing") and closing on a three-song salute to younger sister Holly O\'Connell ("The Contract," "Fifth Gear," and "The Iceberg: Submerged").',
-    standaloneSlug: '',
-    standaloneLabel: '',
+    standaloneSlug: '2016-live-at-the-crucible-the-anvil-strike',
+    standaloneLabel: 'Open Standalone "The Anvil Strike" Live Album',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-2-act-i-the-anvil-strike-the-marching-forgers',
     companionBookLabel: 'Read Book 6, Parts 2–3: The Anvil Strike & Without the Leash',
@@ -107,18 +109,20 @@ const CRUCIBLE_DISC_METADATA = {
     accentClass: 'card-accent-cyan',
     iconClass: 'ph-duotone ph-users-four',
     headline:
-      'Disc 2 — Commonwealth Mall & The Fortress: Chain Reaction, The Story of John & Erin & Forger Nation\'s Vow',
-    coverArtUrl: DEFAULT_CRUCIBLE_COVER_URL,
-    ogImageUrl: DEFAULT_CRUCIBLE_OG_URL,
+      'Disc 2 — Live at the Crucible: Commonwealth Mall (Acts III & IV)',
+    coverArtUrl:
+      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/album-art.jpg',
+    ogImageUrl:
+      'https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-2-john-and-erin-empty-arenas-og.jpg',
     coverAlt:
-      'Cover artwork for Live at the Crucible Disc 2: Commonwealth Mall & The Fortress (The Story of John & Erin, Twin Frequency & Empty Arenas) by The Stardust Engine',
-    seoTitle: 'Disc 2: John & Erin, Twin Frequency & 52–0 | Crucible',
+      'Cover artwork for Live at the Crucible: Commonwealth Mall (Disc 2) by The Stardust Engine — showing a blazing crimson-amber Appalachian sunset over the packed 65,000-seat Gothic stadium bowl',
+    seoTitle: 'Disc 2: Commonwealth Mall | Live at the Crucible',
     seoDescription:
-      'Explore Disc 2 of Live at the Crucible (14 live tracks): Chain Reaction\'s 2-min Arena Vamp, all 5 John & Erin songs in order, Twin Frequency & Empty Arenas!',
+      'Explore Disc 2 of Live at the Crucible (Commonwealth Mall, 14 tracks): Chain Reaction\'s 2-min Arena Vamp, all 5 John & Erin songs, Twin Frequency & Empty Arenas!',
     summary:
       'Ignites with the massive two-minute stadium drum-and-sequencer vamp of "Chain Reaction" before presenting the first-ever complete, chronological five-song live performance of Before the Distance: The Story of John & Erin two blocks from Kincaid Hall and Keystone Bridge. Charges through "Hard Reset," "Static," Evan and Tyler\'s one-instrument bass-and-drum rhythmic-unison clinic on "Twin Frequency," the blazing "CPI 52 — VDU 0" scoreboard roar of "Fifty-Two to Nothing," and Half 1\'s golden-hour closer "Empty Arenas"—where 65,000 Forgers hijack the chorus to vow they have the family\'s back forever.',
-    standaloneSlug: '',
-    standaloneLabel: '',
+    standaloneSlug: '2016-live-at-the-crucible-commonwealth-mall',
+    standaloneLabel: 'Open Standalone "Commonwealth Mall" Live Album',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-3-act-ii-the-orbital-crew-not-your-doll-fifty-two-to-nothing',
     companionBookLabel: 'Read Book 6, Part 3: John & Erin, 52–0 & Sunset Halftime',
@@ -153,18 +157,20 @@ const CRUCIBLE_DISC_METADATA = {
     accentClass: 'card-accent-violet',
     iconClass: 'ph-duotone ph-planet',
     headline:
-      'Disc 3 — Ad Astra: The Complete 12-Song Twin Moons Planetarium Suite',
-    coverArtUrl: DEFAULT_CRUCIBLE_COVER_URL,
-    ogImageUrl: DEFAULT_CRUCIBLE_OG_URL,
+      'Disc 3 — Live at the Crucible: Twin Moons (Complete 12-Song Planetarium Suite)',
+    coverArtUrl:
+      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-twin-moons/album-art.jpg',
+    ogImageUrl:
+      'https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-3-ad-astra-twin-moons-suite-og.jpg',
     coverAlt:
-      'Cover artwork for Live at the Crucible Disc 3: Ad Astra & The Complete 12-Song Twin Moons Planetarium Suite by The Stardust Engine',
-    seoTitle: 'Disc 3: Ad Astra & 12-Song Twin Moons Suite | Crucible',
+      'Cover artwork for Live at the Crucible: Twin Moons (Disc 3) by The Stardust Engine — showing twin sapphire and molten-crimson moons in a deep-space nebula above 65,000 glowing stadium wristbands',
+    seoTitle: 'Disc 3: Twin Moons (12-Song Suite) | Live at the Crucible',
     seoDescription:
-      'Explore Disc 3 of Live at the Crucible (12 tracks, 70:13): Escape Velocity (Ad Astra), Plastic Sky, Tidal Lock, Mile Marker 98, Atmosphere & Touchdown!',
+      'Explore Disc 3 of Live at the Crucible (Twin Moons, 12 tracks): Escape Velocity (Ad Astra), Plastic Sky, Tidal Lock, Mile Marker 98, Atmosphere & Touchdown!',
     summary:
       'Launching at 8:40 PM in true astronomical darkness right after the 35-minute Sunset Halftime reset, all four stadium floodlight towers stay dark while 65,000 LED wristbands turn The Crucible into a living deep-space nebula for an unbroken 70-minute, 12-song planetarium journey: Cassidy\'s 6-song Zero-G orbit ("Escape Velocity [Ad Astra]," "Apoapsis," "Second Apoapsis," "The Spectrum," Starfield Calibration\'s "Plastic Sky," and "Moon 1: Tidal Lock") balanced 6-and-6 by Ryan\'s Heavy-Friction orbit ("Moon 2: Roche Limit," "Impact [Mile Marker 98]," "Mayday," "Star City: Orbital Ward," Starfield Calibration\'s finalized "Atmosphere" re-entry burn, and "Twin Moons: Touchdown").',
-    standaloneSlug: '',
-    standaloneLabel: '',
+    standaloneSlug: '2016-live-at-the-crucible-twin-moons',
+    standaloneLabel: 'Open Standalone "Twin Moons" Live Album',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-4-acts-iii-iv-ad-astra-cosmic-tidal-lock-mile-marker-98',
     companionBookLabel: 'Read Book 6, Part 4: Escape Velocity (Ad Astra) & Twin Moons',
@@ -199,18 +205,20 @@ const CRUCIBLE_DISC_METADATA = {
     accentClass: 'card-accent-emerald',
     iconClass: 'ph-duotone ph-piano-keys',
     headline:
-      'Disc 4 — Our Own Frequency & After the Show: Living-Room Sanctuary Into Electric Return',
-    coverArtUrl: DEFAULT_CRUCIBLE_COVER_URL,
-    ogImageUrl: DEFAULT_CRUCIBLE_OG_URL,
+      'Disc 4 — Live at the Crucible: Our Own Frequency (Acts VII & VIII)',
+    coverArtUrl:
+      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-our-own-frequency/album-art.jpg',
+    ogImageUrl:
+      'https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-4-our-own-frequency-after-the-show-og.jpg',
     coverAlt:
-      'Cover artwork for Live at the Crucible Disc 4: Our Own Frequency & After the Show (Acoustic Living-Room Sanctuary & Electric Bridge) by The Stardust Engine',
-    seoTitle: 'Disc 4: Our Own Frequency & After the Show | Crucible',
+      'Cover artwork for Live at the Crucible: Our Own Frequency (Disc 4) by The Stardust Engine — showing Ryan O\'Connell fingerpicking acoustic guitar in his manual wheelchair beside Cassidy O\'Connell at her black grand piano under warm living-room spotlights surrounded by 65,000 candlelights',
+    seoTitle: 'Disc 4: Our Own Frequency | Live at the Crucible',
     seoDescription:
-      'Explore Disc 4 of Live at the Crucible (9 tracks): 6 bare piano-and-guitar songs, the Summer Festival announcement & After the Show\'s 0:44 rock crash-in!',
+      'Explore Disc 4 of Live at the Crucible (Our Own Frequency, 9 tracks): 6 bare piano-and-guitar songs, Summer Festival reveal & After the Show\'s 0:44 crash-in!',
     summary:
       'Dims the entire 65,000-seat stadium down to two warm living-room spotlights as Evan, Tyler, and the Orbital Crew step backstage, leaving Ryan\'s manual wheelchair locked hip-to-hip beside Cassidy\'s black grand piano for six bare acoustic-and-piano songs ("Our Own Frequency," "Upright & Amplifier," "Ten Years in the Quiet," "Brother\'s Keeper" with the August 2017 Blacksburg Summer Festival announcement, "Safe Person," and "Still Your Safe Person")—before "After the Show" bridges from 44 seconds of bare piano and six-string straight into Tyler\'s thunderous gated drum fill and the full band\'s electric return on "Echoes in the Wire" and "Worlds Apart."',
-    standaloneSlug: '',
-    standaloneLabel: '',
+    standaloneSlug: '2016-live-at-the-crucible-our-own-frequency',
+    standaloneLabel: 'Open Standalone "Our Own Frequency" Live Album',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-5-act-v-our-own-frequency-brother-s-keeper-the-summer-festival',
     companionBookLabel: 'Read Book 6, Part 5: Brother\'s Keeper & Summer Festival',
@@ -245,18 +253,20 @@ const CRUCIBLE_DISC_METADATA = {
     accentClass: 'card-accent-gold',
     iconClass: 'ph-duotone ph-fire',
     headline:
-      'Disc 5 — Saturday Night Lights & Operation Anvil: The Fourth-Quarter Homecoming Finale',
-    coverArtUrl: DEFAULT_CRUCIBLE_COVER_URL,
-    ogImageUrl: DEFAULT_CRUCIBLE_OG_URL,
+      'Disc 5 — Live at the Crucible: Operation Anvil (Acts IX & X)',
+    coverArtUrl:
+      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-operation-anvil/album-art.jpg',
+    ogImageUrl:
+      'https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-5-saturday-night-lights-operation-anvil-og.jpg',
     coverAlt:
-      'Cover artwork for Live at the Crucible Disc 5: Saturday Night Lights & Operation Anvil (Huckleberry Trail & 300-Horn Electric Color Finale) by The Stardust Engine',
-    seoTitle: 'Disc 5: Huckleberry Trail & Operation Anvil | Crucible',
+      'Cover artwork for Live at the Crucible: Operation Anvil (Disc 5) by The Stardust Engine — showing blazing fourth-quarter floodlights, sweeping rainbow LED wristbands, 300 Marching Forgers, and midnight fireworks over the Gothic arches',
+    seoTitle: 'Disc 5: Operation Anvil | Live at the Crucible',
     seoDescription:
-      'Explore Disc 5 of Live at the Crucible (10 tracks): Saturday Night Lights, Forger Nation\'s takeover of Huckleberry Trail & 300-horn Electric Color!',
+      'Explore Disc 5 of Live at the Crucible (Operation Anvil, 10 tracks): Saturday Night Lights, Forger Nation\'s Huckleberry Trail takeover & 300-horn Electric Color!',
     summary:
       'Throws all four Ironstone floodlight towers on at 100% fourth-quarter daylight for the concert debut of "Saturday Night Lights: The Crucible," "Progress Street," "Route 1: Midnight Headlights," and Forger Nation\'s spontaneous 65,000-voice takeover of "Neon on the Huckleberry Trail"—sprinting through "Neon Hearts," "My Anchor Holds," "Reignition," "Where the Stars Still Burn," and the pitch-black "Last Bus Home" false ending before all 300 CPI Marching Forgers silently retake the stage in the dark for Operation Anvil\'s 1:40 Stadium Rock reclamation of "Electric Color."',
-    standaloneSlug: '',
-    standaloneLabel: '',
+    standaloneSlug: '2016-live-at-the-crucible-operation-anvil',
+    standaloneLabel: 'Open Standalone "Operation Anvil" Live Album',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-6-act-vi-neon-on-the-huckleberry-trail-saturday-night-lights',
     companionBookLabel: 'Read Book 6, Parts 6–7: Huckleberry Trail & Operation Anvil',
@@ -363,6 +373,11 @@ function formatHoursMinutes(sec) {
 function buildCrucibleModel(stardustAlbums) {
   const findAlbum = (slug) => stardustAlbums.find((a) => a.slug === slug) || null;
   const crucible = findAlbum('2016-live-at-the-crucible');
+  const disc1Album = findAlbum('2016-live-at-the-crucible-the-anvil-strike');
+  const disc2Album = findAlbum('2016-live-at-the-crucible-commonwealth-mall');
+  const disc3Album = findAlbum('2016-live-at-the-crucible-twin-moons');
+  const disc4Album = findAlbum('2016-live-at-the-crucible-our-own-frequency');
+  const disc5Album = findAlbum('2016-live-at-the-crucible-operation-anvil');
   const forgersCall = findAlbum('2016-the-forgers-call');
   const reignition = findAlbum('2015-reignition');
   const reignitionLive = findAlbum('2017-reignition-live');
@@ -422,6 +437,11 @@ function buildCrucibleModel(stardustAlbums) {
 
   return {
     crucible,
+    disc1Album,
+    disc2Album,
+    disc3Album,
+    disc4Album,
+    disc5Album,
     forgersCall,
     reignition,
     reignitionLive,
@@ -740,6 +760,11 @@ function buildCrucibleNavigation({
 export function renderLiveAtTheCruciblePage(stardustAlbums) {
   const {
     crucible,
+    disc1Album,
+    disc2Album,
+    disc3Album,
+    disc4Album,
+    disc5Album,
     forgersCall,
     reignition,
     reignitionLive,
@@ -761,11 +786,56 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
     {
       album: crucible,
       title: 'Live at the Crucible',
-      badge: '5-Disc Live Album • 10 Acts • 59 Songs',
+      badge: 'Complete 5-Disc Live Album • 59 Songs',
       accent: 'card-accent-gold',
       url: CRUCIBLE_LISTENING_URL,
       blurb:
-        'The complete four-and-a-half-hour May 21, 2016 Blacksburg homecoming concert across 5 discs—from 300 CPI Marching Forgers and Without the Leash rock restorations to the 5-song Story of John & Erin, the 12-song Twin Moons Suite, Our Own Frequency, and Operation Anvil.'
+        'The complete four-and-a-half-hour May 21, 2016 Blacksburg homecoming concert across all 5 discs and 10 acts—linked with all five standalone disc releases via Other Versions in The Listening Room.'
+    },
+    {
+      album: disc1Album,
+      title: 'Live at the Crucible: The Anvil Strike',
+      badge: 'Standalone Disc 1 Live Album • 14 Songs',
+      accent: 'card-accent-gold',
+      url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-the-anvil-strike',
+      blurb:
+        '6:00 PM golden-hour downbeat: all 300 CPI Marching Forgers ("Ignition," "CPI Tech Triumph," "The Stardust Engine"), Without the Leash rock restorations, and the three-song tribute to Holly O\'Connell.'
+    },
+    {
+      album: disc2Album,
+      title: 'Live at the Crucible: Commonwealth Mall',
+      badge: 'Standalone Disc 2 Live Album • 14 Songs',
+      accent: 'card-accent-cyan',
+      url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall',
+      blurb:
+        '7:00 PM crimson Appalachian sunset: the two-minute "Chain Reaction" Arena Vamp, all five chapters of The Story of John & Erin in order, Evan & Tyler\'s "Twin Frequency" clinic, "Fifty-Two to Nothing," and "Empty Arenas."'
+    },
+    {
+      album: disc3Album,
+      title: 'Live at the Crucible: Twin Moons',
+      badge: 'Standalone Disc 3 Live Album • 12 Songs',
+      accent: 'card-accent-violet',
+      url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-twin-moons',
+      blurb:
+        '8:40 PM pitch-black mountain nightfall: the unbroken 70-minute, 12-song Twin Moons Planetarium Suite ("Escape Velocity [Ad Astra]," "Plastic Sky," "Moon 1: Tidal Lock," "Impact," "Atmosphere," and "Twin Moons: Touchdown").'
+    },
+    {
+      album: disc4Album,
+      title: 'Live at the Crucible: Our Own Frequency',
+      badge: 'Standalone Disc 4 Live Album • 9 Songs',
+      accent: 'card-accent-emerald',
+      url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-our-own-frequency',
+      blurb:
+        '9:50 PM twin amber spotlights: six bare grand-piano and six-string acoustic songs (including the August 2017 Summer Festival reveal before "Brother\'s Keeper") bridging at 0:44 of "After the Show" into full-band arena thunder.'
+    },
+    {
+      album: disc5Album,
+      title: 'Live at the Crucible: Operation Anvil',
+      badge: 'Standalone Disc 5 Live Album • 10 Songs',
+      accent: 'card-accent-gold',
+      url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-operation-anvil',
+      blurb:
+        '10:35 PM fourth-quarter floodlights & midnight fireworks: "Saturday Night Lights," Forger Nation\'s takeover of "Neon on the Huckleberry Trail," "Last Bus Home," and Operation Anvil\'s 300-horn "Electric Color" finale.'
     },
     {
       album: forgersCall,
@@ -784,15 +854,6 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
       url: 'https://music.raggiesoft.com/the-stardust-engine/2015-reignition',
       blurb:
         'The studio album that ended the decade-long Burnout Hiatus—introducing "Main Engine Start," "The Iceberg: Submerged" (where twins Evan and Tyler discovered their one-instrument rhythmic unison), "Fifty-Two to Nothing," "Twin Frequency," and "Neon on the Huckleberry Trail."'
-    },
-    {
-      album: reignitionLive,
-      title: 'Reignition Live',
-      badge: '2-Disc Out-of-State Arena Tour Album • 28 Songs',
-      accent: 'card-accent-emerald',
-      url: 'https://music.raggiesoft.com/the-stardust-engine/2017-reignition-live',
-      blurb:
-        'Recorded inside a 20,000-seat out-of-state indoor arena in early 2016 months before May 21\'s Crucible finale (and released March 2017)—highlighting the stark contrast when 99% of an out-of-state crowd listens politely to "Huckleberry Trail" while CPI alumni in Section 312 lose their minds!'
     }
   ];
 

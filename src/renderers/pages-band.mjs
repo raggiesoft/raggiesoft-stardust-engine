@@ -473,7 +473,17 @@ export function renderDiscographyPage(stardustAlbums) {
                         ? `<a href="/emancipation-box-set/disc-7-live-in-minneapolis" class="btn btn-gold">🗂️ Open Disc 7 Dossier →</a>`
                         : album.slug === '2016-live-at-the-crucible'
                           ? `<a href="/live-at-the-crucible" class="btn btn-gold">🗂️ Open Complete 5-Disc Concert Dossier →</a>`
-                          : ''
+                          : album.slug === '2016-live-at-the-crucible-the-anvil-strike'
+                            ? `<a href="/live-at-the-crucible/disc-1-alma-mater-without-the-leash" class="btn btn-gold">🗂️ Open Disc 1 Concert Dossier →</a>`
+                            : album.slug === '2016-live-at-the-crucible-commonwealth-mall'
+                              ? `<a href="/live-at-the-crucible/disc-2-john-and-erin-empty-arenas" class="btn btn-gold">🗂️ Open Disc 2 Concert Dossier →</a>`
+                              : album.slug === '2016-live-at-the-crucible-twin-moons'
+                                ? `<a href="/live-at-the-crucible/disc-3-ad-astra-twin-moons-suite" class="btn btn-gold">🗂️ Open Disc 3 Concert Dossier →</a>`
+                                : album.slug === '2016-live-at-the-crucible-our-own-frequency'
+                                  ? `<a href="/live-at-the-crucible/disc-4-our-own-frequency-after-the-show" class="btn btn-gold">🗂️ Open Disc 4 Concert Dossier →</a>`
+                                  : album.slug === '2016-live-at-the-crucible-operation-anvil'
+                                    ? `<a href="/live-at-the-crucible/disc-5-saturday-night-lights-operation-anvil" class="btn btn-gold">🗂️ Open Disc 5 Concert Dossier →</a>`
+                                    : ''
             }
             ${
               album.freeArchiveUrl
