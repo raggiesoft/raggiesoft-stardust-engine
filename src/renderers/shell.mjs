@@ -267,7 +267,7 @@ export function renderCosmicShell({
     <link rel="stylesheet" href="https://assets.raggiesoft.com/common/vendor/bootstrap/bootstrap.min.css" />
     <link rel="stylesheet" href="https://assets.raggiesoft.com/fonts/phosphor/phosphor.min.css" />
     <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-logo.css" />
-    <link rel="stylesheet" href="/assets/cosmic.css?v=20261226b" />
+    <link rel="stylesheet" href="/assets/cosmic.css?v=20261226c" />
     <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261214b" />
     <!-- Google Analytics 4 (GA4) Telemetry Integration (G-P9RG9JVYB6) + Social Click-ID Attribution -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-P9RG9JVYB6"></script>
@@ -473,7 +473,7 @@ export function renderCosmicShell({
       </div>
     </footer>
 
-    <script src="/assets/cosmic-client.js?v=20261226b" defer></script>
+    <script src="/assets/cosmic-client.js?v=20261226c" defer></script>
     <script src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261216a" defer></script>
   </body>
 </html>`;

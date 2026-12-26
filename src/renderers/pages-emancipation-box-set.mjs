@@ -974,8 +974,8 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
                   src="${escapeHtml(disc.meta.coverArtUrl)}"
                   alt="${escapeHtml(disc.meta.coverAlt)}"
                   class="boxset-disc-cover"
-                  width="176"
-                  height="176"
+                  width="192"
+                  height="192"
                   loading="lazy"
                 />
               </a>
@@ -1099,8 +1099,8 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
                 src="${escapeHtml(d.meta.coverArtUrl)}"
                 alt="${escapeHtml(d.meta.coverAlt)}"
                 class="disc-sleeve-thumb"
-                width="260"
-                height="260"
+                width="360"
+                height="360"
                 loading="lazy"
               />
             </a>
