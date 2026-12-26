@@ -91,7 +91,7 @@ const DISC_DOSSIER_METADATA = {
     iconClass: 'ph-duotone ph-piano-keys',
     headline: 'Draper Road & Progress Street Blueprints — Early Worktapes & Rejected Songs',
     summary:
-      'Opens the family\'s home cassette shoebox—recorded from 1979 onward with youngest sister Holly O\'Connell pressing Record and Stop on every take. Follows "The Stardust Engine" across seven evolutionary takes (Takes 1, 4, 9 for Mom and Dad, 10 for all four parents together, 12 for Evan and Tyler on the basement stairs, 13\'s first four-cousin jam, and 16\'s 1:15 AM rock breakthrough) straight into late-1986\'s Sunset Strip glam-rock misfire ("The Rejected Mix") and both brother-and-sister upright-piano duet takes of "Electric Color."'
+      'Opens the family\'s home cassette archive—preserved across the early years on Draper Road and Progress Street NE because youngest sister Holly O\'Connell was officially in charge of recording every take of every song from age ten onward. Follows "The Stardust Engine" across seven evolutionary takes (Takes 1, 4, 9 for Mom and Dad, 10 for all four parents together, 12 for Evan and Tyler on the basement stairs, 13\'s first four-cousin jam, and 16\'s 1:15 AM rock breakthrough) straight into late-1986\'s Sunset Strip glam-rock misfire ("The Rejected Mix") and both brother-and-sister upright-piano duet takes of "Electric Color."'
   },
   6: {
     shortLabel: 'Disc 6: Without the Leash',
@@ -182,13 +182,13 @@ const FALLBACK_TRACK_STORIES = {
   '3-07-electric-color-live-in-chicago':
     'Closes the compromised twenty-five-minute Chicago truck tape that Apex wrapped in a despised pastel newlywed cartoon cover in May 1990.',
   '5-10-radio-silence':
-    'A moody, driving Progress Street synth-rock cut turned down by Sunset Boulevard A&R for refusing to fit daytime teen-pop playlists.',
+    'Tracked onto cassette by Holly O\'Connell on Progress Street in 1986, this moody, driving synth-rock cut was turned down by Sunset Boulevard A&R for refusing to fit daytime teen-pop playlists.',
   '5-16-the-promise-corporate-demo':
     'February 1989\'s "Reel One" from the aborted Cobalt Cola / Cydele gospel-pop scramble: five non-religious science and pre-law kids toeing the contractual line to avoid delivery default, complete with Ryan\'s squeaky-clean eight-bar direct-box solo.',
   '5-17-the-promise-sabotage-demo':
     'February 1989\'s legendary "Reel Two": asked for "a little more conviction out of the bridge," Ryan stepped on a hidden overdrive box, hit a flattened-fifth blues tritone, and unleashed sixty bars of roaring rock-and-roll guitar straight through Apex\'s choir arrangement until Vance Sterling cut the tape and locked his pedals in the office safe.',
   '6-07-empty-arenas-early-demo':
-    'Tracked quietly on acoustic guitar and upright piano in late 1990 when tour venues went dark—a fragile, haunted snapshot of wondering whether anyone would ever come hear them play again, answered immediately by Track 6-08 right after it.',
+    'Quietly recorded by Holly O\'Connell onto the Progress Street cassette deck on acoustic guitar and upright piano in late 1990 when tour venues went dark—a fragile, haunted snapshot of wondering whether anyone would ever come hear them play again, answered immediately by Track 6-08 right after it.',
   '6-09-atmosphere-warehouse-demo':
     'Recorded in late summer 1992 when Julian Vance pitched the album word "Friction" and the innocent Blacksburg cousins poured their hearts into a song about an orbital space shuttle glowing white-hot as it re-enters Earth\'s upper atmosphere—having zero clue what Sunset Boulevard was actually planning until September 18.',
   '6-10-the-contract':
@@ -723,9 +723,9 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
         <article class="card card-accent-gold">
           <div>
             <div class="badge-row"><span class="badge">Disc 5 &bull; Two-Stage Songwriting Architecture</span></div>
-            <h3>1. Upright Piano &amp; Acoustic Guitar First—With Holly Pressing Record</h3>
+            <h3>1. Upright Piano &amp; Acoustic Guitar First—With Holly Recording Every Take</h3>
             <p style="font-size: 0.91rem; color: var(--text-secondary); margin: 0;">
-              Every song in The Stardust Engine&rsquo;s catalog begins privately in <strong>Stage 1</strong> with <strong>Cassidy</strong> at the walnut upright piano and <strong>Ryan</strong> on six-string acoustic guitar—and every surviving early tape exists solely because youngest sister <strong>Holly O&rsquo;Connell</strong> was the one pressing <em>Record</em> and <em>Stop</em> on the cassette player and hand-lettering the index cards from age ten on Draper Road onward. Only once brother and sister love the frame do twin cousins <strong>Evan</strong> and <strong>Tyler Wright</strong> plug in for <strong>Stage 2</strong>—heard across both 1986 brother-and-sister vocal duet blueprints of <em>&ldquo;Electric Color&rdquo;</em> (before Los Angeles decreed <em>&ldquo;No—Cassidy only!&rdquo;</em>) and 1987&rsquo;s <em>&ldquo;Midnight Drivers (Basement Demo).&rdquo;</em>
+              Every song in The Stardust Engine&rsquo;s catalog begins privately in <strong>Stage 1</strong> with <strong>Cassidy</strong> at the walnut upright piano and <strong>Ryan</strong> on six-string acoustic guitar—and every early Draper Road and Progress Street tape across their entire catalog exists because youngest sister <strong>Holly O&rsquo;Connell</strong> was officially in charge of recording <strong>every take of every song</strong> throughout those early years, setting microphone levels, pressing <em>Record</em> and <em>Stop</em>, and hand-lettering every cassette card from age ten onward. Only once brother and sister love the frame do twin cousins <strong>Evan</strong> and <strong>Tyler Wright</strong> plug in for <strong>Stage 2</strong> while Holly rolls the full-band takes—heard across both 1986 brother-and-sister vocal duet blueprints of <em>&ldquo;Electric Color&rdquo;</em> (before Los Angeles decreed <em>&ldquo;No—Cassidy only!&rdquo;</em>) and 1987&rsquo;s <em>&ldquo;Midnight Drivers (Basement Demo).&rdquo;</em>
             </p>
           </div>
         </article>

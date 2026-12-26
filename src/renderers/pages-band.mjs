@@ -59,7 +59,7 @@ const BAND_MEMBERS = [
     role: 'Band Manager, Legal Architect, Co-Driver (Class A CDL) & Certified Fleet Mechanic',
     badge: 'CPI Class of 1989 • Youngest O’Connell Sibling (Age 18 in ’87) • Class A CDL & ASE Heavy-Vehicle Mechanic • Legal Architect',
     portrait: 'https://assets.raggiesoft.com/stardust-engine/images/band-members/holly.jpg',
-    bio: "Ryan and Cassidy's fiercely protective youngest sister (early-admitted to CPI at 16 in 1985; age 18 in 1987). When newly assigned Apex executive Julian Vance blindsided Ryan and Cassidy with 'Shot 12' at the September 18, 1992 'Friction' warehouse shoot, Holly pulled the plug and forced Apex to surrender 100% of the band's master tapes—and because neither Ryan (post-T10 paralysis) nor Cassidy (never medically cleared to drive) can drive, Holly earned both her Class A CDL and ASE heavy-vehicle/motorcoach mechanic certifications alongside Evan and Tyler so no outside driver or roadside shop ever touches their family fleet.",
+    bio: "Ryan and Cassidy's fiercely protective youngest sister (early-admitted to CPI at 16 in 1985; age 18 in 1987). Officially in charge of recording every take of every song throughout the band's early years on Draper Road (1979–1985 shoebox cassette recorder) and Progress Street NE (1985–1990 four-track cassette deck) from age ten onward, Holly drafted the historic 1986 $1.00 Cross-License and—when newly assigned Apex executive Julian Vance blindsided Ryan and Cassidy with 'Shot 12' at the September 18, 1992 'Friction' warehouse shoot—pulled the plug and forced Apex to surrender 100% of the band's master tapes. Because neither Ryan (post-T10 paralysis) nor Cassidy (never medically cleared to drive) can drive, Holly also earned both her Class A CDL and ASE heavy-vehicle/motorcoach mechanic certifications alongside Evan and Tyler so no outside driver or roadside shop ever touches their family fleet.",
     dossierUrl: '/band/holly-oconnell',
     signatureTrack: 'https://music.raggiesoft.com/the-stardust-engine/1997-forger-nation-war-chest',
     signatureTrackLabel: '🎧 Stream "Forger Nation: The War Chest (1997)"'
@@ -147,7 +147,7 @@ export function renderStardustHome(stardustAlbums) {
           </div>
           <h3 style="margin: 0 0 0.5rem; font-size: 1.35rem;">Every Draper Road Cassette, Restored Guitar Mix, Club Pressing &amp; The Minneapolis Vault Grail</h3>
           <p style="font-size: 0.94rem; color: var(--text-secondary); margin: 0 0 0.85rem;">
-            Unsealed twenty years to the day after Holly O&rsquo;Connell reclaimed 100% of the band&rsquo;s masters from Apex Records, this towering seven-disc retrospective traces every step from fifteen-year-old Ryan and twelve-year-old Cassidy&rsquo;s 1979 upright-piano-and-acoustic-guitar drafts (with ten-year-old Holly pressing <em>Record</em>) through the uncensored 1987–1989 studio restorations, twelve-inch club and arena remixes, and the legendary October 17, 1989 Northern Lakes Arena soundboard master <strong><em>Live in Minneapolis</em></strong>.
+            Unsealed twenty years to the day after Holly O&rsquo;Connell reclaimed 100% of the band&rsquo;s masters from Apex Records, this towering seven-disc retrospective traces every step from fifteen-year-old Ryan and twelve-year-old Cassidy&rsquo;s 1979 upright-piano-and-acoustic-guitar drafts (preserved because Holly was officially in charge of recording every take of every song throughout their Draper Road and Progress Street years) through the uncensored 1987–1989 studio restorations, twelve-inch club and arena remixes, and the legendary October 17, 1989 Northern Lakes Arena soundboard master <strong><em>Live in Minneapolis</em></strong>.
           </p>
           <div class="btn-row">
             <a href="https://music.raggiesoft.com/the-stardust-engine/2012-from-plastic-sky-to-emancipation" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
@@ -559,7 +559,7 @@ export function renderDeepLorePage() {
       <span class="eyebrow">Canonical Band History • 1985–2016</span>
       <h1 id="lore-heading">Deep Lore of The Stardust Engine</h1>
       <p class="lead">
-        This archive documents the personal, musical, and acoustic journey of Ryan, Cassidy, Holly, Evan, and Tyler—from their 1986 dorm-room songwriting at CPI through their emancipation from Apex Records and the birth of <em>The Cosmic Tidal Lock Sound™</em>.
+        This archive documents the personal, musical, and acoustic journey of Ryan, Cassidy, Holly, Evan, and Tyler—from their 1979–1990 Draper Road and Progress Street NE home recordings (where youngest sister Holly was in charge of recording every take of every song) through their emancipation from Apex Records and the birth of <em>The Cosmic Tidal Lock Sound™</em>.
       </p>
     </section>
 
