@@ -168,7 +168,7 @@ const CRUCIBLE_DISC_METADATA = {
     seoDescription:
       'Explore Disc 3 of Live at the Crucible (Twin Moons, 12 tracks): Escape Velocity (Ad Astra), Plastic Sky, Tidal Lock, Mile Marker 98, Atmosphere & Touchdown!',
     summary:
-      'Launching at 8:40 PM in true astronomical darkness right after the 35-minute Sunset Halftime reset, all four stadium floodlight towers stay dark while 65,000 LED wristbands turn The Crucible into a living deep-space nebula for an unbroken 70-minute, 12-song planetarium journey: Cassidy\'s 6-song Zero-G orbit ("Escape Velocity [Ad Astra]," "Apoapsis," "Second Apoapsis," "The Spectrum," Starfield Calibration\'s "Plastic Sky," and "Moon 1: Tidal Lock") balanced 6-and-6 by Ryan\'s Heavy-Friction orbit ("Moon 2: Roche Limit," "Impact [Mile Marker 98]," "Mayday," "Star City: Orbital Ward," Starfield Calibration\'s finalized "Atmosphere" re-entry burn, and "Twin Moons: Touchdown").',
+      'Launching at 8:40 PM in true astronomical darkness right after the 35-minute Sunset Halftime reset, all four stadium floodlight towers stay dark while 65,000 LED wristbands turn The Crucible into a living deep-space nebula for an unbroken 79-minute (78:50), 12-song planetarium journey: Cassidy\'s 6-song Zero-G orbit ("Escape Velocity [Ad Astra]," the continuous 17:32 three-song Planetarium Rotunda suite "Apoapsis" → "Second Apoapsis" → "The Spectrum," Starfield Calibration\'s "Plastic Sky," and "Moon 1: Tidal Lock") balanced 6-and-6 by Ryan\'s Heavy-Friction orbit ("Moon 2: Roche Limit," "Impact [Mile Marker 98]," "Mayday," Engine Room Records\' 100th official 2026 QTAHP recording "Star City: Orbital Ward," Starfield Calibration\'s finalized "Atmosphere" re-entry burn, and "Twin Moons: Touchdown").',
     standaloneSlug: '2016-live-at-the-crucible-twin-moons',
     standaloneLabel: 'Open Standalone "Twin Moons" Live Album',
     companionBookUrl:
@@ -176,24 +176,24 @@ const CRUCIBLE_DISC_METADATA = {
     companionBookLabel: 'Read Book 6, Part 4: Escape Velocity (Ad Astra) & Twin Moons',
     extendedEssay: [
       'Scheduling the thirty-five-minute Sunset Halftime Intermission from 8:05 to 8:40 PM paid a double dividend: Ryan and Cassidy returned from Holly\'s green room completely rested on a fresh Protocol T-10 clock, and Blacksburg\'s 8:28 PM sunset had deepened into pitch-black Appalachian starlight. With all four stadium floodlight towers switched completely off, The Crucible became the largest open-air planetarium dome on Earth.',
-      'Without a single word of stage banter, forty-nine-year-old Cassidy stepped alone to the dark center lip of the stage for the first-ever live concert performance of her fifteen-minute-and-thirty-three-second progressive rock autobiography, "Escape Velocity (Ad Astra)." From the stark white searchlight bars of Movement I ("The Cage") and Ryan\'s instantaneous master kill-switch Main Engine Cutoff at 6:30—where sixty-five thousand wristbands bloomed simultaneously into a swirling crimson, sapphire, ultraviolet, and solar-gold galaxy—to sixty-five thousand voices roaring "HELD BY THE SUN!" on Movement IV\'s exoplanet touchdown, Track 3-01 fulfills a twenty-one-year dream.',
-      'Expanded to a perfectly symmetrical twelve-song, seventy-minute arc (six Zero-G songs for Cassidy\'s Moon 1 orbit answered by six Heavy-Friction songs for Ryan\'s Moon 2 orbit), Disc 3 weaves Starfield Calibration\'s "Plastic Sky" seamlessly between "The Spectrum (True Color)" and "Moon 1: Tidal Lock"—and places the band\'s finalized Starfield Calibration arrangement of 1992\'s "Atmosphere" right between "Star City: Orbital Ward" and "Twin Moons: Touchdown" as their literal glowing heat-shield re-entry back to Blacksburg.'
+      'Without a single word of stage banter, forty-nine-year-old Cassidy stepped alone to the dark center lip of the stage for the first-ever live concert performance of her thirteen-minute-and-three-second progressive rock autobiography, "Escape Velocity (Ad Astra)." From the stark white searchlight bars of Movement I ("The Cage") and Ryan\'s instantaneous master kill-switch Main Engine Cutoff at 6:30—where sixty-five thousand wristbands bloomed simultaneously into a swirling crimson, sapphire, ultraviolet, and solar-gold galaxy—to sixty-five thousand voices roaring "HELD BY THE SUN!" on Movement IV\'s exoplanet arrival, Track 3-01 fulfills a twenty-one-year dream before gliding directly into the unbroken 17:32 Planetarium Rotunda suite ("Apoapsis" → "Second Apoapsis" → "The Spectrum [True Color]"), Starfield Calibration\'s "Plastic Sky," and "Moon 1: Tidal Lock."',
+      'Expanded to a perfectly symmetrical twelve-song, seventy-nine-minute (78:50) Red Book CD arc, Ryan\'s six-song Moon 2 orbit confronts the December 10, 1990 Interstate 81 crash across "Moon 2: Roche Limit," "Impact (Mile Marker 98)," and "Mayday: The Intercept"—culminating on Track 3-10 ("Star City: Orbital Ward," honored in the Engine Room Records master ledger as official 2026 recording #100, QTAHP2600100), where Cassidy and all sixty-five thousand Forgers refuse to let Ryan sing his Protocol T-10 survival routine alone, trading every verse and chorus line across seven minutes and twenty-one seconds right before "Atmosphere" ignites their glowing heat-shield re-entry into "Twin Moons: Touchdown."'
     ],
     sessionHighlights: [
       {
-        badge: 'Track 3-01 • 15:33 Live Concert Debut',
-        title: '65,000 Glowing Wristbands & "Held by the Sun!"',
-        body: 'Performed live for the first time since Cassidy wrote it in an unheated Blacksburg warehouse in 1995, "Escape Velocity (Ad Astra)" closes on Cassidy whispering the exact four words ("Thank you so much...") she once whispered in exhaustion in 1989 Chicago—now in pure joy.'
+        badge: 'Track 3-01 & Tracks 3-02→3-04 • 13:03 Debut & 17:32 Gapless Suite',
+        title: '"Escape Velocity (Ad Astra)" Into the Continuous Apoapsis Suite',
+        body: 'After 65,000 voices roar "HELD BY THE SUN!" on the live premiere of "Escape Velocity (Ad Astra)," tracks 3-02, 3-03, and 3-04 flow without a seam across 17 minutes and 32 seconds of continuous progressive space-rock—followed by Starfield Calibration\'s "Plastic Sky" and "Moon 1: Tidal Lock."'
       },
       {
-        badge: 'Track 3-05 • Starfield Calibration Arrangement',
-        title: 'Looking Up Through "Plastic Sky" Under Real Mountain Stars',
-        body: 'Positioned inside Cassidy\'s weightless Moon 1 orbit right after "The Spectrum (True Color)," the zero-gravity Starfield Calibration arrangement of 1987\'s "Plastic Sky" shimmers under open indigo planetarium lasers.'
+        badge: 'Track 3-10 • Catalog Milestone QTAHP2600100 (Song #100)',
+        title: 'Ryan, Cassidy & 65,000 Forgers Share Every Line of "Star City: Orbital Ward"',
+        body: 'Commemorated as Engine Room Records\' 100th official 2026 QTAHP recording (QTAHP2600100), this 7:21 stadium power ballad transforms Ryan\'s solitary 1990 hospital memory into a three-way vocal exchange as brother, sister, and 65,000 fans trade every four-hour and fifteen-minute survival line.'
       },
       {
-        badge: 'Tracks 3-07 to 3-12 • Ryan\'s Moon 2 Orbit & Re-Entry',
-        title: 'From Mile Marker 98 Through "Atmosphere" to Touchdown',
-        body: 'After confronting the December 1990 Interstate 81 crash across "Roche Limit," "Impact," "Mayday," and "Star City: Orbital Ward," the finalized Starfield Calibration arrangement of "Atmosphere" burns through upper-atmosphere re-entry into "Twin Moons: Touchdown."'
+        badge: 'Tracks 3-07 to 3-12 • Ryan\'s Moon 2 Orbit & Atmospheric Re-Entry',
+        title: 'From "Roche Limit" & Mile Marker 98 Through "Atmosphere" to Touchdown',
+        body: 'Even on Ryan\'s heaviest Moon 2 tracks ("Roche Limit," "Impact," and "Mayday"), Cassidy steps up beside her brother on the bridges and harmonies before their finalized Starfield Calibration arrangement of "Atmosphere" burns home into "Twin Moons: Touchdown."'
       }
     ]
   },
