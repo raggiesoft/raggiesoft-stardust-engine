@@ -623,18 +623,25 @@ function buildStardustSite() {
               <tbody>
                 ${stardustTracks
                   .map(
-                    (t) => `
+                    (t) => {
+                      const fullTrackTitle =
+                        String(t.taggedTitle || '').trim() ||
+                        (t.trackVersion && !String(t.trackTitle || '').toLowerCase().includes(String(t.trackVersion).toLowerCase())
+                          ? `${t.trackTitle} (${t.trackVersion})`
+                          : String(t.trackTitle || ''));
+                      return `
                   <tr>
-                    <td><code>${escapeHtml(t.err_id || '')}</code></td>
+                    <td><code>${escapeHtml(t.err_id || '')}</code><div style="font-size:0.68rem;opacity:0.75;font-family:monospace;">${escapeHtml(t.albumSlug || '')}</div></td>
                     <td><code>${escapeHtml(t.isrc || 'Pending')}</code></td>
-                    <td><strong>${escapeHtml(t.trackTitle || '')}</strong></td>
-                    <td>${escapeHtml(t.albumTitle || '')} <span class="badge">${escapeHtml(t.albumUPC || '')}</span></td>
-                    <td>Lore: ${escapeHtml(String(t.loreYear || ''))}<br><small>Real: ${escapeHtml(t.realReleaseDate || '2026')}</small></td>
+                    <td><strong>${escapeHtml(fullTrackTitle)}</strong>${t.trackVersion ? ` <span class="badge">${escapeHtml(t.trackVersion)}</span>` : ''}</td>
+                    <td>${escapeHtml(t.albumTitle || '')} ${t.albumUPC ? `<span class="badge">UPC: ${escapeHtml(t.albumUPC)}</span>` : `<span class="badge">Web-Only Archive</span>`}</td>
+                    <td>Lore: ${escapeHtml(String(t.loreYear || String(t.albumSlug || '').slice(0, 4) || ''))}<br><small>Real: ${escapeHtml(t.realReleaseDate || '2026')}</small></td>
                     <td style="display:flex;gap:0.35rem;flex-wrap:wrap;">
                       <a href="https://music.raggiesoft.com/the-stardust-engine/${encodeURIComponent(t.albumSlug || '')}/${encodeURIComponent(String(t.trackSlug || '').toLowerCase().replace(/\.mp3$/i, '').replace(/^\d+-\d+-/, '').replace(/^\d+-/, ''))}" class="btn" style="padding:0.25rem 0.55rem;font-size:0.75rem;" target="_blank" rel="noopener noreferrer">🎧 Audio ↗</a>
                       <a href="https://engineroom.raggiesoft.com/dsp-verification?artist=the-stardust-engine&album=${encodeURIComponent(t.albumSlug || '')}&track=${encodeURIComponent(t.trackSlug || '')}" class="btn" style="padding:0.25rem 0.55rem;font-size:0.75rem;" rel="noopener">📄 Affidavit ↗</a>
                     </td>
-                  </tr>`
+                  </tr>`;
+                    }
                   )
                   .join('\n')}
               </tbody>
