@@ -31,6 +31,12 @@
   var motionLabel = document.getElementById('motion-toggle-label');
   var mobileToggle = document.getElementById('mobile-menu-toggle');
   var primaryNav = document.getElementById('primary-navigation');
+  var printBtns = document.querySelectorAll('[data-dsp-print]');
+  for (var pIdx = 0; pIdx < printBtns.length; pIdx++) {
+    printBtns[pIdx].addEventListener('click', function () {
+      window.print();
+    });
+  }
 
   // --- 2. MOBILE NAVIGATION DRAWER & ESCAPE KEY HANDLER ---
   if (mobileToggle && primaryNav) {
@@ -98,10 +104,11 @@
       updateThemeLabel();
     });
 
-    // Synchronize theme changes across multiple open tabs of stardust.raggiesoft.com.
+    // Synchronize theme changes across multiple open tabs of stardust.raggiesoft.com
+    // using a strict ('light' | 'dark') allowlist so untrusted storage values are rejected.
     window.addEventListener('storage', function (e) {
       if (e.key === 'color-scheme') {
-        meta.content = e.newValue || 'light dark';
+        meta.content = (e.newValue === 'light' || e.newValue === 'dark') ? e.newValue : 'light dark';
         updateThemeLabel();
       }
     });

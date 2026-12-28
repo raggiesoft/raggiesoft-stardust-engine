@@ -154,6 +154,12 @@ function buildCosmicClientJs() {
   var motionLabel = document.getElementById('motion-toggle-label');
   var mobileToggle = document.getElementById('mobile-menu-toggle');
   var primaryNav = document.getElementById('primary-navigation');
+  var printBtns = document.querySelectorAll('[data-dsp-print]');
+  for (var pIdx = 0; pIdx < printBtns.length; pIdx++) {
+    printBtns[pIdx].addEventListener('click', function () {
+      window.print();
+    });
+  }
 
   // --- 2. MOBILE NAVIGATION DRAWER & ESCAPE KEY HANDLER ---
   if (mobileToggle && primaryNav) {
@@ -221,10 +227,11 @@ function buildCosmicClientJs() {
       updateThemeLabel();
     });
 
-    // Synchronize theme changes across multiple open tabs of stardust.raggiesoft.com.
+    // Synchronize theme changes across multiple open tabs of stardust.raggiesoft.com
+    // using a strict ('light' | 'dark') allowlist so untrusted storage values are rejected.
     window.addEventListener('storage', function (e) {
       if (e.key === 'color-scheme') {
-        meta.content = e.newValue || 'light dark';
+        meta.content = (e.newValue === 'light' || e.newValue === 'dark') ? e.newValue : 'light dark';
         updateThemeLabel();
       }
     });
@@ -542,7 +549,7 @@ function buildStardustSite() {
             <a href="https://engineroom.raggiesoft.com/dsp-verification?artist=the-stardust-engine&album=2011-starfield-calibration&track=1-13-the-horizon-line" class="btn btn-primary">
               🏛️ View Track 13 (&ldquo;The Horizon Line&rdquo;) Affidavit on Engine Room Records →
             </a>
-            <button type="button" class="btn btn-gold" onclick="window.print()">
+            <button type="button" class="btn btn-gold" data-dsp-print="true">
               🖨️ Print / Save Official PDF Verification Dossier
             </button>
           </div>
@@ -624,8 +631,8 @@ function buildStardustSite() {
                     <td>${escapeHtml(t.albumTitle || '')} <span class="badge">${escapeHtml(t.albumUPC || '')}</span></td>
                     <td>Lore: ${escapeHtml(String(t.loreYear || ''))}<br><small>Real: ${escapeHtml(t.realReleaseDate || '2026')}</small></td>
                     <td style="display:flex;gap:0.35rem;flex-wrap:wrap;">
-                      <a href="https://music.raggiesoft.com/the-stardust-engine/${encodeURIComponent(t.albumSlug || '')}/${encodeURIComponent(String(t.trackSlug || '').toLowerCase().replace(/\.mp3$/i, '').replace(/^\d+-\d+-/, '').replace(/^\d+-/, ''))}" class="btn" style="padding:0.25rem 0.55rem;font-size:0.75rem;">🎧 Audio ↗</a>
-                      <a href="https://engineroom.raggiesoft.com/dsp-verification?artist=the-stardust-engine&album=${encodeURIComponent(t.albumSlug || '')}&track=${encodeURIComponent(t.trackSlug || '')}" class="btn" style="padding:0.25rem 0.55rem;font-size:0.75rem;">📄 Affidavit ↗</a>
+                      <a href="https://music.raggiesoft.com/the-stardust-engine/${encodeURIComponent(t.albumSlug || '')}/${encodeURIComponent(String(t.trackSlug || '').toLowerCase().replace(/\.mp3$/i, '').replace(/^\d+-\d+-/, '').replace(/^\d+-/, ''))}" class="btn" style="padding:0.25rem 0.55rem;font-size:0.75rem;" target="_blank" rel="noopener noreferrer">🎧 Audio ↗</a>
+                      <a href="https://engineroom.raggiesoft.com/dsp-verification?artist=the-stardust-engine&album=${encodeURIComponent(t.albumSlug || '')}&track=${encodeURIComponent(t.trackSlug || '')}" class="btn" style="padding:0.25rem 0.55rem;font-size:0.75rem;" rel="noopener">📄 Affidavit ↗</a>
                     </td>
                   </tr>`
                   )
@@ -743,33 +750,92 @@ function buildStardustSite() {
 buildStardustSite();
 
 // Optional zero-dependency HTTP preview server (`npm run dev` / `npm run preview` -> `--serve`).
+// Hardened against Path Traversal (`CWE-22`), null-byte injection, symlink escapes,
+// unallowed HTTP methods (`405`), and wildcard interface binding (`127.0.0.1` loopback by default).
 if (process.argv.includes('--serve')) {
   const port = Number(process.env.PORT || 3005);
+  const host = process.env.HOST || '127.0.0.1';
+  const realDistRoot = fs.realpathSync(distDir);
+  const securityHeaders = {
+    'X-Content-Type-Options': 'nosniff',
+    'X-Frame-Options': 'DENY',
+    'Referrer-Policy': 'strict-origin-when-cross-origin',
+    'Permissions-Policy': 'accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()',
+    'Cross-Origin-Opener-Policy': 'same-origin'
+  };
   const server = http.createServer((req, res) => {
-    const urlPath = (req.url || '/').split('?')[0];
-    let filePath = path.join(distDir, urlPath);
-    if (fs.existsSync(filePath) && fs.statSync(filePath).isDirectory()) {
-      filePath = path.join(filePath, 'index.html');
-    } else if (!path.extname(filePath) && fs.existsSync(`${filePath}/index.html`)) {
-      filePath = `${filePath}/index.html`;
+    if (req.method !== 'GET' && req.method !== 'HEAD') {
+      res.writeHead(405, { ...securityHeaders, Allow: 'GET, HEAD', 'Content-Type': 'text/plain; charset=utf-8' });
+      res.end('405 Method Not Allowed');
+      return;
     }
-    if (!fs.existsSync(filePath)) {
-      res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
+    let decodedPath = '/';
+    try {
+      decodedPath = decodeURIComponent((req.url || '/').split('?')[0]);
+    } catch {
+      res.writeHead(400, { ...securityHeaders, 'Content-Type': 'text/plain; charset=utf-8' });
+      res.end('400 Bad Request');
+      return;
+    }
+    if (decodedPath.includes('\0')) {
+      res.writeHead(403, { ...securityHeaders, 'Content-Type': 'text/plain; charset=utf-8' });
+      res.end('403 Forbidden');
+      return;
+    }
+    const rawSegments = (req.url || '/').split('?')[0].split(/[\\/]/);
+    const decodedSegments = decodedPath.split(/[\\/]/);
+    if (
+      rawSegments.some((seg) => seg === '..' || /^%2e%2e$/i.test(seg)) ||
+      decodedSegments.some((seg) => seg === '..')
+    ) {
+      res.writeHead(403, { ...securityHeaders, 'Content-Type': 'text/plain; charset=utf-8' });
+      res.end('403 Forbidden');
+      return;
+    }
+    let candidatePath = path.resolve(realDistRoot, '.' + (decodedPath.startsWith('/') ? decodedPath : '/' + decodedPath));
+    if (candidatePath !== realDistRoot && !candidatePath.startsWith(realDistRoot + path.sep)) {
+      res.writeHead(403, { ...securityHeaders, 'Content-Type': 'text/plain; charset=utf-8' });
+      res.end('403 Forbidden');
+      return;
+    }
+    if (fs.existsSync(candidatePath) && fs.statSync(candidatePath).isDirectory()) {
+      candidatePath = path.join(candidatePath, 'index.html');
+    } else if (!path.extname(candidatePath) && fs.existsSync(path.join(candidatePath, 'index.html'))) {
+      candidatePath = path.join(candidatePath, 'index.html');
+    }
+    if (!fs.existsSync(candidatePath) || !fs.statSync(candidatePath).isFile()) {
+      res.writeHead(404, { ...securityHeaders, 'Content-Type': 'text/plain; charset=utf-8' });
       res.end('404 Not Found');
       return;
     }
-    const ext = path.extname(filePath);
+    const realCandidate = fs.realpathSync(candidatePath);
+    if (realCandidate !== realDistRoot && !realCandidate.startsWith(realDistRoot + path.sep)) {
+      res.writeHead(403, { ...securityHeaders, 'Content-Type': 'text/plain; charset=utf-8' });
+      res.end('403 Forbidden');
+      return;
+    }
+    const ext = path.extname(realCandidate).toLowerCase();
     const mime =
       ext === '.css'
         ? 'text/css; charset=utf-8'
         : ext === '.js'
           ? 'application/javascript; charset=utf-8'
-          : 'text/html; charset=utf-8';
-    res.writeHead(200, { 'Content-Type': mime });
-    res.end(fs.readFileSync(filePath));
+          : ext === '.json'
+            ? 'application/json; charset=utf-8'
+            : ext === '.xml'
+              ? 'application/xml; charset=utf-8'
+              : ext === '.txt'
+                ? 'text/plain; charset=utf-8'
+                : 'text/html; charset=utf-8';
+    res.writeHead(200, { ...securityHeaders, 'Content-Type': mime });
+    if (req.method === 'HEAD') {
+      res.end();
+      return;
+    }
+    res.end(fs.readFileSync(realCandidate));
   });
-  server.listen(port, () => {
-    console.log(`🚀 Stardust Engine preview server running at http://localhost:${port}`);
+  server.listen(port, host, () => {
+    console.log(`🚀 Stardust Engine preview server running at http://${host}:${port}`);
   });
 }
 

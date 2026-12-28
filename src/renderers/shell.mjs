@@ -48,6 +48,22 @@ export function escapeHtml(str) {
 }
 
 /**
+ * Serializes structured data into JSON that cannot prematurely terminate an
+ * enclosing HTML `<script type="application/ld+json">` tag.
+ *
+ * @param {any} data
+ * @returns {string}
+ */
+export function serializeSafeJsonForScript(data) {
+  return JSON.stringify(data)
+    .replace(/</g, '\\u003c')
+    .replace(/>/g, '\\u003e')
+    .replace(/&/g, '\\u0026')
+    .replace(/\u2028/g, '\\u2028')
+    .replace(/\u2029/g, '\\u2029');
+}
+
+/**
  * Wraps route body HTML inside the complete cosmic HTML5 document shell.
  *
  * @param {Object} opts
@@ -143,9 +159,10 @@ export function renderCosmicShell({
     <script>
       try {
         var storedScheme = localStorage.getItem('color-scheme');
-        document.querySelector('meta[name="color-scheme"]').content = storedScheme ?? 'light dark';
-        var resolvedBsTheme = (storedScheme === 'light' || storedScheme === 'dark')
-          ? storedScheme
+        var validScheme = (storedScheme === 'light' || storedScheme === 'dark') ? storedScheme : null;
+        document.querySelector('meta[name="color-scheme"]').content = validScheme || 'light dark';
+        var resolvedBsTheme = validScheme
+          ? validScheme
           : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
         document.documentElement.setAttribute('data-bs-theme', resolvedBsTheme);
         if (localStorage.getItem('cosmic-motion') === 'paused') {
@@ -173,7 +190,7 @@ export function renderCosmicShell({
     <meta name="twitter:description" content="${safeDesc}" />
     <meta name="twitter:image" content="${escapeHtml(ogImage)}" />
     <meta name="twitter:image:alt" content="${safeTitle}" />
-    <script type="application/ld+json">${JSON.stringify({
+    <script type="application/ld+json">${serializeSafeJsonForScript({
       '@context': 'https://schema.org',
       '@graph': [
         {
@@ -474,7 +491,7 @@ export function renderCosmicShell({
       </div>
     </footer>
 
-    <script src="/assets/cosmic-client.js?v=20261226c" defer></script>
+    <script src="/assets/cosmic-client.js?v=20261227a" defer></script>
     <script src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261216a" defer></script>
   </body>
 </html>`;
