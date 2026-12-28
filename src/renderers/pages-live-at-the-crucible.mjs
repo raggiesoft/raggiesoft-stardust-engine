@@ -7,25 +7,27 @@
  * What is this file?
  *   This ES Module compiles the complete public showcase website on
  *   `stardust.raggiesoft.com` for The Stardust Engine's career-spanning
- *   5-disc, 10-act, 60-song live concert recording, *Live at the Crucible*
- *   (recorded Saturday, May 21, 2016 inside Commonwealth Polytechnic
- *   Institute's 65,000-seat stadium in Blacksburg, Virginia):
+ *   6-disc, 12-act, 69-song live concert recording, *Live at the Crucible*
+ *   ("An Evening with The Stardust Engine", recorded Saturday, May 21, 2016
+ *   inside Commonwealth Polytechnic Institute's 65,000-seat stadium in
+ *   Blacksburg, Virginia):
  *
  *   1. `renderLiveAtTheCruciblePage(stardustAlbums)` (`/live-at-the-crucible`):
- *      Master 5-disc live concert overview featuring a 100% flush-left
- *      interior sidebar (`left: 0`), the May 21, 2016 event clock (`4:00 PM`
- *      Tailgate, `5:00 PM` Gates, `6:00–8:05 PM` Half 1, `8:05–8:40 PM`
- *      35-Minute Sunset Halftime Intermission, `8:40–11:18 PM` Half 2), an
- *      uncropped 5-disc sleeve gallery, 6 defining concert highlights, and
- *      all 60 songs grouped across Discs 1–5 with a Sunset Halftime divider
- *      between Disc 2 and Disc 3!
+ *      Master 6-disc live concert overview featuring a 100% flush-left
+ *      interior sidebar (`left: 0`), the May 21, 2016 evening clock (`12:00 PM`
+ *      Tailgate, `3:00 PM` Gates, `4:30–6:51 PM` Discs 1–2, `6:51–8:00 PM`
+ *      Sunset Dinner Intermission #1, `8:00–9:10 PM` Disc 3 Moon 1,
+ *      `9:10–9:35 PM` Planetarium Intermission #2, `9:35–10:36 PM` Disc 4
+ *      Moon 2, `10:36–11:00 PM` Living-Room Stage Conversion Intermission #3,
+ *      `11:00 PM–12:43 AM` Discs 5–6), an uncropped 6-disc sleeve gallery,
+ *      6 defining concert highlights, and all 69 songs grouped across Discs 1–6!
  *   2. `renderLiveAtTheCrucibleDiscPages(stardustAlbums)`
- *      (`/live-at-the-crucible/disc-1-...` through `disc-5-...`):
- *      Generates a dedicated SEO-slugged webpage for each of the 5 live
- *      compact discs, complete with its own 1:1 album cover hero, multi-
- *      paragraph concert essay, 3 disc-specific stage highlights, per-song
- *      jump links in the flush-left sidebar, live keyword search, and
- *      Previous / Next disc navigation.
+ *      (`/live-at-the-crucible/disc-1-...` through `disc-6-...`):
+ *      Generates a dedicated SEO-slugged webpage for each of the 6 live
+ *      compact discs (every CD strictly <= 74:00), complete with its own 1:1
+ *      album cover hero, multi-paragraph concert essay, 3 disc-specific stage
+ *      highlights, per-song jump links in the flush-left sidebar, live keyword
+ *      search, and Previous / Next disc navigation.
  *
  * Where does its data come from at build time?
  *   `scripts/build.mjs` reads `raggiesoft-assets/engine-room-records/catalog.json`
@@ -57,7 +59,7 @@ const CRUCIBLE_DISC_METADATA = {
     slug: 'disc-1-alma-mater-without-the-leash',
     shortTitle: 'Disc 1: Alma Mater & Without the Leash',
     shortLabel: 'Disc 1: Alma Mater & Unleashed',
-    eraBadge: '6:00–6:58 PM • Acts I & II (Half 1)',
+    eraBadge: '4:30–5:28 PM • Acts I & II (Set 1)',
     accentClass: 'card-accent-gold',
     iconClass: 'ph-duotone ph-lightning',
     headline:
@@ -105,7 +107,7 @@ const CRUCIBLE_DISC_METADATA = {
     slug: 'disc-2-john-and-erin-empty-arenas',
     shortTitle: 'Disc 2: John & Erin & Empty Arenas',
     shortLabel: 'Disc 2: John & Erin & 52–0',
-    eraBadge: '6:58–8:05 PM • Acts III & IV (Half 1 Closer)',
+    eraBadge: '5:45–6:51 PM • Acts III & IV (Golden Hour)',
     accentClass: 'card-accent-cyan',
     iconClass: 'ph-duotone ph-users-four',
     headline:
@@ -150,146 +152,194 @@ const CRUCIBLE_DISC_METADATA = {
     ]
   },
   3: {
-    slug: 'disc-3-ad-astra-twin-moons-suite',
-    shortTitle: 'Disc 3: Ad Astra & Twin Moons Suite',
-    shortLabel: 'Disc 3: Ad Astra & Twin Moons',
-    eraBadge: '8:40–9:50 PM • Acts V & VI (Half 2 Launch)',
-    accentClass: 'card-accent-violet',
+    slug: 'disc-3-sanctuary-moon-1-planetarium',
+    shortTitle: 'Disc 3: Sanctuary (Moon 1 Planetarium)',
+    shortLabel: 'Disc 3: Sanctuary (Moon 1)',
+    eraBadge: '8:00–9:10 PM • Acts V & VI (Moon 1)',
+    accentClass: 'card-accent-cyan',
     iconClass: 'ph-duotone ph-planet',
     headline:
-      'Disc 3 — Live at the Crucible: Twin Moons (Complete 12-Song Planetarium Suite)',
+      'Disc 3 — Live at the Crucible: Sanctuary (Moon 1 Planetarium Suite)',
     coverArtUrl:
-      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-twin-moons/album-art.jpg',
+      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-sanctuary-moon-1/album-art.jpg',
     ogImageUrl:
-      'https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-3-ad-astra-twin-moons-suite-og.jpg',
+      'https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-3-sanctuary-moon-1-planetarium-og.jpg',
     coverAlt:
-      'Cover artwork for Live at the Crucible: Twin Moons (Disc 3) by The Stardust Engine — showing twin sapphire and molten-crimson moons in a deep-space nebula above 65,000 glowing stadium wristbands',
-    seoTitle: 'Disc 3: Twin Moons (12-Song Suite) | Live at the Crucible',
+      'Cover artwork for Live at the Crucible: Sanctuary (Disc 3) by The Stardust Engine — showing a luminous sapphire Moon 1 and shimmering Goldilocks orbital ring above 65,000 glowing stadium wristbands',
+    seoTitle: 'Disc 3: Sanctuary (Moon 1) | Live at the Crucible',
     seoDescription:
-      'Explore Disc 3 of Live at the Crucible (Twin Moons, 12 tracks): Escape Velocity (Ad Astra), Plastic Sky, Tidal Lock, Mile Marker 98, Atmosphere & Touchdown!',
+      'Explore Disc 3 of Live at the Crucible (Sanctuary, 11 tracks): Escape Velocity, Silent Ocean, Goldilocks Zone & 120-voice CPI Theatre Company Choir!',
     summary:
-      'Launching at 8:40 PM in true astronomical darkness right after the 35-minute Sunset Halftime reset, all four stadium floodlight towers stay dark while 65,000 LED wristbands turn The Crucible into a living deep-space nebula for an unbroken 79-minute (78:50), 12-song planetarium journey: Cassidy\'s 6-song Zero-G orbit ("Escape Velocity [Ad Astra]," the continuous 17:32 three-song Planetarium Rotunda suite "Apoapsis" → "Second Apoapsis" → "The Spectrum," Starfield Calibration\'s "Plastic Sky," and "Moon 1: Tidal Lock") balanced 6-and-6 by Ryan\'s Heavy-Friction orbit ("Moon 2: Roche Limit," "Impact [Mile Marker 98]," "Mayday," Engine Room Records\' 100th official 2026 QTAHP recording "Star City: Orbital Ward," Starfield Calibration\'s finalized "Atmosphere" re-entry burn, and "Twin Moons: Touchdown").',
-    standaloneSlug: '2016-live-at-the-crucible-twin-moons',
-    standaloneLabel: 'Open Standalone "Twin Moons" Live Album',
+      'Launching at 8:00 PM across Blacksburg\'s 8:28 PM sunset into pitch-black mountain starlight right after the Sunset Dinner Intermission, all four stadium floodlight towers stay dark while 65,000 sapphire and emerald-gold wristbands turn The Crucible into an open-air planetarium for Cassidy\'s complete 11-song, 69:46 Moon 1 Zero-G journey: "Escape Velocity (Ad Astra)," the continuous 17:31 Planetarium Rotunda trio ("Apoapsis" → "Second Apoapsis" → "The Spectrum"), "Plastic Sky," "Moon 1: Tidal Lock," the Planetarium Narrator\'s opening welcome on "Periapsis (Closest Approach)," the Sea of Tranquility ballad "Silent Ocean (Mare Tranquillitatis)," "The Penumbra," "Goldilocks Zone," and the 120-voice CPI Theatre Company & University Choir finale on "Sanctuary: Zero G."',
+    standaloneSlug: '2016-live-at-the-crucible-sanctuary-moon-1',
+    standaloneLabel: 'Open Standalone "Sanctuary" Live Album',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-4-acts-iii-iv-ad-astra-cosmic-tidal-lock-mile-marker-98',
     companionBookLabel: 'Read Book 6, Part 4: Escape Velocity (Ad Astra) & Twin Moons',
     extendedEssay: [
-      'Scheduling the thirty-five-minute Sunset Halftime Intermission from 8:05 to 8:40 PM paid a double dividend: Ryan and Cassidy returned from Holly\'s green room completely rested on a fresh Protocol T-10 clock, and Blacksburg\'s 8:28 PM sunset had deepened into pitch-black Appalachian starlight. With all four stadium floodlight towers switched completely off, The Crucible became the largest open-air planetarium dome on Earth.',
-      'Without a single word of stage banter, forty-nine-year-old Cassidy stepped alone to the dark center lip of the stage for the first-ever live concert performance of her thirteen-minute-and-three-second progressive rock autobiography, "Escape Velocity (Ad Astra)." From the stark white searchlight bars of Movement I ("The Cage") and Ryan\'s instantaneous master kill-switch Main Engine Cutoff at 6:30—where sixty-five thousand wristbands bloomed simultaneously into a swirling crimson, sapphire, ultraviolet, and solar-gold galaxy—to sixty-five thousand voices roaring "HELD BY THE SUN!" on Movement IV\'s exoplanet arrival, Track 3-01 fulfills a twenty-one-year dream before gliding directly into the unbroken 17:32 Planetarium Rotunda suite ("Apoapsis" → "Second Apoapsis" → "The Spectrum [True Color]"), Starfield Calibration\'s "Plastic Sky," and "Moon 1: Tidal Lock."',
-      'Expanded to a perfectly symmetrical twelve-song, seventy-nine-minute (78:50) Red Book CD arc, Ryan\'s six-song Moon 2 orbit confronts the December 10, 1990 Interstate 81 crash across "Moon 2: Roche Limit," "Impact (Mile Marker 98)," and "Mayday: The Intercept"—culminating on Track 3-10 ("Star City: Orbital Ward," honored in the Engine Room Records master ledger as official 2026 recording #100, QTAHP2600100), where Cassidy and all sixty-five thousand Forgers refuse to let Ryan sing his Protocol T-10 survival routine alone, trading every verse and chorus line across seven minutes and twenty-one seconds right before "Atmosphere" ignites their glowing heat-shield re-entry into "Twin Moons: Touchdown."'
+      'Timed precisely to Blacksburg\'s 8:28 PM May 21 sunset right after the relaxed Sunset Dinner Intermission, Disc 3 begins at 8:00 PM with Ryan and Cassidy completely refreshed. As twilight deepens into pitch-black Appalachian starlight and all four stadium floodlight towers stay off, forty-nine-year-old Cassidy steps to the center stage edge for the 13:03 live premiere of "Escape Velocity (Ad Astra)"—culminating in sixty-five thousand voices roaring "HELD BY THE SUN!" before gliding without a seam across the 17:31 Planetarium Rotunda Suite ("Apoapsis" → "Second Apoapsis" → "The Spectrum [True Color]"), "Plastic Sky," and "Moon 1: Tidal Lock."',
+      'Now under full mountain stars, the Engine Room Records Planetarium Narrator welcomes sixty-five thousand fans to the Sanctuary exhibition at the top of "Periapsis (Closest Approach)" before Cassidy slows the stadium heartbeat down to a whisper for "Silent Ocean (Mare Tranquillitatis)"—sharing how gazing up at the Sea of Tranquility from Progress Street inspired the entire Planetarium.',
+      'After the Planetarium Narrator\'s eclipse warning plunges every wristband dark across "The Penumbra," sixty-five thousand emerald-and-gold lights burst back to life on "Goldilocks Zone"—leading into the monumental Moon 1 finale "Sanctuary: Zero G," where the 120-member CPI Department of Theatre Arts Company & University Choir fills the eight-tier stage risers to sing "Welcome to the Sanctuary, welcome to the clear!" before the narrator announces the 25-minute Planetarium Intermission.'
     ],
     sessionHighlights: [
       {
-        badge: 'Track 3-01 & Tracks 3-02→3-04 • 13:03 Debut & 17:32 Gapless Suite',
-        title: '"Escape Velocity (Ad Astra)" Into the Continuous Apoapsis Suite',
-        body: 'After 65,000 voices roar "HELD BY THE SUN!" on the live premiere of "Escape Velocity (Ad Astra)," tracks 3-02, 3-03, and 3-04 flow without a seam across 17 minutes and 32 seconds of continuous progressive space-rock—followed by Starfield Calibration\'s "Plastic Sky" and "Moon 1: Tidal Lock."'
+        badge: 'Tracks 3-01 to 3-04 • 13:03 Debut & 17:31 Gapless Suite',
+        title: '"Escape Velocity (Ad Astra)" Into the Continuous Rotunda Trio',
+        body: 'After 65,000 voices roar "HELD BY THE SUN!" on "Escape Velocity (Ad Astra)," tracks 3-02, 3-03, and 3-04 flow without a seam across 17 minutes and 31 seconds of continuous space-rock as twilight turns to night.'
       },
       {
-        badge: 'Track 3-10 • Catalog Milestone QTAHP2600100 (Song #100)',
-        title: 'Ryan, Cassidy & 65,000 Forgers Share Every Line of "Star City: Orbital Ward"',
-        body: 'Commemorated as Engine Room Records\' 100th official 2026 QTAHP recording (QTAHP2600100), this 7:21 stadium power ballad transforms Ryan\'s solitary 1990 hospital memory into a three-way vocal exchange as brother, sister, and 65,000 fans trade every four-hour and fifteen-minute survival line.'
+        badge: 'Tracks 3-07 to 3-10 • Sea of Tranquility & Goldilocks Sunrise',
+        title: 'Planetarium Narrator Welcome, "Silent Ocean" & "Goldilocks Zone"',
+        body: 'Following the Planetarium Narrator\'s opening greeting on "Periapsis," Cassidy performs the Sea of Tranquility vacuum ballad "Silent Ocean" and breaks out of the shadow of "The Penumbra" into "Goldilocks Zone."'
       },
       {
-        badge: 'Tracks 3-07 to 3-12 • Ryan\'s Moon 2 Orbit & Atmospheric Re-Entry',
-        title: 'From "Roche Limit" & Mile Marker 98 Through "Atmosphere" to Touchdown',
-        body: 'Even on Ryan\'s heaviest Moon 2 tracks ("Roche Limit," "Impact," and "Mayday"), Cassidy steps up beside her brother on the bridges and harmonies before their finalized Starfield Calibration arrangement of "Atmosphere" burns home into "Twin Moons: Touchdown."'
+        badge: 'Track 3-11 • 120-Voice CPI Theatre Company & Choir Finale',
+        title: 'Massive Theatrical Harmony on "Sanctuary: Zero G" Into Intermission #2',
+        body: 'Joined on the risers by 120 CPI theatre and choir vocalists alongside Ryan\'s intercepted radio transmission, "Sanctuary: Zero G" closes with the Planetarium Narrator announcing the 25-minute Planetarium Intermission.'
       }
     ]
   },
   4: {
-    slug: 'disc-4-our-own-frequency-after-the-show',
-    shortTitle: 'Disc 4: Our Own Frequency & After the Show',
-    shortLabel: 'Disc 4: Our Own Frequency',
-    eraBadge: '9:50–10:35 PM • Acts VII & VIII',
+    slug: 'disc-4-mile-marker-98-moon-2-planetarium',
+    shortTitle: 'Disc 4: Mile Marker 98 (Moon 2 Planetarium)',
+    shortLabel: 'Disc 4: Mile Marker 98',
+    eraBadge: '9:35–10:36 PM • Acts VII & VIII (Moon 2)',
+    accentClass: 'card-accent-violet',
+    iconClass: 'ph-duotone ph-meteor',
+    headline:
+      'Disc 4 — Live at the Crucible: Mile Marker 98 (Moon 2 Planetarium Suite)',
+    coverArtUrl:
+      'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-mile-marker-98-moon-2/album-art.jpg',
+    ogImageUrl:
+      'https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-4-mile-marker-98-moon-2-planetarium-og.jpg',
+    coverAlt:
+      'Cover artwork for Live at the Crucible: Mile Marker 98 (Disc 4) by The Stardust Engine — showing a fracturing molten-crimson Moon 2 crossing the Roche Limit above 65,000 crimson and amber stadium wristbands',
+    seoTitle: 'Disc 4: Mile Marker 98 (Moon 2) | Live at the Crucible',
+    seoDescription:
+      'Explore Disc 4 of Live at the Crucible (Mile Marker 98, 10 tracks): Roche Limit, Fragmentation, Star City: Orbital Ward, Artificial Gravity & Touchdown!',
+    summary:
+      'Returning at 9:35 PM from the 25-minute Planetarium Intermission (making the narrator\'s "Welcome back to the Engine Room Records Planetarium" 100% literal!), Ryan and Cassidy steer the complete 10-song, 61:01 Moon 2 Heavy-Friction orbit across "Moon 2: Roche Limit," Tyler\'s snare crack cutting off the narrator on "Fragmentation: Debris Field," "Impact (Mile Marker 98)," "Mayday: The Intercept," catalog milestone #100 "Star City: Orbital Ward," "The Anchor\'s Hold," "The Penumbra: Transit," "Artificial Gravity," "Atmosphere," and "Twin Moons: Touchdown."',
+    standaloneSlug: '2016-live-at-the-crucible-mile-marker-98-moon-2',
+    standaloneLabel: 'Open Standalone "Mile Marker 98" Live Album',
+    companionBookUrl:
+      'https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-4-acts-iii-iv-ad-astra-cosmic-tidal-lock-mile-marker-98',
+    companionBookLabel: 'Read Book 6, Part 4: Roche Limit, Star City & Touchdown',
+    extendedEssay: [
+      'Returning refreshed at 9:35 PM after the 25-minute Planetarium Intermission, fifty-two-year-old Ryan O\'Connell opens Disc 4 with thirteen and a half seconds of unaccompanied screaming electric guitar on "Moon 2: Roche Limit" (with Cassidy jumping in on both pre-choruses!) before the Planetarium Narrator\'s calm structural-failure report on "Fragmentation: Debris Field" is blown wide open by Tyler Wright\'s snare crack straight into "Impact (Mile Marker 98)" and "Mayday: The Intercept."',
+      'At the heart of Disc 4 stands Track 4-05 ("Star City: Orbital Ward," 7:21—celebrated in the Engine Room Records master ledger as official 2026 recording #100), where Cassidy and all sixty-five thousand Forgers refuse to let Ryan sing his hospital survival routine alone, followed by Ryan\'s quiet spoken tribute to Cassidy sleeping in the corner of his hospital ward on the heavy 1980s power ballad "The Anchor\'s Hold."',
+      'Mirroring Disc 3\'s celestial arc from the co-pilot seat, brother and sister trade blistering distorted guitar and icy analog synthesizer solos through "The Penumbra: Transit," Ryan rests an acoustic six-string across the lap of his wheelchair to tell the story of 1991 on "Artificial Gravity" (his direct counterpart to Cassidy\'s "Goldilocks Zone"), and the finalized Starfield Calibration arrangement of "Atmosphere" burns home into the Planetarium Narrator\'s warm farewell on "Twin Moons: Touchdown."'
+    ],
+    sessionHighlights: [
+      {
+        badge: 'Tracks 4-01 to 4-04 • Crossing the Roche Limit After Intermission',
+        title: '"Roche Limit" Into the Shattered Snare Crack of "Fragmentation"',
+        body: 'Right after the Planetarium Intermission, Ryan\'s screaming guitar on "Moon 2: Roche Limit" leads into the narrator\'s calm telemetry alert on "Fragmentation: Debris Field"—cut off mid-sentence by arena-rock thunder into "Impact" and "Mayday."'
+      },
+      {
+        badge: 'Tracks 4-05 & 4-06 • Recording #100 & Hospital Tribute',
+        title: '65,000 Voices on "Star City: Orbital Ward" Into "The Anchor\'s Hold"',
+        body: 'After brother, sister, and 65,000 fans trade every survival line across 7:21 of "Star City: Orbital Ward," Ryan dedicates "The Anchor\'s Hold" to Cassidy for refusing to leave his December 1990 hospital room.'
+      },
+      {
+        badge: 'Tracks 4-07 to 4-10 • Twin-Moon Mirrors & Safe Touchdown',
+        title: '"The Penumbra: Transit," "Artificial Gravity" & "Atmosphere" Home',
+        body: 'Answering Disc 3\'s "The Penumbra" and "Goldilocks Zone" with sibling guitar-and-synth solos and seated six-string resilience, Disc 4 ignites "Atmosphere" straight into "Twin Moons: Touchdown."'
+      }
+    ]
+  },
+  5: {
+    slug: 'disc-5-our-own-frequency-after-the-show',
+    shortTitle: 'Disc 5: Our Own Frequency & After the Show',
+    shortLabel: 'Disc 5: Our Own Frequency',
+    eraBadge: '11:00–11:40 PM • Acts IX & X',
     accentClass: 'card-accent-emerald',
     iconClass: 'ph-duotone ph-piano-keys',
     headline:
-      'Disc 4 — Live at the Crucible: Our Own Frequency (Acts VII & VIII)',
+      'Disc 5 — Live at the Crucible: Our Own Frequency (Acts IX & X)',
     coverArtUrl:
       'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-our-own-frequency/album-art.jpg',
     ogImageUrl:
-      'https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-4-our-own-frequency-after-the-show-og.jpg',
+      'https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-5-our-own-frequency-after-the-show-og.jpg',
     coverAlt:
-      'Cover artwork for Live at the Crucible: Our Own Frequency (Disc 4) by The Stardust Engine — showing Ryan O\'Connell fingerpicking acoustic guitar in his manual wheelchair beside Cassidy O\'Connell at her black grand piano under warm living-room spotlights surrounded by 65,000 candlelights',
-    seoTitle: 'Disc 4: Our Own Frequency | Live at the Crucible',
+      'Cover artwork for Live at the Crucible: Our Own Frequency (Disc 5) by The Stardust Engine — showing Ryan O\'Connell fingerpicking acoustic guitar in his manual wheelchair beside Cassidy O\'Connell at her black grand piano under warm living-room spotlights surrounded by 65,000 candlelights',
+    seoTitle: 'Disc 5: Our Own Frequency | Live at the Crucible',
     seoDescription:
-      'Explore Disc 4 of Live at the Crucible (Our Own Frequency, 9 tracks): 6 bare piano-and-guitar songs, Summer Festival reveal & After the Show\'s 0:44 crash-in!',
+      'Explore Disc 5 of Live at the Crucible (Our Own Frequency, 9 tracks): 6 bare piano-and-guitar songs, Summer Festival reveal & After the Show\'s 0:44 crash-in!',
     summary:
-      'Dims the entire 65,000-seat stadium down to two warm living-room spotlights as Evan, Tyler, and the Orbital Crew step backstage, leaving Ryan\'s manual wheelchair locked hip-to-hip beside Cassidy\'s black grand piano for six bare acoustic-and-piano songs ("Our Own Frequency," "Upright & Amplifier," "Ten Years in the Quiet," "Brother\'s Keeper" with the August 2017 Blacksburg Summer Festival announcement, "Safe Person," and "Still Your Safe Person")—before "After the Show" bridges from 44 seconds of bare piano and six-string straight into Tyler\'s thunderous gated drum fill and the full band\'s electric return on "Echoes in the Wire" and "Worlds Apart."',
+      'Returning at 11:00 PM after Intermission #3\'s living-room stage conversion, the entire 65,000-seat stadium dims to two warm amber spotlights with Ryan\'s manual wheelchair locked hip-to-hip beside Cassidy\'s black grand piano for six bare acoustic-and-piano songs ("Our Own Frequency," "Upright & Amplifier," "Ten Years in the Quiet," "Brother\'s Keeper" with the August 2017 Blacksburg Summer Festival announcement, "Safe Person," and "Still Your Safe Person")—before "After the Show" crashes electric at 0:44 into "Echoes in the Wire" and "Worlds Apart."',
     standaloneSlug: '2016-live-at-the-crucible-our-own-frequency',
     standaloneLabel: 'Open Standalone "Our Own Frequency" Live Album',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-5-act-v-our-own-frequency-brother-s-keeper-the-summer-festival',
     companionBookLabel: 'Read Book 6, Part 5: Brother\'s Keeper & Summer Festival',
     extendedEssay: [
-      'When "Twin Moons: Touchdown" lands safely back in Earth\'s gravity at 9:50 PM, twins Evan and Tyler Wright wrap Ryan and Cassidy in a long hug at center stage and walk off into the wings alongside the entire Orbital Crew. Every towering amplifier stack and orbital truss goes dark until only two warm amber living-room spotlights remain over Cassidy\'s gleaming black acoustic grand piano and Ryan\'s manual wheelchair locked flush against the left side of her bench.',
-      'Across Tracks 4-01 through 4-06, sixty-five thousand people turn the loudest college football stadium in Virginia into a pin-drop Blacksburg living room. Returning to the exact Stage-1 piano-and-six-string setup where every song in their lives began on Draper Road in 1979, brother and sister play "Our Own Frequency," "Upright & Amplifier," and a stripped-down acoustic "Ten Years in the Quiet" before Ryan speaks with unfiltered honesty about T10 daily care, human bed-rails, ending global road touring after tonight, and launching the annual free Blacksburg Summer Festival starting August 2017—leading into sixty-five thousand quiet white phone lights on "Brother\'s Keeper," "Safe Person," and "Still Your Safe Person."',
-      'Then comes one of the most magical transitions of the entire concert on Track 4-07 ("After the Show"). Staying seated in their two amber spotlights right "after the show" of their six-song acoustic sanctuary set, Ryan and Cassidy play the opening forty-four seconds of their 1989 album closer on bare grand piano and acoustic guitar—until 0:44, when Tyler\'s colossal gated-reverb drum fill detonates out of the dark and the full electric stadium band crashes in with the Without the Leash slower-rocker anthem arrangement, soaring straight into "Echoes in the Wire" and "Worlds Apart"!'
+      'Following Intermission #3\'s twenty-four-minute stage conversion and quiet sensory reset after "Twin Moons: Touchdown," Disc 5 opens at 11:00 PM under two solitary warm amber living-room spotlights over Cassidy\'s gleaming black acoustic grand piano and Ryan\'s manual wheelchair locked flush against the left side of her bench.',
+      'Across Tracks 5-01 through 5-06, sixty-five thousand people turn the loudest college football stadium in Virginia into a pin-drop Blacksburg living room. Returning to the exact Stage-1 piano-and-six-string setup where every song in their lives began on Draper Road in 1979, brother and sister play "Our Own Frequency," "Upright & Amplifier," and a stripped-down acoustic "Ten Years in the Quiet" before Ryan speaks with unfiltered honesty about T10 daily care, human bed-rails, ending global road touring after tonight, and launching the annual free Blacksburg Summer Festival starting August 2017—leading into sixty-five thousand quiet white phone lights on "Brother\'s Keeper," "Safe Person," and "Still Your Safe Person."',
+      'Then comes one of the most magical transitions of the entire concert on Track 5-07 ("After the Show"). Staying seated in their two amber spotlights right "after the show" of their six-song acoustic sanctuary set, Ryan and Cassidy play the opening forty-four seconds of their 1989 album closer on bare grand piano and acoustic guitar—until 0:44, when Tyler\'s colossal gated-reverb drum fill detonates out of the dark and the full electric stadium band crashes in with the Without the Leash slower-rocker anthem arrangement, soaring straight into "Echoes in the Wire" and "Worlds Apart"!'
     ],
     sessionHighlights: [
       {
-        badge: 'Tracks 4-01 to 4-03 • Back to Draper Road Stage 1',
+        badge: 'Tracks 5-01 to 5-03 • Back to Draper Road Stage 1',
         title: 'Just a Grand Piano, a Six-String & Sixty-Five Thousand Friends',
         body: 'Never toured upon its quiet Tuesday-morning upload in 2008, Our Own Frequency finally reaches a live audience—"Upright & Amplifier" celebrating the exact piano-first songwriting ritual Ryan and Cassidy have shared since age fifteen and twelve.'
       },
       {
-        badge: 'Tracks 4-04 to 4-06 • "We Aren\'t Retiring—Come to Blacksburg!"',
+        badge: 'Tracks 5-04 to 5-06 • "We Aren\'t Retiring—Come to Blacksburg!"',
         title: '"Brother\'s Keeper," The Summer Festival & "Still Your Safe Person"',
         body: 'Before "Brother\'s Keeper," Ryan announces the end of exhausting global bus-and-hotel tours and Cassidy unveils the annual August Blacksburg Summer Festival—followed by back-to-back acoustic renditions of "Safe Person" and "Still Your Safe Person."'
       },
       {
-        badge: 'Tracks 4-07 to 4-09 • The 0:44 Electric Stadium Crash-In',
+        badge: 'Tracks 5-07 to 5-09 • The 0:44 Electric Stadium Crash-In',
         title: '"After the Show" Bridges Acoustic Quiet Into Arena Thunder',
         body: 'Beginning right "after the show" of their acoustic duo set on bare piano and acoustic guitar, "After the Show" erupts at 0:44 on Tyler\'s gated drum fill into a swaying full-band lighter anthem, setting up "Echoes in the Wire" and "Worlds Apart."'
       }
     ]
   },
-  5: {
-    slug: 'disc-5-saturday-night-lights-operation-anvil',
-    shortTitle: 'Disc 5: Saturday Night Lights & Operation Anvil',
-    shortLabel: 'Disc 5: Huckleberry & Anvil',
-    eraBadge: '10:35–11:18 PM • Acts IX & X (Grand Finale)',
+  6: {
+    slug: 'disc-6-saturday-night-lights-operation-anvil',
+    shortTitle: 'Disc 6: Saturday Night Lights & Operation Anvil',
+    shortLabel: 'Disc 6: Huckleberry & Anvil',
+    eraBadge: '11:45 PM–12:43 AM • Acts XI & XII (Midnight Finale)',
     accentClass: 'card-accent-gold',
     iconClass: 'ph-duotone ph-fire',
     headline:
-      'Disc 5 — Live at the Crucible: Operation Anvil (Acts IX & X)',
+      'Disc 6 — Live at the Crucible: Operation Anvil (Acts XI & XII)',
     coverArtUrl:
       'https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-operation-anvil/album-art.jpg',
     ogImageUrl:
-      'https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-5-saturday-night-lights-operation-anvil-og.jpg',
+      'https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-6-saturday-night-lights-operation-anvil-og.jpg',
     coverAlt:
-      'Cover artwork for Live at the Crucible: Operation Anvil (Disc 5) by The Stardust Engine — showing blazing fourth-quarter floodlights, sweeping rainbow LED wristbands, 300 Marching Forgers, and midnight fireworks over the Gothic arches',
-    seoTitle: 'Disc 5: Operation Anvil | Live at the Crucible',
+      'Cover artwork for Live at the Crucible: Operation Anvil (Disc 6) by The Stardust Engine — showing blazing fourth-quarter floodlights, sweeping rainbow LED wristbands, 300 Marching Forgers, and midnight fireworks over the Gothic arches',
+    seoTitle: 'Disc 6: Operation Anvil | Live at the Crucible',
     seoDescription:
-      'Explore Disc 5 of Live at the Crucible (Operation Anvil, 11 tracks): Huckleberry Trail, 300-horn Electric Color & The Flight Path with Crimson Node!',
+      'Explore Disc 6 of Live at the Crucible (Operation Anvil, 11 tracks): Huckleberry Trail, 300-horn Electric Color & The Flight Path with Crimson Node!',
     summary:
-      'Throws all four Ironstone floodlight towers on at 100% fourth-quarter daylight for the concert debut of "Saturday Night Lights: The Crucible," "Progress Street," "Route 1: Midnight Headlights," and Forger Nation\'s spontaneous 65,000-voice takeover of "Neon on the Huckleberry Trail"—sprinting through "Neon Hearts," "My Anchor Holds," "Reignition," "Where the Stars Still Burn," and two unforgettable false endings ("Last Bus Home" into Operation Anvil\'s 300-horn Stadium Rock reclamation of "Electric Color") before welcoming Charlottesville labelmates Crimson Node onto stage alongside all 300 CPI Marching Forgers for the true 60th-song concert finale, "The Flight Path."',
+      'Throws all four Ironstone floodlight towers on at 100% fourth-quarter daylight at 11:45 PM for the concert debut of "Saturday Night Lights: The Crucible," "Progress Street," "Route 1: Midnight Headlights," and Forger Nation\'s spontaneous 65,000-voice takeover of "Neon on the Huckleberry Trail"—sprinting across midnight through "Neon Hearts," "My Anchor Holds," "Reignition," "Where the Stars Still Burn," and two unforgettable false endings ("Last Bus Home" into Operation Anvil\'s 300-horn Stadium Rock reclamation of "Electric Color") before welcoming Charlottesville labelmates Crimson Node onto stage alongside all 300 CPI Marching Forgers for the true 69th-song concert finale, "The Flight Path."',
     standaloneSlug: '2016-live-at-the-crucible-operation-anvil',
     standaloneLabel: 'Open Standalone "Operation Anvil" Live Album',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-6-act-vi-neon-on-the-huckleberry-trail-saturday-night-lights',
     companionBookLabel: 'Read Book 6, Parts 6–7: Huckleberry Trail & Operation Anvil',
     extendedEssay: [
-      'At 10:35 PM, the instant "Worlds Apart" fades out on Disc 4, every massive floodlight bank high atop the east and west Ironstone towers blazes back on at one hundred percent fourth-quarter power. With sixty-five thousand fans holding four fingers high in the night air, Ryan and Cassidy keep a twelve-year promise by playing 2004\'s stadium jump-around anthem "Saturday Night Lights: The Crucible" live at a concert for the very first time—sprinting straight through "Progress Street: Where the Fire Began" and "Route 1: Midnight Headlights."',
-      'Then Marcus Vance hands Ryan his twelve-string electric guitar, and without a single word of introduction, Ryan chimes the opening arpeggio of "Neon on the Huckleberry Trail." Primed two and a half hours earlier when they hijacked "Empty Arenas" before Halftime, sixty-five thousand Blacksburg neighbors, students, and alumni—from undergrads in The Anvil to eighty-year-old Class of 1956 alumnus Santa Walt Pendleton at the Section 104 railing—drown out the stage monitors completely, prompting Ryan\'s joyous shout ("Take it, Forger Nation! It\'s yours!") as brother and sister step back and let the valley carry the chorus.',
-      'Following "Neon Hearts," candlelight-gold "My Anchor Holds," "Reignition: Lights Up on Progress Street," and the sweeping horizon of "Where the Stars Still Burn," Disc 5 stages two back-to-back false endings before the true 7:17 curtain call. First, Ryan flips his amplifier toggle switch down on "Last Bus Home: Lights Out on Progress Street" (False Ending #1), plunging the stadium into pitch black while all three hundred CPI Marching Forgers file silently back onto the darkened risers under their $300,000 tuition-escrow NDA ("Exercise 87-B") to reclaim "Electric Color" in thirty-tier rainbow glory. And when Cassidy shouts "Goodnight!" at the end of "Electric Color" (False Ending #2), none of the three hundred Marching Forgers pack up their horns: fourteen years after five CPI Ironheads wore UP Navy Blue and Old Gold into Charlottesville\'s Chancellery to introduce Crimson Node right after "Electric Color," Emily Miller, Courtney Evans Miller, Shiloh Brooks, Jessica Brooks, and Rachel Miller take The Crucible stage in CPI Maroon and Burnt Orange cotton tees—while out at the Front-of-House soundboard, overwhelmed producer Matt Miller cries happy tears as Dr. Sarah Miller and Holly O\'Connell (after receiving permission from Sarah and Matt\'s double-tap) kneel on either side of his wheelchair to calm him down together while retiring 27-year veteran engineer Gordy solo-pilots the entire 64-channel stadium soundboard—65,000 Forgers trading chorus lines with Cassidy, Emily, and Courtney at 4:15, Shiloh and Ryan shredding a blazing twin-lead guitar duel at 5:36, and all 300 Marching Forgers closing Song #60 on "The Flight Path."'
+      'At 11:45 PM inside CPI\'s own non-corporate stadium cathedral, every massive floodlight bank high atop the east and west Ironstone towers blazes back on at one hundred percent fourth-quarter power. With sixty-five thousand fans holding four fingers high in the night air, Ryan and Cassidy keep a twelve-year promise by playing 2004\'s stadium jump-around anthem "Saturday Night Lights: The Crucible" live at a concert for the very first time—sprinting straight through "Progress Street: Where the Fire Began" and "Route 1: Midnight Headlights."',
+      'Then Marcus Vance hands Ryan his twelve-string electric guitar, and without a single word of introduction, Ryan chimes the opening arpeggio of "Neon on the Huckleberry Trail." Primed hours earlier when they hijacked "Empty Arenas," sixty-five thousand Blacksburg neighbors, students, and alumni—from undergrads in The Anvil to eighty-year-old Class of 1956 alumnus Santa Walt Pendleton at the Section 104 railing—drown out the stage monitors completely, prompting Ryan\'s joyous shout ("Take it, Forger Nation! It\'s yours!") as brother and sister step back and let the valley carry the chorus.',
+      'Following "Neon Hearts," candlelight-gold "My Anchor Holds," "Reignition: Lights Up on Progress Street," and the sweeping midnight horizon of "Where the Stars Still Burn," Disc 6 stages two back-to-back false endings before the true 7:17 curtain call. First, Ryan flips his amplifier toggle switch down on "Last Bus Home: Lights Out on Progress Street" (False Ending #1), plunging the stadium into pitch black while all three hundred CPI Marching Forgers file silently back onto the darkened risers under their $300,000 tuition-escrow NDA ("Exercise 87-B") to reclaim "Electric Color" in thirty-tier rainbow glory. And when Cassidy shouts "Goodnight!" at the end of "Electric Color" (False Ending #2), none of the three hundred Marching Forgers pack up their horns: fourteen years after five CPI Ironheads wore UP Navy Blue and Old Gold into Charlottesville\'s Chancellery to introduce Crimson Node right after "Electric Color," Emily Miller, Courtney Evans Miller, Shiloh Brooks, Jessica Brooks, and Rachel Miller roll up the accessible stage ramp in CPI Maroon and Burnt Orange cotton tees—while out at the Front-of-House soundboard, overwhelmed producer Matt Miller cries happy tears as Dr. Sarah Miller and Holly O\'Connell kneel on either side of his wheelchair to calm him down together while retiring veteran engineer Gordy solo-pilots all sixty-four channels across Cassidy, Emily, and Courtney\'s 4:15 crowd trade-off, Shiloh and Ryan\'s 5:36 twin-lead shred, and Song #69, "The Flight Path."'
     ],
     sessionHighlights: [
       {
-        badge: 'Tracks 5-01 to 5-04 • Fourth-Quarter Floodlights & Home',
+        badge: 'Tracks 6-01 to 6-04 • Fourth-Quarter Floodlights & Home',
         title: '"Take It, Forger Nation! It\'s Yours!" on Huckleberry Trail',
         body: 'In out-of-state arenas, 99% of the crowd listened politely to a song about a six-mile paved bike path. Inside The Crucible, sixty-five thousand locals claim "Neon on the Huckleberry Trail" so loudly that Ryan and Cassidy step completely off their mics.'
       },
       {
-        badge: 'Tracks 5-09 & 5-10 • Two Back-to-Back False Endings',
+        badge: 'Tracks 6-09 & 6-10 • Two Back-to-Back False Endings',
         title: '"Last Bus Home" Blackout Into 300-Horn "Electric Color"',
         body: 'After Ryan\'s toggle-switch click on "Last Bus Home" (False Ending #1), three hundred Marching Forgers unleash 77 seconds of mystery 1980s rock-and-brass thunder until 1:40—when Cassidy reveals "Electric Color" and shouts "Goodnight!" (False Ending #2).'
       },
       {
-        badge: 'Track 5-11 • The True Ending (7:17 • Song #60 of 60)',
-        title: 'Crimson Node, 300 Horns & Gordy\'s Solo Final Mix on "The Flight Path"',
-        body: 'When overwhelmed joy leaves Matt crying at the soundboard, Holly receives permission to join Dr. Sarah in calming him down on either side of his chair while retiring engineer Gordy solo-monitors the entire board across Cassidy, Emily, and Courtney\'s 4:15 crowd trade-off and Shiloh & Ryan\'s 5:36 shred!'
+        badge: 'Track 6-11 • The True Ending (7:17 • Song #69 of 69)',
+        title: 'Crimson Node, 300 Horns & 15-Scene Story Cinema™ on "The Flight Path"',
+        body: 'When overwhelmed joy leaves Matt crying at the soundboard, Holly receives permission to join Dr. Sarah in grounding him on either side of his chair while retiring engineer Gordy solo-monitors all 64 faders across the 4:15 crowd trade-off and Shiloh & Ryan\'s 5:36 shred!'
       }
     ]
   }
@@ -375,9 +425,10 @@ function buildCrucibleModel(stardustAlbums) {
   const crucible = findAlbum('2016-live-at-the-crucible');
   const disc1Album = findAlbum('2016-live-at-the-crucible-the-anvil-strike');
   const disc2Album = findAlbum('2016-live-at-the-crucible-commonwealth-mall');
-  const disc3Album = findAlbum('2016-live-at-the-crucible-twin-moons');
-  const disc4Album = findAlbum('2016-live-at-the-crucible-our-own-frequency');
-  const disc5Album = findAlbum('2016-live-at-the-crucible-operation-anvil');
+  const disc3Album = findAlbum('2016-live-at-the-crucible-sanctuary-moon-1');
+  const disc4Album = findAlbum('2016-live-at-the-crucible-mile-marker-98-moon-2');
+  const disc5Album = findAlbum('2016-live-at-the-crucible-our-own-frequency');
+  const disc6Album = findAlbum('2016-live-at-the-crucible-operation-anvil');
   const forgersCall = findAlbum('2016-the-forgers-call');
   const reignition = findAlbum('2015-reignition');
   const reignitionLive = findAlbum('2017-reignition-live');
@@ -442,6 +493,7 @@ function buildCrucibleModel(stardustAlbums) {
     disc3Album,
     disc4Album,
     disc5Album,
+    disc6Album,
     forgersCall,
     reignition,
     reignitionLive,
@@ -559,13 +611,18 @@ function renderCrucibleTrackRowHtml(tr, discNum) {
 }
 
 /**
- * Renders the 8:05–8:40 PM Sunset Halftime Intermission banner placed right
- * between Disc 2 (end of Half 1) and Disc 3 (Half 2 nightfall launch).
+ * Renders the three disability-first backstage Intermission callouts across
+ * "An Evening with The Stardust Engine":
+ *   - Before Disc 3 (`6:51–8:00 PM`): Sunset Dinner & Sensory Reset #1
+ *   - Before Disc 4 (`9:10–9:35 PM`): The Planetarium Intermission (Reset #2)
+ *   - Before Disc 5 (`10:36–11:00 PM`): Living-Room Stage Conversion (Reset #3)
  *
+ * @param {number} discNum
  * @returns {string}
  */
-function renderSunsetHalftimeBannerHtml() {
-  return `
+function renderIntermissionBannerHtml(discNum) {
+  if (discNum === 3) {
+    return `
         <aside
           id="sunset-halftime"
           class="callout-box card-accent-gold"
@@ -573,17 +630,61 @@ function renderSunsetHalftimeBannerHtml() {
           style="margin: 1.75rem 0; padding: 1.35rem 1.5rem;"
         >
           <div class="badge-row" style="margin-bottom: 0.45rem;">
-            <span class="badge"><i class="ph-duotone ph-sun-horizon" aria-hidden="true"></i> 8:05 PM – 8:40 PM EDT &bull; Between Disc 2 &amp; Disc 3</span>
-            <span class="badge">Blacksburg Sunset: 8:28 PM</span>
-            <span class="badge">Protocol T-10 &amp; Sensory Reset</span>
+            <span class="badge"><i class="ph-duotone ph-sun-horizon" aria-hidden="true"></i> Intermission #1 &bull; 6:51 PM – 8:00 PM EDT</span>
+            <span class="badge">Approaching 8:28 PM Sunset</span>
+            <span class="badge">T10 Care &amp; Sensory Reset #1</span>
           </div>
           <h3 id="sunset-halftime-heading" style="font-size: 1.28rem; margin: 0 0 0.45rem;">
-            35-Minute Sunset Halftime Intermission — Built Around Human Dignity &amp; True Nightfall
+            69-Minute Sunset Dinner Intermission — Waiting for Dusk &amp; Resetting Backstage
           </h3>
           <p style="margin: 0; font-size: 0.93rem; color: var(--text-secondary); max-width: 78ch;">
-            Rather than pushing fifty-two-year-old Ryan O&rsquo;Connell (T10 paraplegia) and forty-nine-year-old Cassidy O&rsquo;Connell (autistic sensory load and cerebral palsy) through a reckless four-and-a-half-hour marathon against Ryan&rsquo;s four-hour care clock, manager Holly O&rsquo;Connell scheduled a relaxed thirty-five-minute halftime break right after <em>&ldquo;Empty Arenas.&rdquo;</em> Fifty feet off Stage Left inside their quiet seventy-degree green room, Ryan and Cassidy reset in total privacy while sixty-five thousand fans stretched their legs along the accessible concourses and watched the 8:28 PM May sun sink behind the Blue Ridge—ensuring Half 2&rsquo;s twelve-song <em>Ad Astra</em> Planetarium Suite launched on Disc 3 under pitch-black mountain stars.
+            Just as outdoor planetarium concerts wait for twilight, manager Holly O&rsquo;Connell scheduled an unhurried sixty-nine-minute Sunset Dinner Intermission right after <em>&ldquo;Empty Arenas.&rdquo;</em> Backstage inside their quiet seventy-degree green room, fifty-two-year-old Ryan O&rsquo;Connell and forty-nine-year-old Cassidy O&rsquo;Connell enjoy a hot meal, full pressure-relief care, and weighted-blanket quiet while sixty-five thousand fans grab dinner along the concourses as the sun drops toward the Blue Ridge.
           </p>
         </aside>`;
+  }
+  if (discNum === 4) {
+    return `
+        <aside
+          id="planetarium-intermission"
+          class="callout-box card-accent-cyan"
+          aria-labelledby="planetarium-intermission-heading"
+          style="margin: 1.75rem 0; padding: 1.35rem 1.5rem;"
+        >
+          <div class="badge-row" style="margin-bottom: 0.45rem;">
+            <span class="badge"><i class="ph-duotone ph-planet" aria-hidden="true"></i> Intermission #2 &bull; 9:10 PM – 9:35 PM EDT</span>
+            <span class="badge">Between Moon 1 &amp; Moon 2</span>
+            <span class="badge">T10 Care &amp; Sensory Reset #2</span>
+          </div>
+          <h3 id="planetarium-intermission-heading" style="font-size: 1.28rem; margin: 0 0 0.45rem;">
+            25-Minute Planetarium Intermission — Bridging Sanctuary Into Mile Marker 98
+          </h3>
+          <p style="margin: 0; font-size: 0.93rem; color: var(--text-secondary); max-width: 78ch;">
+            Announced in-universe by the Engine Room Records Planetarium Narrator at the close of <em>&ldquo;Sanctuary: Zero G,&rdquo;</em> Intermission #2 gives Ryan and Cassidy twenty-five quiet minutes to decompress after seventy minutes of symphonic space-rock before tackling the intense 1990 crash storyline of <em>Moon 2</em>—making the narrator&rsquo;s <em>&ldquo;Welcome back to the Engine Room Records Planetarium&rdquo;</em> greeting on Disc 4 completely literal!
+          </p>
+        </aside>`;
+  }
+  if (discNum === 5) {
+    return `
+        <aside
+          id="living-room-intermission"
+          class="callout-box card-accent-emerald"
+          aria-labelledby="living-room-intermission-heading"
+          style="margin: 1.75rem 0; padding: 1.35rem 1.5rem;"
+        >
+          <div class="badge-row" style="margin-bottom: 0.45rem;">
+            <span class="badge"><i class="ph-duotone ph-piano-keys" aria-hidden="true"></i> Intermission #3 &bull; 10:36 PM – 11:00 PM EDT</span>
+            <span class="badge">Grand Piano Stage Conversion</span>
+            <span class="badge">T10 Care &amp; Sensory Reset #3</span>
+          </div>
+          <h3 id="living-room-intermission-heading" style="font-size: 1.28rem; margin: 0 0 0.45rem;">
+            24-Minute Farmhouse Living-Room Stage Conversion — Preparing for the Midnight Home Stretch
+          </h3>
+          <p style="margin: 0; font-size: 0.93rem; color: var(--text-secondary); max-width: 78ch;">
+            Once <em>&ldquo;Twin Moons: Touchdown&rdquo;</em> brings the spacecraft safely home, the crew rolls Cassidy&rsquo;s black acoustic grand piano to center stage and dims the stadium rig down to two warm living-room spotlights while brother and sister take their third physical and sensory reset ahead of <em>Our Own Frequency</em> and the midnight <em>Operation Anvil</em> finale.
+          </p>
+        </aside>`;
+  }
+  return '';
 }
 
 /**
@@ -621,15 +722,15 @@ function buildCrucibleNavigation({
       ? `
         <div class="rs-sidebar-group-heading">On This Concert Page</div>
         <ul class="rs-sidebar-list">
-          <li><a href="#overview"><i class="ph ph-compass" aria-hidden="true"></i> May 21, 2016 Event Clock</a></li>
-          <li><a href="#disc-pages-gallery"><i class="ph ph-squares-four" aria-hidden="true"></i> 5 Individual Disc Pages</a></li>
+          <li><a href="#overview"><i class="ph ph-compass" aria-hidden="true"></i> May 21, 2016 Evening Clock</a></li>
+          <li><a href="#disc-pages-gallery"><i class="ph ph-squares-four" aria-hidden="true"></i> 6 Individual Disc Pages</a></li>
           <li><a href="#six-pillars"><i class="ph ph-microphone-stage" aria-hidden="true"></i> 6 Defining Stage Milestones</a></li>
-          <li><a href="#sunset-halftime"><i class="ph ph-sun-horizon" aria-hidden="true"></i> 8:05 PM Sunset Halftime</a></li>
+          <li><a href="#sunset-halftime"><i class="ph ph-sun-horizon" aria-hidden="true"></i> 3 Accessible Intermissions</a></li>
           <li><a href="#companion-releases"><i class="ph ph-disc" aria-hidden="true"></i> 2015–2017 Era Releases</a></li>
           <li><a href="#complete-track-dossier"><i class="ph ph-magnifying-glass" aria-hidden="true"></i> Search All ${totalTrackCount} Songs</a></li>
         </ul>
 
-        <div class="rs-sidebar-group-heading">Jump on Page (Discs 1–5)</div>
+        <div class="rs-sidebar-group-heading">Jump on Page (Discs 1–6)</div>
         <ul class="rs-sidebar-list">
           ${discs
             .map(
@@ -648,14 +749,14 @@ function buildCrucibleNavigation({
         <ul class="rs-sidebar-list">
           <li>
             <a href="/live-at-the-crucible">
-              <span><i class="ph-bold ph-arrow-left" aria-hidden="true"></i> All 5 Discs Concert Overview</span>
+              <span><i class="ph-bold ph-arrow-left" aria-hidden="true"></i> All 6 Discs Concert Overview</span>
               <span class="rs-sidebar-count">${totalTrackCount}</span>
             </a>
           </li>
         </ul>`;
 
   const dedicatedDiscPagesListHtml = `
-        <div class="rs-sidebar-group-heading">Dedicated Disc Pages (1–5)</div>
+        <div class="rs-sidebar-group-heading">Dedicated Disc Pages (1–6)</div>
         <ul class="rs-sidebar-list">
           ${discs
             .map((d) => {
@@ -693,10 +794,10 @@ function buildCrucibleNavigation({
     <div class="rs-sidebar-inner">
       <div class="rs-sidebar-cta-box">
         <span class="rs-sidebar-kicker">
-          <i class="ph-duotone ph-microphone-stage" aria-hidden="true"></i> 5-Disc Live Concert Album
+          <i class="ph-duotone ph-microphone-stage" aria-hidden="true"></i> 6-Disc Live Concert Album
         </span>
         <strong class="rs-sidebar-title">Live at the Crucible</strong>
-        <p class="rs-sidebar-meta">${discs.length} Discs &bull; 10 Acts &bull; ${totalTrackCount} Songs &bull; ${escapeHtml(totalHumanRuntime)}</p>
+        <p class="rs-sidebar-meta">${discs.length} Discs &bull; 12 Acts &bull; ${totalTrackCount} Songs &bull; ${escapeHtml(totalHumanRuntime)}</p>
         <a
           href="${escapeHtml(ctaStreamUrl)}"
           class="btn btn-primary rs-sidebar-listen-btn"
@@ -743,7 +844,7 @@ function buildCrucibleNavigation({
     <li class="rs-mobile-boxset-jumps">
       <div class="rs-mobile-boxset-label">Crucible Live Disc Pages:</div>
       <div class="rs-mobile-boxset-pills">
-        <a href="/live-at-the-crucible" class="rs-mobile-disc-pill"${activeDiscNum === null ? ' aria-current="page"' : ''}>All 5</a>
+        <a href="/live-at-the-crucible" class="rs-mobile-disc-pill"${activeDiscNum === null ? ' aria-current="page"' : ''}>All 6</a>
         ${discs
           .map(
             (d) =>
@@ -770,6 +871,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
     disc3Album,
     disc4Album,
     disc5Album,
+    disc6Album,
     forgersCall,
     reignition,
     reignitionLive,
@@ -791,56 +893,65 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
     {
       album: crucible,
       title: 'Live at the Crucible',
-      badge: 'Complete 5-Disc Live Album • 60 Songs',
+      badge: 'Complete 6-Disc Live Album • 69 Songs',
       accent: 'card-accent-gold',
       url: CRUCIBLE_LISTENING_URL,
       blurb:
-        'The complete four-and-a-half-hour May 21, 2016 Blacksburg homecoming concert across all 5 discs and 10 acts—linked with all five standalone disc releases via Other Versions in The Listening Room.'
+        'An Evening with The Stardust Engine: the complete May 21, 2016 Blacksburg homecoming concert across all 6 compact discs (every CD <= 74:00) and 12 acts—linked with all six standalone disc releases via Other Versions in The Listening Room.'
     },
     {
       album: disc1Album,
       title: 'Live at the Crucible: The Anvil Strike',
-      badge: 'Standalone Disc 1 Live Album • 14 Songs',
+      badge: 'Standalone Disc 1 Live Album • 14 Songs (58:19)',
       accent: 'card-accent-gold',
       url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-the-anvil-strike',
       blurb:
-        '6:00 PM golden-hour downbeat: all 300 CPI Marching Forgers ("Ignition," "CPI Tech Triumph," "The Stardust Engine"), Without the Leash rock restorations, and the three-song tribute to Holly O\'Connell.'
+        '4:30 PM sunny afternoon kickoff: all 300 CPI Marching Forgers ("Ignition," "CPI Tech Triumph," "The Stardust Engine"), Without the Leash rock restorations, and the three-song tribute to Holly O\'Connell.'
     },
     {
       album: disc2Album,
       title: 'Live at the Crucible: Commonwealth Mall',
-      badge: 'Standalone Disc 2 Live Album • 14 Songs',
+      badge: 'Standalone Disc 2 Live Album • 14 Songs (65:58)',
       accent: 'card-accent-cyan',
       url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall',
       blurb:
-        '7:00 PM crimson Appalachian sunset: the two-minute "Chain Reaction" Arena Vamp, all five chapters of The Story of John & Erin in order, Evan & Tyler\'s "Twin Frequency" clinic, "Fifty-Two to Nothing," and "Empty Arenas."'
+        '5:45 PM golden hour: the two-minute "Chain Reaction" Arena Vamp, all five chapters of The Story of John & Erin in order, Evan & Tyler\'s "Twin Frequency" clinic, "Fifty-Two to Nothing," and "Empty Arenas" ahead of Sunset Dinner Intermission #1.'
     },
     {
       album: disc3Album,
-      title: 'Live at the Crucible: Twin Moons',
-      badge: 'Standalone Disc 3 Live Album • 12 Songs',
-      accent: 'card-accent-violet',
-      url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-twin-moons',
+      title: 'Live at the Crucible: Sanctuary',
+      badge: 'Standalone Disc 3 Live Album • 11 Songs (69:46)',
+      accent: 'card-accent-cyan',
+      url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-sanctuary-moon-1',
       blurb:
-        '8:40 PM pitch-black mountain nightfall: the unbroken 70-minute, 12-song Twin Moons Planetarium Suite ("Escape Velocity [Ad Astra]," "Plastic Sky," "Moon 1: Tidal Lock," "Impact," "Atmosphere," and "Twin Moons: Touchdown").'
+        '8:00 PM sunset into stars (Moon 1 Planetarium): "Escape Velocity (Ad Astra)," the continuous 17:31 Rotunda Trio, "Plastic Sky," "Moon 1: Tidal Lock," "Periapsis," "Silent Ocean," "Goldilocks Zone," and the 120-voice CPI Theatre Company & Choir on "Sanctuary: Zero G."'
     },
     {
       album: disc4Album,
-      title: 'Live at the Crucible: Our Own Frequency',
-      badge: 'Standalone Disc 4 Live Album • 9 Songs',
-      accent: 'card-accent-emerald',
-      url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-our-own-frequency',
+      title: 'Live at the Crucible: Mile Marker 98',
+      badge: 'Standalone Disc 4 Live Album • 10 Songs (61:01)',
+      accent: 'card-accent-violet',
+      url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-mile-marker-98-moon-2',
       blurb:
-        '9:50 PM twin amber spotlights: six bare grand-piano and six-string acoustic songs (including the August 2017 Summer Festival reveal before "Brother\'s Keeper") bridging at 0:44 of "After the Show" into full-band arena thunder.'
+        '9:35 PM after Planetarium Intermission #2 (Moon 2 Planetarium): "Moon 2: Roche Limit," "Fragmentation: Debris Field," "Impact," "Mayday," Recording #100 "Star City: Orbital Ward," "The Anchor\'s Hold," "Artificial Gravity," "Atmosphere," and "Twin Moons: Touchdown."'
     },
     {
       album: disc5Album,
+      title: 'Live at the Crucible: Our Own Frequency',
+      badge: 'Standalone Disc 5 Live Album • 9 Songs (40:06)',
+      accent: 'card-accent-emerald',
+      url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-our-own-frequency',
+      blurb:
+        '11:00 PM twin amber spotlights after Intermission #3: six bare grand-piano and six-string acoustic songs (with the August 2017 Summer Festival reveal before "Brother\'s Keeper") bridging at 0:44 of "After the Show" into full-band arena thunder.'
+    },
+    {
+      album: disc6Album,
       title: 'Live at the Crucible: Operation Anvil',
-      badge: 'Standalone Disc 5 Live Album • 11 Songs',
+      badge: 'Standalone Disc 6 Live Album • 11 Songs (57:46)',
       accent: 'card-accent-gold',
       url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-operation-anvil',
       blurb:
-        '10:35 PM fourth-quarter floodlights & midnight fireworks: "Saturday Night Lights," Forger Nation\'s takeover of "Neon on the Huckleberry Trail," two false endings ("Last Bus Home" & 300-horn "Electric Color"), and the true finale welcoming Crimson Node and all 300 Marching Forgers on "The Flight Path."'
+        '11:45 PM fourth-quarter floodlights across midnight: "Saturday Night Lights," Forger Nation\'s takeover of "Neon on the Huckleberry Trail," two false endings ("Last Bus Home" & 300-horn "Electric Color"), and Crimson Node + 300 Marching Forgers on Song #69, "The Flight Path."'
     },
     {
       album: forgersCall,
@@ -879,7 +990,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
         .map((tr) => renderCrucibleTrackRowHtml(tr, disc.discNum))
         .join('\n');
 
-      const halftimePrefix = disc.discNum === 3 ? renderSunsetHalftimeBannerHtml() : '';
+      const halftimePrefix = renderIntermissionBannerHtml(disc.discNum);
 
       return `${halftimePrefix}
         <section
@@ -977,23 +1088,23 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
         </div>
 
         <div>
-          <span class="eyebrow">30th-Anniversary Hometown Tour Finale &bull; Saturday, May 21, 2016</span>
+          <span class="eyebrow">An Evening with The Stardust Engine &bull; Saturday, May 21, 2016</span>
           <h1 id="crucible-hero-heading">Live at the Crucible</h1>
           <p style="margin: -0.4rem 0 0.9rem; font-size: 1.05rem; font-weight: 700; color: var(--accent-gold);">
-            5-Disc, 10-Act, 60-Song Live Concert Recording &bull; Blacksburg, Virginia
+            6-Disc, 12-Act, 69-Song Live Concert Recording &bull; Blacksburg, Virginia
           </p>
 
           <div class="badge-row">
             <span class="badge"><i class="ph-duotone ph-microphone-stage" aria-hidden="true"></i> ${discs.length}-Disc Live Concert Album</span>
             <span class="badge"><i class="ph-duotone ph-music-notes" aria-hidden="true"></i> ${tracks.length} Live Songs (${escapeHtml(totalHumanRuntime)} Music)</span>
-            <span class="badge"><i class="ph-duotone ph-sun-horizon" aria-hidden="true"></i> 4:00 PM Tailgate &bull; 6:00 PM Show &bull; 8:05 PM Sunset Halftime</span>
+            <span class="badge"><i class="ph-duotone ph-sun-horizon" aria-hidden="true"></i> 12:00 PM Tailgate &bull; 4:30 PM Show &bull; 3 Accessible Intermissions</span>
           </div>
 
           <p class="lead" style="margin-bottom: 0.95rem;">
-            Thirty years after four CPI undergraduates and their sixteen-year-old sister won a 1986 student anthem contest with a garage cassette protected by <strong>Holly O&rsquo;Connell&rsquo;s</strong> famous <code>$1.00</code> Cross-License, <strong>The Stardust Engine</strong> came home to Blacksburg on <strong>Saturday, May 21, 2016</strong> for the final concert of their global touring career.
+            Thirty years after four CPI undergraduates and their sixteen-year-old sister won a 1986 student anthem contest with a garage cassette protected by <strong>Holly O&rsquo;Connell&rsquo;s</strong> famous <code>$1.00</code> Cross-License, <strong>The Stardust Engine</strong> came home to Blacksburg on <strong>Saturday, May 21, 2016</strong> for a once-in-a-lifetime all-evening homecoming celebration.
           </p>
           <p style="font-size: 0.95rem; color: var(--text-secondary); margin: 0 0 1.25rem; max-width: 76ch;">
-            Leaving <code>$15,000,000</code> in dynamic-pricing broker markups on the table so 35,000 lower-bowl and accessible terrace seats went strictly at cost to students, faculty, and alumni, Holly opened the Forger Nation Tailgate Plaza at <strong>4:00 PM</strong>, bowl gates at <strong>5:00 PM</strong>, and stage call at <strong>6:00 PM</strong>—building a scheduled <strong>35-minute Sunset Halftime Intermission (8:05–8:40 PM)</strong> right at the two-hour mark for Ryan&rsquo;s Protocol T-10 care and brother-and-sister autistic sensory quiet before Half 2 launched under pitch-black mountain stars.
+            Leaving <code>$15,000,000</code> in dynamic-pricing broker markups on the table so 35,000 lower-bowl and accessible floor seats went strictly at cost to students, faculty, and alumni, Holly opened the Forger Nation Tailgate Plaza at <strong>12:00 PM</strong>, bowl gates at <strong>3:00 PM</strong>, and stage call at <strong>4:30 PM</strong>—building <strong>three full backstage intermissions</strong> across the evening for Ryan&rsquo;s physical care and brother-and-sister autistic sensory quiet as afternoon sunshine gave way to a two-disc open-air Planetarium voyage and a past-midnight 300-horn finale.
           </p>
 
           <div class="btn-row">
@@ -1012,7 +1123,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
               class="btn btn-gold"
             >
               <i class="ph-bold ph-squares-four" aria-hidden="true"></i>
-              <span>Browse All 5 Individual Disc Sleeves ↓</span>
+              <span>Browse All 6 Individual Disc Sleeves ↓</span>
             </a>
             <a
               href="https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-1-protocol-t-10-the-15m-lockout-operation-anvil"
@@ -1041,10 +1152,10 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
     <!-- 5 INDIVIDUAL DISC SLEEVE GALLERY & DEDICATED PAGES -->
     <section id="disc-pages-gallery" class="section-block" aria-labelledby="crucible-disc-gallery-heading">
       <div class="section-header">
-        <span class="eyebrow">Five Individual Concert Discs &bull; Dedicated Act-by-Act &amp; Track-by-Track Pages</span>
+        <span class="eyebrow">Six Individual Concert Discs &bull; Dedicated Act-by-Act &amp; Track-by-Track Pages</span>
         <h2 id="crucible-disc-gallery-heading">Open Any Disc&rsquo;s Individual Concert Sleeve &amp; Setlist Booklet</h2>
         <p style="margin: 0; color: var(--text-secondary);">
-          Every disc in <em>Live at the Crucible</em> carries its own dedicated concert dossier page—tracing Half 1 across Discs 1 and 2 into the 8:05 PM Sunset Halftime Intermission and Half 2 across Discs 3, 4, and 5.
+          Every compact disc in <em>Live at the Crucible</em> carries its own dedicated concert dossier page—tracing the sunny afternoon sets (Discs 1 &amp; 2), both starlit Planetarium discs (<em>Sanctuary: Moon 1</em> &amp; <em>Mile Marker 98: Moon 2</em>), the living-room piano set (Disc 5), and the midnight finale (Disc 6).
         </p>
       </div>
 
@@ -1131,17 +1242,17 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
 
         <article class="card card-accent-violet">
           <div>
-            <div class="badge-row"><span class="badge">Disc 3 &bull; 8:40 PM Nightfall &bull; 12 Songs (70:13)</span></div>
-            <h3>4. The Symmetrical 12-Song <em>Twin Moons</em> Planetarium Suite</h3>
+            <div class="badge-row"><span class="badge">Discs 3 &amp; 4 &bull; Two Dedicated Planetarium Discs (21 Songs)</span></div>
+            <h3>4. <em>Sanctuary (Moon 1)</em> &amp; <em>Mile Marker 98 (Moon 2)</em> Across Two Starlit Discs</h3>
             <p style="font-size: 0.91rem; color: var(--text-secondary); margin: 0;">
-              With all four floodlight towers switched off under pitch-black mountain stars and 65,000 LED wristbands glowing like a deep-space nebula, Disc 3 pairs Cassidy&rsquo;s six-song Zero-G orbit (the 15:33 live debut of <em>&ldquo;Escape Velocity [Ad Astra],&rdquo;</em> <em>&ldquo;Apoapsis,&rdquo;</em> <em>&ldquo;Second Apoapsis,&rdquo;</em> <em>&ldquo;The Spectrum,&rdquo;</em> <em>Starfield Calibration&rsquo;s</em> <em>&ldquo;Plastic Sky,&rdquo;</em> and <em>&ldquo;Moon 1: Tidal Lock&rdquo;</em>) with Ryan&rsquo;s six-song Heavy-Friction orbit (<em>&ldquo;Moon 2: Roche Limit,&rdquo;</em> <em>&ldquo;Impact,&rdquo;</em> <em>&ldquo;Mayday,&rdquo;</em> <em>&ldquo;Star City: Orbital Ward,&rdquo;</em> the finalized <em>Starfield Calibration</em> re-entry burn of <em>&ldquo;Atmosphere,&rdquo;</em> and <em>&ldquo;Twin Moons: Touchdown&rdquo;</em>).
+              With all four floodlight towers switched off after Sunset Dinner Intermission #1, <strong>Disc 3 (<em>Sanctuary</em>)</strong> journeys through <em>&ldquo;Escape Velocity (Ad Astra),&rdquo;</em> the unbroken 17:31 Rotunda Trio, <em>&ldquo;Silent Ocean (Mare Tranquillitatis),&rdquo;</em> <em>&ldquo;Goldilocks Zone,&rdquo;</em> and the 120-voice CPI Theatre Company &amp; Choir on <em>&ldquo;Sanctuary: Zero G&rdquo;</em>—pausing for <strong>Planetarium Intermission #2</strong> before <strong>Disc 4 (<em>Mile Marker 98</em>)</strong> unleashes <em>&ldquo;Roche Limit,&rdquo;</em> <em>&ldquo;Fragmentation,&rdquo;</em> Recording #100 <em>&ldquo;Star City: Orbital Ward,&rdquo;</em> <em>&ldquo;Artificial Gravity,&rdquo;</em> <em>&ldquo;Atmosphere,&rdquo;</em> and <em>&ldquo;Twin Moons: Touchdown.&rdquo;</em>
             </p>
           </div>
         </article>
 
         <article class="card card-accent-emerald">
           <div>
-            <div class="badge-row"><span class="badge">Disc 4 &bull; Living-Room Sanctuary &amp; 0:44 Electric Crash-In</span></div>
+            <div class="badge-row"><span class="badge">Disc 5 &bull; Living-Room Sanctuary &amp; 0:44 Electric Crash-In</span></div>
             <h3>5. Six Acoustic <em>Our Own Frequency</em> Songs Into <em>&ldquo;After the Show&rdquo;</em></h3>
             <p style="font-size: 0.91rem; color: var(--text-secondary); margin: 0;">
               Under two warm amber spotlights with Ryan&rsquo;s chair locked flush against Cassidy&rsquo;s black grand piano, brother and sister perform six bare piano-and-acoustic-guitar songs—announcing the end of global road touring and unveiling the annual free <strong>Blacksburg Summer Festival</strong> (starting August 2017) before <em>&ldquo;Brother&rsquo;s Keeper,&rdquo;</em> <em>&ldquo;Safe Person,&rdquo;</em> and <em>&ldquo;Still Your Safe Person.&rdquo;</em> Staying in those two spotlights right &ldquo;after the show&rdquo; of their acoustic duo set, <em>&ldquo;After the Show&rdquo;</em> plays forty-four seconds acoustic before Tyler&rsquo;s gated drum fill crashes the full stadium band back in!
@@ -1151,10 +1262,10 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
 
         <article class="card card-accent-gold">
           <div>
-            <div class="badge-row"><span class="badge">Disc 5 &bull; Two False Endings &amp; The True Ending</span></div>
+            <div class="badge-row"><span class="badge">Disc 6 &bull; Two False Endings &amp; The True Ending (Song #69)</span></div>
             <h3>6. Operation Anvil&rsquo;s <em>&ldquo;Electric Color&rdquo;</em> Into Crimson Node &amp; 300 Horns on <em>&ldquo;The Flight Path&rdquo;</em></h3>
             <p style="font-size: 0.91rem; color: var(--text-secondary); margin: 0;">
-              After Forger Nation&rsquo;s thunderous takeover of <em>&ldquo;Neon on the Huckleberry Trail,&rdquo;</em> Disc 5 delivers two back-to-back false endings: first the pitch-black blackout of <em>&ldquo;Last Bus Home,&rdquo;</em> then all 300 Marching Forgers retaking the stage in the dark for seventy-seven seconds of mystery 1980s rock-and-brass overture into the 1:40 reveal of <em>&ldquo;Electric Color.&rdquo;</em> And even after Cassidy shouts <em>&ldquo;Goodnight!&rdquo;</em>, none of the 300 Marching Forgers leave the risers—as Charlottesville labelmates <strong>Crimson Node</strong> roll out in CPI Maroon and Burnt Orange cotton tees with dual drum kits and dual wheelchair rigs to join all 300 Marching Forgers on Song #60, <em>&ldquo;The Flight Path.&rdquo;</em>
+              After Forger Nation&rsquo;s thunderous takeover of <em>&ldquo;Neon on the Huckleberry Trail,&rdquo;</em> Disc 6 delivers two back-to-back false endings: first the pitch-black blackout of <em>&ldquo;Last Bus Home,&rdquo;</em> then all 300 Marching Forgers retaking the stage in the dark for seventy-seven seconds of mystery 1980s rock-and-brass overture into the 1:40 reveal of <em>&ldquo;Electric Color.&rdquo;</em> And even after Cassidy shouts <em>&ldquo;Goodnight!&rdquo;</em>, none of the 300 Marching Forgers leave the risers—as Charlottesville labelmates <strong>Crimson Node</strong> roll out in CPI Maroon and Burnt Orange cotton tees with dual drum kits and dual wheelchair rigs to join all 300 Marching Forgers on Song #69, <em>&ldquo;The Flight Path.&rdquo;</em>
             </p>
           </div>
         </article>
@@ -1210,11 +1321,11 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
       </div>
     </section>
 
-    <!-- INTERACTIVE 5-DISC / 60-SONG COMPLETE CONCERT DOSSIER -->
+    <!-- INTERACTIVE 6-DISC / 69-SONG COMPLETE CONCERT DOSSIER -->
     <section id="complete-track-dossier" class="section-block" aria-labelledby="crucible-master-tracklist-heading">
       <div class="section-header">
-        <span class="eyebrow">Complete Track-by-Track Concert Ledger &bull; Discs 1–5 (${tracks.length} Songs)</span>
-        <h2 id="crucible-master-tracklist-heading">Complete 5-Disc Concert Setlist &amp; Listening Guide</h2>
+        <span class="eyebrow">Complete Track-by-Track Concert Ledger &bull; Discs 1–6 (${tracks.length} Songs)</span>
+        <h2 id="crucible-master-tracklist-heading">Complete 6-Disc Concert Setlist &amp; Listening Guide</h2>
         <p style="margin: 0; color: var(--text-secondary);">
           Filter by disc, open any disc&rsquo;s dedicated page via its cover artwork on the right, or search any song title, act name, or stage story below.
         </p>
@@ -1224,7 +1335,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
       <div class="boxset-filter-bar" role="region" aria-label="Filter Live at the Crucible songs by disc or keyword">
         <div class="boxset-disc-tabs" role="toolbar" aria-label="Filter by Compact Disc">
           <button type="button" class="boxset-tab-btn is-active" data-boxset-disc-filter="all" aria-pressed="true">
-            All 5 Discs (${tracks.length})
+            All 6 Discs (${tracks.length})
           </button>
           ${discs
             .map(
@@ -1298,9 +1409,9 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
   `;
 
   return renderCosmicShell({
-    title: 'Live at the Crucible | 5-Disc Live Concert Dossier',
+    title: 'Live at the Crucible | 6-Disc Live Concert Dossier',
     description:
-      'Complete 5-disc, 10-act, 60-song dossier for The Stardust Engine\'s May 21, 2016 Live at the Crucible concert album. Stream & read lyrics free!',
+      'Complete 6-disc, 12-act, 69-song dossier for The Stardust Engine\'s May 21, 2016 Live at the Crucible concert album. Stream & read lyrics free!',
     canonicalPath: '/live-at-the-crucible',
     ogImage: crucibleOgImage,
     sidebarHtml,
@@ -1423,14 +1534,14 @@ export function renderLiveAtTheCrucibleDiscPages(stardustAlbums) {
       <a href="/live-at-the-crucible" class="disc-pager-card">
         <img
           src="${escapeHtml(crucibleCoverUrl)}"
-          alt="Live at the Crucible 5-disc live concert album cover"
+          alt="Live at the Crucible 6-disc live concert album cover"
           class="disc-pager-thumb"
           width="60"
           height="60"
           loading="lazy"
         />
         <div>
-          <span style="display:block;font-size:0.74rem;font-weight:800;color:var(--accent-cyan);text-transform:uppercase;">Master 5-Disc Concert Overview</span>
+          <span style="display:block;font-size:0.74rem;font-weight:800;color:var(--accent-cyan);text-transform:uppercase;">Master 6-Disc Concert Overview</span>
           <strong style="font-size:0.96rem;">All ${discs.length} Discs &amp; ${tracks.length} Songs</strong>
         </div>
       </a>
@@ -1464,7 +1575,7 @@ export function renderLiveAtTheCrucibleDiscPages(stardustAlbums) {
     </div>
 
     <nav class="disc-breadcrumb" aria-label="Breadcrumb">
-      <a href="/live-at-the-crucible"><i class="ph-bold ph-microphone-stage" aria-hidden="true"></i> Live at the Crucible (5-Disc Live Album)</a>
+      <a href="/live-at-the-crucible"><i class="ph-bold ph-microphone-stage" aria-hidden="true"></i> Live at the Crucible (6-Disc Live Album)</a>
       <span aria-hidden="true">/</span>
       <span aria-current="page">${escapeHtml(disc.meta.shortTitle)}</span>
     </nav>
@@ -1511,7 +1622,7 @@ export function renderLiveAtTheCrucibleDiscPages(stardustAlbums) {
             ${companionBookBtnHtml}
             <a href="/live-at-the-crucible" class="btn">
               <i class="ph-bold ph-arrow-left" aria-hidden="true"></i>
-              <span>All 5 Discs Concert Overview</span>
+              <span>All 6 Discs Concert Overview</span>
             </a>
           </div>
         </div>
@@ -1519,7 +1630,7 @@ export function renderLiveAtTheCrucibleDiscPages(stardustAlbums) {
 
       <!-- Mobile / Tablet Quick-Jump Disc Bar -->
       <nav class="mobile-disc-strip" aria-label="Switch between Live at the Crucible disc pages">
-        <a href="/live-at-the-crucible" class="btn" style="padding: 0.4rem 0.75rem; font-size: 0.8rem;">All 5 Discs</a>
+        <a href="/live-at-the-crucible" class="btn" style="padding: 0.4rem 0.75rem; font-size: 0.8rem;">All 6 Discs</a>
         ${discs
           .map(
             (d) =>
