@@ -59,7 +59,7 @@ const CRUCIBLE_DISC_METADATA = {
     slug: 'disc-1-alma-mater-without-the-leash',
     shortTitle: 'Disc 1: Alma Mater & Without the Leash',
     shortLabel: 'Disc 1: Alma Mater & Unleashed',
-    eraBadge: '4:30–5:28 PM • Acts I & II (Set 1)',
+    eraBadge: '4:30–5:40 PM • Acts I & II (Set 1)',
     accentClass: 'card-accent-gold',
     iconClass: 'ph-duotone ph-lightning',
     headline:
@@ -69,35 +69,35 @@ const CRUCIBLE_DISC_METADATA = {
     ogImageUrl:
       'https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-1-alma-mater-without-the-leash-og.jpg',
     coverAlt:
-      'Cover artwork for Live at the Crucible: The Anvil Strike (Disc 1) by The Stardust Engine — showing 6:00 PM golden-hour Blue Ridge sunlight, twin maroon-and-orange stage pyrotechnics, and 300 CPI Marching Forgers behind the band',
+      'Cover artwork for Live at the Crucible: The Anvil Strike (Disc 1) by The Stardust Engine — showing afternoon Blue Ridge sunlight, twin maroon-and-orange stage pyrotechnics, and 300 CPI Marching Forgers behind the band',
     seoTitle: 'Disc 1: The Anvil Strike | Live at the Crucible',
     seoDescription:
-      'Explore Disc 1 of Live at the Crucible (The Anvil Strike, 14 tracks): 300 CPI Marching Forgers, Without the Leash restorations & The Holly Trilogy!',
+      'Explore Disc 1 of Live at the Crucible (The Anvil Strike, 16 tracks): 5-song 300-piece Marching Forgers blitz (52–0 & Saturday Night Lights) & Without the Leash!',
     summary:
-      'Kicks off at 6:00 PM in warm Blacksburg sunlight as all 300 uniformed members of the CPI Marching Forgers join Ryan, Cassidy, Evan, and Tyler for "Ignition: The Forger\'s Call," "CPI Tech Triumph," and 300 brass horns answering Cassidy\'s chorus call on "The Stardust Engine"—before unleashing the uncensored Without the Leash rock restorations ("Same Old Song," Cassidy\'s fierce "Out of Time" straight into "Not Your Doll," "Another Night," "Shadow Dancing") and closing on a three-song salute to younger sister Holly O\'Connell ("The Contract," "Fifth Gear," and "The Iceberg: Submerged").',
+      'Kicks off at 4:30 PM in warm Blacksburg sunlight as all 300 uniformed members of the CPI Marching Forgers join Ryan, Cassidy, Evan, and Tyler across a five-song collegiate stadium opening blitz—"Ignition: The Forger\'s Call," "CPI Tech Triumph," 300 brass horns answering Cassidy\'s chorus call on "The Stardust Engine," the blazing "CPI 52 — VDU 0" scoreboard reckoning of "Fifty-Two to Nothing," and the four-fingers-high live concert debut of "Saturday Night Lights: The Crucible"—before unleashing "Main Engine Start," the uncensored Without the Leash rock restorations ("Same Old Song," Cassidy\'s fierce "Out of Time" straight into "Not Your Doll," "Another Night," "Shadow Dancing"), and a three-song salute to younger sister Holly O\'Connell ("The Contract," "Fifth Gear," and "The Iceberg: Submerged").',
     standaloneSlug: '2016-live-at-the-crucible-the-anvil-strike',
     standaloneLabel: 'Open Standalone "The Anvil Strike" Live Album',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-2-act-i-the-anvil-strike-the-marching-forgers',
-    companionBookLabel: 'Read Book 6, Parts 2–3: The Anvil Strike & Without the Leash',
+    companionBookLabel: 'Read Book 6, Parts 2–3: The Anvil Strike, 52–0, Saturday Night Lights & Without the Leash',
     extendedEssay: [
-      'Promptly at 6:00 PM on Saturday, May 21, 2016—after two hours of $5.00 hickory-smoked pulled pork plates in the Forger Nation Tailgate Plaza and zero-fare Blue Ridge Transit Crucible Shuttles rolling nonstop from every commuter lot in Montgomery County—the field-level tunnel gates of The Crucible swung wide. Marching onto the tiered North End-Stage in locked six-to-five formation came all three hundred uniformed brass and percussion players of the Commonwealth Polytechnic Institute Marching Forgers.',
-      'Across Act I ("Ignition: The Forger\'s Call," "CPI Tech Triumph," and "The Stardust Engine"), thirty years of hometown loyalty come full circle. Every student musician on those risers knew how a corporate mobile-truck mixer in 1989 had muted Cassidy O\'Connell\'s beloved four-second chorus chime response out of Live in Chicago—so when forty-nine-year-old Cassidy sent her wordless vocal call soaring into the Blacksburg sky, three hundred un-mutable collegiate brass horns blasted her melody back in thunderous unison with her keyboards.',
-      'As a twenty-piece Marching Forgers brass and drumline honor guard holds the upper riser beside the five-piece Orbital Crew touring section (ensuring zero pre-recorded backing tracks ever touch a Stardust Engine stage), Act II brings the 2012 Without the Leash studio restorations roaring to life on home turf: Ryan\'s wide-open guitar stacks answering "Same Old Song," Cassidy throwing on her black leather jacket early for a fiery garage-punk "Out of Time" straight into "Not Your Doll" and belting "FOR GOODNESS SAKE!" three times on "Another Night," 1986\'s "Radio Silence," "Shadow Dancing," and "Break the Walls," culminating in a three-song tribute to manager and younger sister Holly O\'Connell ("The Contract" → "Fifth Gear: The Architect\'s Shield" → "The Iceberg: Submerged").'
+      'Promptly at 4:30 PM on Saturday, May 21, 2016—after an afternoon of $5.00 hickory-smoked pulled pork plates in the Forger Nation Tailgate Plaza and zero-fare Blue Ridge Transit Crucible Shuttles rolling nonstop from every commuter lot in Montgomery County—the field-level tunnel gates of The Crucible swung wide. Marching onto the tiered End-Stage in locked six-to-five formation came all three hundred uniformed brass and percussion players of the Commonwealth Polytechnic Institute Marching Forgers.',
+      'Across a five-song Act I stadium blitz ("Ignition: The Forger\'s Call," "CPI Tech Triumph," "The Stardust Engine," "Fifty-Two to Nothing: The Norfolk Reckoning," and "Saturday Night Lights: The Crucible"), thirty years of hometown loyalty come full circle. Three hundred un-mutable collegiate brass horns blast Cassidy O\'Connell\'s 1985 chorus melody back to her in thunderous unison on "The Stardust Engine," shatter the North End Zone scoreboard into blazing gold "CPI 52 — VDU 0" numerals on "Fifty-Two to Nothing," and turn the live concert debut of 2004\'s "Saturday Night Lights: The Crucible" into a sixty-five-thousand-person jump-around with four fingers held high in the mountain sky.',
+      'As a twenty-piece Marching Forgers brass and drumline honor guard holds the upper riser beside the five-piece Orbital Crew touring section (ensuring zero pre-recorded backing tracks ever touch a Stardust Engine stage), Act II ignites with "Main Engine Start" and brings the 2012 Without the Leash studio restorations roaring to life on home turf: Ryan\'s wide-open guitar stacks answering "Same Old Song," Cassidy throwing on her black leather jacket early for a fiery garage-punk "Out of Time" straight into "Not Your Doll" and belting "FOR GOODNESS SAKE!" three times on "Another Night," 1986\'s "Radio Silence," "Shadow Dancing," and "Break the Walls," culminating in a three-song tribute to manager and younger sister Holly O\'Connell ("The Contract" → "Fifth Gear: The Architect\'s Shield" → "The Iceberg: Submerged").'
     ],
     sessionHighlights: [
       {
-        badge: 'Tracks 1-01 to 1-03 • 300 CPI Marching Forgers',
-        title: 'Three Hundred Brass Horns Answering Cassidy\'s Pride & Joy',
-        body: 'From Tyler\'s forged-iron hammer striking his unmuffled brake-drum anvil on "Ignition" to three hundred trumpets, mellophones, and trombones reinforcing Cassidy\'s 1985 chorus synthesizer response on "The Stardust Engine," Act I shakes the Copernicus Hall seismographs.'
+        badge: 'Tracks 1-01 to 1-05 • 300 CPI Marching Forgers',
+        title: 'Five-Song Stadium Blitz: "52–0" Into "Saturday Night Lights"',
+        body: 'Uniting every CPI stadium anthem on one stage with all 300 Marching Forgers—from "Ignition" and 300 horns on "The Stardust Engine" to "Fifty-Two to Nothing" and the 300-horn concert debut of "Saturday Night Lights: The Crucible"!'
       },
       {
-        badge: 'Tracks 1-05 to 1-10 • Without the Leash Unleashed Live',
-        title: 'Every Muted 1987–1989 Guitar & Rock Vocal Reclaimed',
-        body: 'Four years after unsealing Without the Leash, the family plays the uncensored rock arrangements at stadium scale—pairing Cassidy\'s fearless 1987 garage-punk vocal on "Out of Time" directly with "Not Your Doll" and restoring Ryan\'s weeping solos on "Another Night" and "Shadow Dancing."'
+        badge: 'Tracks 1-07 to 1-13 • Without the Leash Unleashed Live',
+        title: 'Every Muted 1987–1989 Guitar & Fierce Female Rock Vocal Reclaimed',
+        body: 'Four years after unsealing Without the Leash, the family plays the uncensored rock arrangements at stadium scale—pairing Cassidy\'s fearless 1987 garage-punk vocal on "Out of Time" directly with her roof-shattering hard-rock belt on "Not Your Doll."'
       },
       {
-        badge: 'Tracks 1-12 to 1-14 • The Holly O\'Connell Trilogy',
+        badge: 'Tracks 1-14 to 1-16 • The Holly O\'Connell Trilogy',
         title: 'Saluting the Sister Guarding Stage Left Since Age Sixteen',
         body: 'Pointing straight over at forty-seven-year-old Holly blushing behind her Stage-Left desk, Cassidy leads 65,000 alumni through "The Contract," "Fifth Gear," and "The Iceberg: Submerged"—closing on Evan and Tyler\'s newly discovered one-instrument rhythmic unison!'
       }
@@ -106,8 +106,8 @@ const CRUCIBLE_DISC_METADATA = {
   2: {
     slug: 'disc-2-john-and-erin-empty-arenas',
     shortTitle: 'Disc 2: John & Erin & Empty Arenas',
-    shortLabel: 'Disc 2: John & Erin & 52–0',
-    eraBadge: '5:45–6:51 PM • Acts III & IV (Golden Hour)',
+    shortLabel: 'Disc 2: John & Erin & Twins',
+    eraBadge: '5:45–6:47 PM • Acts III & IV (Golden Hour)',
     accentClass: 'card-accent-cyan',
     iconClass: 'ph-duotone ph-users-four',
     headline:
@@ -120,18 +120,18 @@ const CRUCIBLE_DISC_METADATA = {
       'Cover artwork for Live at the Crucible: Commonwealth Mall (Disc 2) by The Stardust Engine — showing a blazing crimson-amber Appalachian sunset over the packed 65,000-seat Gothic stadium bowl',
     seoTitle: 'Disc 2: Commonwealth Mall | Live at the Crucible',
     seoDescription:
-      'Explore Disc 2 of Live at the Crucible (Commonwealth Mall, 14 tracks): Chain Reaction\'s 2-min Arena Vamp, all 5 John & Erin songs, Twin Frequency & Empty Arenas!',
+      'Explore Disc 2 of Live at the Crucible (Commonwealth Mall, 13 tracks): Chain Reaction\'s 2-min Arena Vamp, all 5 John & Erin songs, Twin Frequency & Empty Arenas!',
     summary:
-      'Ignites with the massive two-minute stadium drum-and-sequencer vamp of "Chain Reaction" before presenting the first-ever complete, chronological five-song live performance of Before the Distance: The Story of John & Erin two blocks from Kincaid Hall and Keystone Bridge. Charges through "Hard Reset," "Static," Evan and Tyler\'s one-instrument bass-and-drum rhythmic-unison clinic on "Twin Frequency," the blazing "CPI 52 — VDU 0" scoreboard roar of "Fifty-Two to Nothing," and Half 1\'s golden-hour closer "Empty Arenas"—where 65,000 Forgers hijack the chorus to vow they have the family\'s back forever.',
+      'Ignites with the massive two-minute stadium drum-and-sequencer vamp of "Chain Reaction" before presenting the first-ever complete, chronological five-song live performance of Before the Distance: The Story of John & Erin two blocks from Kincaid Hall and Keystone Bridge. Charges through "Hard Reset," "Static," Evan and Tyler\'s one-instrument bass-and-drum rhythmic-unison clinic on "Twin Frequency," "No Strings on the Master," "Midnight Drivers," "Steel and Synthetics," and golden-hour closer "Empty Arenas"—where 65,000 Forgers hijack the chorus to vow they have the family\'s back forever.',
     standaloneSlug: '2016-live-at-the-crucible-commonwealth-mall',
     standaloneLabel: 'Open Standalone "Commonwealth Mall" Live Album',
     companionBookUrl:
-      'https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-3-act-ii-the-orbital-crew-not-your-doll-fifty-two-to-nothing',
-    companionBookLabel: 'Read Book 6, Part 3: John & Erin, 52–0 & Sunset Halftime',
+      'https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-3-act-ii-the-orbital-crew-not-your-doll-the-story-of-john-erin',
+    companionBookLabel: 'Read Book 6, Part 3: Not Your Doll, John & Erin & Sunset Intermission',
     extendedEssay: [
-      'Disc 2 captures the second hour of Half 1 as golden Appalachian light slants low across the West Stands toward sunset. Using the band\'s beloved six-minute Extended Arena Mix blueprint from Sunset Boulevard Neon, "Chain Reaction" opens Act III with a massive two-minute building drum, bass, and sequencer vamp that has all sixty-five thousand fans clapping in unbroken unison before the first guitar chord even drops.',
+      'Disc 2 captures the golden-hour second set as warm Appalachian light slants low across the West Stands toward sunset. Using the band\'s beloved six-minute Extended Arena Mix blueprint from Sunset Boulevard Neon, "Chain Reaction" opens Act III with a massive two-minute building drum, bass, and sequencer vamp that has all sixty-five thousand fans clapping in unbroken unison before the first guitar chord even drops.',
       'Then comes a historic milestone thirty years in the making. Standing literally two blocks south of Kincaid Hall, Keystone Bridge, Commonwealth Mall, and Progress Street NE—and backed on the 120-foot curved screen by newly filmed dramatic scenes starring two young college-age actors who could pass for a nineteen-eighty-six Ryan and Cassidy—The Stardust Engine performs all five chapters of Before the Distance: The Story of John & Erin in chronological order for the first time ever ("Seconds Into Forever" → "Thunder in the Rain" → "Before the Distance" → and the live concert premieres of "Sanctuary in the Storm" and "Not Her").',
-      'Act IV turns the stadium floor into an iron foundry: "Hard Reset" and "Static" give way to identical twins Evan and Tyler Wright\'s five-minute hometown clinic on "Twin Frequency: The Rhythm Section"—where Ryan and Cassidy mute their guitar and keyboards completely so four-string bass and acoustic drums fuse into one single thunderous percussive instrument—followed by "No Strings on the Master," "Midnight Drivers," the cathartic "CPI 52 — VDU 0" scoreboard eruption of "Fifty-Two to Nothing," "Steel and Synthetics," and Half 1\'s sunset closer "Empty Arenas." Written in fear in late 1990 when Ryan and Cassidy worried the arenas were dark forever, "Empty Arenas" becomes a joyous sixty-five-thousand-voice promise from Forger Nation right before the 8:05 PM Sunset Halftime Intermission.'
+      'Act IV turns the stadium floor into an iron foundry: "Hard Reset" and "Static" give way to identical twins Evan and Tyler Wright\'s five-minute hometown clinic on "Twin Frequency: The Rhythm Section"—where Ryan and Cassidy mute their guitar and keyboards completely so four-string bass and acoustic drums fuse into one single thunderous percussive instrument—followed by "No Strings on the Master," "Midnight Drivers," "Steel and Synthetics," and golden-hour closer "Empty Arenas." Written in fear in late 1990 when Ryan and Cassidy worried the arenas were dark forever, "Empty Arenas" becomes a joyous sixty-five-thousand-voice promise from Forger Nation right before Sunset Dinner Intermission #1.'
     ],
     sessionHighlights: [
       {
@@ -145,9 +145,9 @@ const CRUCIBLE_DISC_METADATA = {
         body: 'Expanding the tight sixteenth-note kick-and-bass rhythmic unison and stop-time ensemble punches they discovered at the end of "The Iceberg: Submerged," twins Evan and Tyler take center spotlight unaccompanied halfway through "Twin Frequency."'
       },
       {
-        badge: 'Track 2-14 • 7:58 PM Golden-Hour Half 1 Finale',
+        badge: 'Track 2-13 • Golden-Hour Pre-Intermission Finale',
         title: '65,000 Forgers Turning "Empty Arenas" Into an Unbreakable Vow',
-        body: 'No longer afraid of dark venues after 1990, Ryan and Cassidy step back in awe as sixty-five thousand fans take over the chorus of "Empty Arenas" to promise they have the family\'s back forever—priming the crowd for their takeover of "Huckleberry Trail" on Disc 5!'
+        body: 'No longer afraid of dark venues after 1990, Ryan and Cassidy step back in awe as sixty-five thousand fans take over the chorus of "Empty Arenas" to promise they have the family\'s back forever—priming the crowd for their takeover of "Huckleberry Trail" on Disc 6!'
       }
     ]
   },
@@ -297,9 +297,9 @@ const CRUCIBLE_DISC_METADATA = {
   },
   6: {
     slug: 'disc-6-saturday-night-lights-operation-anvil',
-    shortTitle: 'Disc 6: Saturday Night Lights & Operation Anvil',
+    shortTitle: 'Disc 6: Progress Street & Operation Anvil',
     shortLabel: 'Disc 6: Huckleberry & Anvil',
-    eraBadge: '11:45 PM–12:43 AM • Acts XI & XII (Midnight Finale)',
+    eraBadge: '11:45 PM–12:38 AM • Acts XI & XII (Midnight Finale)',
     accentClass: 'card-accent-gold',
     iconClass: 'ph-duotone ph-fire',
     headline:
@@ -312,32 +312,32 @@ const CRUCIBLE_DISC_METADATA = {
       'Cover artwork for Live at the Crucible: Operation Anvil (Disc 6) by The Stardust Engine — showing blazing fourth-quarter floodlights, sweeping rainbow LED wristbands, 300 Marching Forgers, and midnight fireworks over the Gothic arches',
     seoTitle: 'Disc 6: Operation Anvil | Live at the Crucible',
     seoDescription:
-      'Explore Disc 6 of Live at the Crucible (Operation Anvil, 11 tracks): Huckleberry Trail, 300-horn Electric Color & The Flight Path with Crimson Node!',
+      'Explore Disc 6 of Live at the Crucible (Operation Anvil, 10 tracks): Progress Street, Huckleberry Trail, 300-horn Electric Color & The Flight Path with Crimson Node!',
     summary:
-      'Throws all four Ironstone floodlight towers on at 100% fourth-quarter daylight at 11:45 PM for the concert debut of "Saturday Night Lights: The Crucible," "Progress Street," "Route 1: Midnight Headlights," and Forger Nation\'s spontaneous 65,000-voice takeover of "Neon on the Huckleberry Trail"—sprinting across midnight through "Neon Hearts," "My Anchor Holds," "Reignition," "Where the Stars Still Burn," and two unforgettable false endings ("Last Bus Home" into Operation Anvil\'s 300-horn Stadium Rock reclamation of "Electric Color") before welcoming Charlottesville labelmates Crimson Node onto stage alongside all 300 CPI Marching Forgers for the true 69th-song concert finale, "The Flight Path."',
+      'Throws all four Ironstone floodlight towers on at 100% power at 11:45 PM for "Progress Street: Where the Fire Began," "Route 1: Midnight Headlights," and Forger Nation\'s spontaneous 65,000-voice takeover of "Neon on the Huckleberry Trail"—sprinting across midnight through "Neon Hearts," "My Anchor Holds," "Reignition: Lights Up on Progress Street," "Where the Stars Still Burn," and two unforgettable false endings ("Last Bus Home: Lights Out on Progress Street" into Operation Anvil\'s 300-horn Stadium Rock reclamation of "Electric Color") before welcoming Charlottesville labelmates Crimson Node onto stage alongside all 300 CPI Marching Forgers for the true 69th-song concert finale, "The Flight Path."',
     standaloneSlug: '2016-live-at-the-crucible-operation-anvil',
     standaloneLabel: 'Open Standalone "Operation Anvil" Live Album',
     companionBookUrl:
-      'https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-6-act-vi-neon-on-the-huckleberry-trail-saturday-night-lights',
+      'https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-6-act-vi-progress-street-neon-on-the-huckleberry-trail-my-anchor-holds',
     companionBookLabel: 'Read Book 6, Parts 6–7: Huckleberry Trail & Operation Anvil',
     extendedEssay: [
-      'At 11:45 PM inside CPI\'s own non-corporate stadium cathedral, every massive floodlight bank high atop the east and west Ironstone towers blazes back on at one hundred percent fourth-quarter power. With sixty-five thousand fans holding four fingers high in the night air, Ryan and Cassidy keep a twelve-year promise by playing 2004\'s stadium jump-around anthem "Saturday Night Lights: The Crucible" live at a concert for the very first time—sprinting straight through "Progress Street: Where the Fire Began" and "Route 1: Midnight Headlights."',
+      'At 11:45 PM inside CPI\'s own non-corporate stadium cathedral, every massive floodlight bank high atop the east and west Ironstone towers blazes back on at one hundred percent power, kicking off the midnight Blacksburg homecoming sprint directly on "Progress Street: Where the Fire Began" and "Route 1: Midnight Headlights."',
       'Then Marcus Vance hands Ryan his twelve-string electric guitar, and without a single word of introduction, Ryan chimes the opening arpeggio of "Neon on the Huckleberry Trail." Primed hours earlier when they hijacked "Empty Arenas," sixty-five thousand Blacksburg neighbors, students, and alumni—from undergrads in The Anvil to eighty-year-old Class of 1956 alumnus Santa Walt Pendleton at the Section 104 railing—drown out the stage monitors completely, prompting Ryan\'s joyous shout ("Take it, Forger Nation! It\'s yours!") as brother and sister step back and let the valley carry the chorus.',
       'Following "Neon Hearts," candlelight-gold "My Anchor Holds," "Reignition: Lights Up on Progress Street," and the sweeping midnight horizon of "Where the Stars Still Burn," Disc 6 stages two back-to-back false endings before the true 7:17 curtain call. First, Ryan flips his amplifier toggle switch down on "Last Bus Home: Lights Out on Progress Street" (False Ending #1), plunging the stadium into pitch black while all three hundred CPI Marching Forgers file silently back onto the darkened risers under their $300,000 tuition-escrow NDA ("Exercise 87-B") to reclaim "Electric Color" in thirty-tier rainbow glory. And when Cassidy shouts "Goodnight!" at the end of "Electric Color" (False Ending #2), none of the three hundred Marching Forgers pack up their horns: fourteen years after five CPI Ironheads wore UP Navy Blue and Old Gold into Charlottesville\'s Chancellery to introduce Crimson Node right after "Electric Color," Emily Miller, Courtney Evans Miller, Shiloh Brooks, Jessica Brooks, and Rachel Miller roll up the accessible stage ramp in CPI Maroon and Burnt Orange cotton tees—while out at the Front-of-House soundboard, overwhelmed producer Matt Miller cries happy tears as Dr. Sarah Miller and Holly O\'Connell kneel on either side of his wheelchair to calm him down together while retiring veteran engineer Gordy solo-pilots all sixty-four channels across Cassidy, Emily, and Courtney\'s 4:15 crowd trade-off, Shiloh and Ryan\'s 5:36 twin-lead shred, and Song #69, "The Flight Path."'
     ],
     sessionHighlights: [
       {
-        badge: 'Tracks 6-01 to 6-04 • Fourth-Quarter Floodlights & Home',
+        badge: 'Tracks 6-01 to 6-03 • Progress Street Into Huckleberry Trail',
         title: '"Take It, Forger Nation! It\'s Yours!" on Huckleberry Trail',
         body: 'In out-of-state arenas, 99% of the crowd listened politely to a song about a six-mile paved bike path. Inside The Crucible, sixty-five thousand locals claim "Neon on the Huckleberry Trail" so loudly that Ryan and Cassidy step completely off their mics.'
       },
       {
-        badge: 'Tracks 6-09 & 6-10 • Two Back-to-Back False Endings',
+        badge: 'Tracks 6-08 & 6-09 • Two Back-to-Back False Endings',
         title: '"Last Bus Home" Blackout Into 300-Horn "Electric Color"',
         body: 'After Ryan\'s toggle-switch click on "Last Bus Home" (False Ending #1), three hundred Marching Forgers unleash 77 seconds of mystery 1980s rock-and-brass thunder until 1:40—when Cassidy reveals "Electric Color" and shouts "Goodnight!" (False Ending #2).'
       },
       {
-        badge: 'Track 6-11 • The True Ending (7:17 • Song #69 of 69)',
+        badge: 'Track 6-10 • The True Ending (7:17 • Song #69 of 69)',
         title: 'Crimson Node, 300 Horns & 15-Scene Story Cinema™ on "The Flight Path"',
         body: 'When overwhelmed joy leaves Matt crying at the soundboard, Holly receives permission to join Dr. Sarah in grounding him on either side of his chair while retiring engineer Gordy solo-monitors all 64 faders across the 4:15 crowd trade-off and Shiloh & Ryan\'s 5:36 shred!'
       }
@@ -902,25 +902,25 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
     {
       album: disc1Album,
       title: 'Live at the Crucible: The Anvil Strike',
-      badge: 'Standalone Disc 1 Live Album • 14 Songs (58:19)',
+      badge: 'Standalone Disc 1 Live Album • 16 Songs (71:14)',
       accent: 'card-accent-gold',
       url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-the-anvil-strike',
       blurb:
-        '4:30 PM sunny afternoon kickoff: all 300 CPI Marching Forgers ("Ignition," "CPI Tech Triumph," "The Stardust Engine"), Without the Leash rock restorations, and the three-song tribute to Holly O\'Connell.'
+        '4:30 PM sunny afternoon kickoff: all 300 CPI Marching Forgers across a 5-song collegiate stadium blitz ("Ignition," "CPI Tech Triumph," "The Stardust Engine," "Fifty-Two to Nothing," and "Saturday Night Lights: The Crucible"), Without the Leash rock restorations, and the three-song tribute to Holly O\'Connell.'
     },
     {
       album: disc2Album,
       title: 'Live at the Crucible: Commonwealth Mall',
-      badge: 'Standalone Disc 2 Live Album • 14 Songs (65:58)',
+      badge: 'Standalone Disc 2 Live Album • 13 Songs (62:57)',
       accent: 'card-accent-cyan',
       url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall',
       blurb:
-        '5:45 PM golden hour: the two-minute "Chain Reaction" Arena Vamp, all five chapters of The Story of John & Erin in order, Evan & Tyler\'s "Twin Frequency" clinic, "Fifty-Two to Nothing," and "Empty Arenas" ahead of Sunset Dinner Intermission #1.'
+        '5:45 PM golden hour: the two-minute "Chain Reaction" Arena Vamp, all five chapters of The Story of John & Erin in order, Evan & Tyler\'s "Twin Frequency" clinic, "Midnight Drivers," "Steel and Synthetics," and "Empty Arenas" ahead of Sunset Dinner Intermission #1.'
     },
     {
       album: disc3Album,
       title: 'Live at the Crucible: Sanctuary',
-      badge: 'Standalone Disc 3 Live Album • 11 Songs (69:46)',
+      badge: 'Standalone Disc 3 Live Album • 11 Songs (69:58)',
       accent: 'card-accent-cyan',
       url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-sanctuary-moon-1',
       blurb:
@@ -938,7 +938,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
     {
       album: disc5Album,
       title: 'Live at the Crucible: Our Own Frequency',
-      badge: 'Standalone Disc 5 Live Album • 9 Songs (40:06)',
+      badge: 'Standalone Disc 5 Live Album • 9 Songs (41:03)',
       accent: 'card-accent-emerald',
       url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-our-own-frequency',
       blurb:
@@ -947,11 +947,11 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
     {
       album: disc6Album,
       title: 'Live at the Crucible: Operation Anvil',
-      badge: 'Standalone Disc 6 Live Album • 11 Songs (57:46)',
+      badge: 'Standalone Disc 6 Live Album • 10 Songs (53:09)',
       accent: 'card-accent-gold',
       url: 'https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-operation-anvil',
       blurb:
-        '11:45 PM fourth-quarter floodlights across midnight: "Saturday Night Lights," Forger Nation\'s takeover of "Neon on the Huckleberry Trail," two false endings ("Last Bus Home" & 300-horn "Electric Color"), and Crimson Node + 300 Marching Forgers on Song #69, "The Flight Path."'
+        '11:45 PM floodlights across midnight: "Progress Street: Where the Fire Began," Forger Nation\'s takeover of "Neon on the Huckleberry Trail," two false endings ("Last Bus Home" & 300-horn "Electric Color"), and Crimson Node + 300 Marching Forgers on Song #69, "The Flight Path."'
     },
     {
       album: forgersCall,
@@ -1212,10 +1212,10 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
       <div class="grid-2">
         <article class="card card-accent-gold">
           <div>
-            <div class="badge-row"><span class="badge">Disc 1 &bull; 300 Horns, Without the Leash &amp; Holly&rsquo;s Trilogy</span></div>
-            <h3>1. Three Hundred Marching Forgers &amp; Uncensored 1987–1989 Rock Restorations</h3>
+            <div class="badge-row"><span class="badge">Disc 1 &bull; 300 Horns (52–0 &amp; SNL), Without the Leash &amp; Holly</span></div>
+            <h3>1. Five-Song 300-Piece Marching Forgers Blitz &amp; Uncensored 1987–1989 Rock Restorations</h3>
             <p style="font-size: 0.91rem; color: var(--text-secondary); margin: 0;">
-              Opening at 6:00 PM with all three hundred uniformed members of the <strong>CPI Marching Forgers</strong> blasting Cassidy&rsquo;s 1985 chorus synthesizer response back to her on <em>&ldquo;The Stardust Engine&rdquo;</em> so no mixer could ever mute her call again, Disc 1 brings the uncensored <em>Without the Leash</em> arrangements home to 65,000 fans (<em>&ldquo;Same Old Song,&rdquo;</em> Cassidy&rsquo;s ferocious 1987 garage-punk <em>&ldquo;Out of Time&rdquo;</em> straight into <em>&ldquo;Not Your Doll,&rdquo;</em> <em>&ldquo;Another Night,&rdquo;</em> and <em>&ldquo;Shadow Dancing&rdquo;</em>) before closing on a three-song tribute to younger sister <strong>Holly O&rsquo;Connell</strong> (<em>&ldquo;The Contract&rdquo;</em> → <em>&ldquo;Fifth Gear&rdquo;</em> → <em>&ldquo;The Iceberg: Submerged&rdquo;</em>).
+              Opening at 4:30 PM with all three hundred uniformed members of the <strong>CPI Marching Forgers</strong> across five back-to-back stadium anthems—<em>&ldquo;Ignition,&rdquo;</em> <em>&ldquo;CPI Tech Triumph,&rdquo;</em> 300 horns answering Cassidy on <em>&ldquo;The Stardust Engine,&rdquo;</em> <code>CPI 52 &mdash; VDU 0</code> on <em>&ldquo;Fifty-Two to Nothing,&rdquo;</em> and the four-fingers-high live concert debut of <em>&ldquo;Saturday Night Lights: The Crucible&rdquo;</em>—Disc 1 unleashes <em>Without the Leash</em> (<em>&ldquo;Out of Time&rdquo;</em> straight into <em>&ldquo;Not Your Doll&rdquo;</em>) and a three-song tribute to younger sister <strong>Holly O&rsquo;Connell</strong> (<em>&ldquo;The Contract&rdquo;</em> → <em>&ldquo;Fifth Gear&rdquo;</em> → <em>&ldquo;The Iceberg: Submerged&rdquo;</em>).
             </p>
           </div>
         </article>
@@ -1232,10 +1232,10 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
 
         <article class="card card-accent-violet">
           <div>
-            <div class="badge-row"><span class="badge">Tracks 1-14, 2-09 &amp; 2-14 &bull; Twins&rsquo; Signature &amp; Half 1 Vow</span></div>
+            <div class="badge-row"><span class="badge">Tracks 1-16, 2-09 &amp; 2-13 &bull; Twins&rsquo; Signature &amp; Forger Nation&rsquo;s Vow</span></div>
             <h3>3. Evan &amp; Tyler&rsquo;s One-Instrument Rhythmic Unison &amp; Forger Nation&rsquo;s Vow on <em>&ldquo;Empty Arenas&rdquo;</em></h3>
             <p style="font-size: 0.91rem; color: var(--text-secondary); margin: 0;">
-              During the 2015 studio sessions for <em>&ldquo;The Iceberg: Submerged,&rdquo;</em> identical twins <strong>Evan</strong> and <strong>Tyler Wright</strong> discovered a razor-tight sixteenth-note kick-and-bass rhythmic unison and stop-time ensemble punch where four-string bass and acoustic drums fuse into one single massive instrument—unleashing an unaccompanied bass-and-drums clinic halfway through Disc 2&rsquo;s <em>&ldquo;Twin Frequency.&rdquo;</em> Minutes later at sunset, 65,000 Forgers hijack Half 1 closer <em>&ldquo;Empty Arenas&rdquo;</em> to promise Ryan and Cassidy they have the family&rsquo;s back forever right into the <strong>8:05 PM Sunset Halftime Intermission</strong>.
+              During the 2015 studio sessions for <em>&ldquo;The Iceberg: Submerged,&rdquo;</em> identical twins <strong>Evan</strong> and <strong>Tyler Wright</strong> discovered a razor-tight sixteenth-note kick-and-bass rhythmic unison and stop-time ensemble punch where four-string bass and acoustic drums fuse into one single massive instrument—unleashing an unaccompanied bass-and-drums clinic halfway through Disc 2&rsquo;s <em>&ldquo;Twin Frequency.&rdquo;</em> Minutes later at golden hour, 65,000 Forgers hijack Disc 2 closer <em>&ldquo;Empty Arenas&rdquo;</em> to promise Ryan and Cassidy they have the family&rsquo;s back forever right into <strong>Sunset Dinner Intermission #1</strong>.
             </p>
           </div>
         </article>
