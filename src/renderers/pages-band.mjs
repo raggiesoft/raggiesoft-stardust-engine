@@ -108,7 +108,7 @@ export function renderStardustHome(stardustAlbums) {
       </p>
       <div class="btn-row">
         <a href="https://music.raggiesoft.com/the-stardust-engine" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-          🎧 Stream All ${stardustAlbums.length} Releases (${totalTracks} Songs) in The Listening Room ↗
+          🎧 Stream All ${stardustAlbums.length} Releases (${totalTracks} Songs) in RaggieSoft Engine Room ↗
         </a>
         <a href="/emancipation-box-set" class="btn btn-gold">
           📦 Explore the 7-Disc Emancipation Box Set Dossier →
@@ -154,7 +154,7 @@ export function renderStardustHome(stardustAlbums) {
           </p>
           <div class="btn-row">
             <a href="https://music.raggiesoft.com/the-stardust-engine/2012-from-plastic-sky-to-emancipation" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-              🎧 Listen Now at The Listening Room! ↗
+              🎧 Listen Now at RaggieSoft Engine Room! ↗
             </a>
             <a href="/emancipation-box-set" class="btn btn-gold">
               🗂️ Open Full 7-Disc Box Set Dossier →
@@ -546,7 +546,7 @@ export function renderDiscographyPage(stardustAlbums) {
       <span class="eyebrow">Chronological Catalog (1987–2016) • CC BY-SA 4.0 Free Downloads</span>
       <h1 id="discog-heading">Complete Discography &amp; Curated Story Playlists</h1>
       <p class="lead">
-        All High-Quality &amp; Data-Saver audio playback, synchronized lyrics, and free <strong>CC BY-SA 4.0 MP3 downloads</strong> (both full album downloads and individual songs) are hosted in <a href="https://music.raggiesoft.com/the-stardust-engine">The Listening Room</a>.
+        All High-Quality &amp; Data-Saver audio playback, synchronized lyrics, and free <strong>CC BY-SA 4.0 MP3 downloads</strong> (both full album downloads and individual songs) are hosted in <a href="https://music.raggiesoft.com/the-stardust-engine">RaggieSoft Engine Room</a>.
       </p>
       <div class="btn-row">
         <a href="/emancipation-box-set" class="btn btn-gold">

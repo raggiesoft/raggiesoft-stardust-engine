@@ -536,7 +536,7 @@ function renderCrucibleTrackRowHtml(tr, discNum) {
                     class="btn btn-primary boxset-track-play-btn"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Listen to ${escapeHtml(tr.title || '')} (Live at the Crucible) in The Listening Room"
+                    aria-label="Listen to ${escapeHtml(tr.title || '')} (Live at the Crucible) in RaggieSoft Engine Room"
                   >
                     <i class="ph-bold ph-headphones" aria-hidden="true"></i>
                     <span>Listen Now ↗</span>
@@ -546,7 +546,7 @@ function renderCrucibleTrackRowHtml(tr, discNum) {
                     class="btn boxset-track-play-btn"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Read lyrics and stage story for ${escapeHtml(tr.title || '')} in The Listening Room"
+                    aria-label="Read lyrics and stage story for ${escapeHtml(tr.title || '')} in RaggieSoft Engine Room"
                   >
                     <i class="ph-bold ph-music-notes" aria-hidden="true"></i>
                     <span>Lyrics &amp; Story ↗</span>
@@ -715,7 +715,7 @@ function buildCrucibleNavigation({
     : CRUCIBLE_LISTENING_URL;
   const ctaButtonLabel = activeDisc
     ? `Open Disc ${activeDisc.discNum} in Listening Room!`
-    : 'Open Album at The Listening Room!';
+    : 'Open Album at RaggieSoft Engine Room!';
 
   const overviewNavSectionHtml =
     activeDisc === null
@@ -897,7 +897,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
       accent: 'card-accent-gold',
       url: CRUCIBLE_LISTENING_URL,
       blurb:
-        'An Evening with The Stardust Engine: the complete May 21, 2016 Blacksburg homecoming concert across all 6 compact discs (every CD <= 74:00) and 12 acts—linked with all six standalone disc releases via Other Versions in The Listening Room.'
+        'An Evening with The Stardust Engine: the complete May 21, 2016 Blacksburg homecoming concert across all 6 compact discs (every CD <= 74:00) and 12 acts—linked with all six standalone disc releases via Other Versions in RaggieSoft Engine Room.'
     },
     {
       album: disc1Album,
@@ -1022,7 +1022,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
                   rel="noopener noreferrer"
                 >
                   <i class="ph-bold ph-headphones" aria-hidden="true"></i>
-                  <span>Open Disc ${disc.discNum} in The Listening Room ↗</span>
+                  <span>Open Disc ${disc.discNum} in RaggieSoft Engine Room ↗</span>
                 </a>
                 <a
                   href="${escapeHtml(disc.route)}"
@@ -1068,7 +1068,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
     <div class="callout-box card-accent-cyan" role="note" aria-label="Story-World Concert Archive Notice" style="margin-top: 0; margin-bottom: 1.5rem; padding: 0.9rem 1.2rem;">
       <p style="margin: 0; font-size: 0.87rem; color: var(--text-secondary);">
         <i class="ph-duotone ph-planet" aria-hidden="true"></i>
-        <strong>Story-World Multimedia Concert Dossier:</strong> <em>The Stardust Engine</em>, <em>Commonwealth Polytechnic Institute (CPI)</em>, <em>The Crucible</em>, <em>The Marching Forgers</em>, and <em>Blue Ridge Transit</em> exist exclusively within the fictional <strong>Ocean View Archives</strong> &amp; <strong>Engine Room Records</strong> story world by Michael P. Ragsdale (there is no physical brick-and-mortar venue to visit). Experience the live concert album, complete lyrics, and companion novel chapters online right inside <a href="${CRUCIBLE_LISTENING_URL}" target="_blank" rel="noopener noreferrer"><strong>The Listening Room</strong></a>.
+        <strong>Story-World Multimedia Concert Dossier:</strong> <em>The Stardust Engine</em>, <em>Commonwealth Polytechnic Institute (CPI)</em>, <em>The Crucible</em>, <em>The Marching Forgers</em>, and <em>Blue Ridge Transit</em> exist exclusively within the fictional <strong>Ocean View Archives</strong> &amp; <strong>Engine Room Records</strong> story world by Michael P. Ragsdale (there is no physical brick-and-mortar venue to visit). Experience the live concert album, complete lyrics, and companion novel chapters online right inside <a href="${CRUCIBLE_LISTENING_URL}" target="_blank" rel="noopener noreferrer"><strong>RaggieSoft Engine Room</strong></a>.
       </p>
     </div>
 
@@ -1076,7 +1076,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
     <section id="overview" class="hero-card" aria-labelledby="crucible-hero-heading">
       <div class="boxset-hero-grid">
         <div class="boxset-hero-art-col">
-          <a href="${CRUCIBLE_LISTENING_URL}" target="_blank" rel="noopener noreferrer" aria-label="Open Live at the Crucible at The Listening Room">
+          <a href="${CRUCIBLE_LISTENING_URL}" target="_blank" rel="noopener noreferrer" aria-label="Open Live at the Crucible at RaggieSoft Engine Room">
             <img
               src="${escapeHtml(crucibleCoverUrl)}"
               alt="Live album cover artwork for Live at the Crucible by The Stardust Engine"
@@ -1116,7 +1116,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
               rel="noopener noreferrer"
             >
               <i class="ph-bold ph-headphones" aria-hidden="true"></i>
-              <span>Listen &amp; Read Lyrics at The Listening Room! (${tracks.length} Songs) ↗</span>
+              <span>Listen &amp; Read Lyrics at RaggieSoft Engine Room! (${tracks.length} Songs) ↗</span>
             </a>
             <a
               href="#disc-pages-gallery"
@@ -1276,7 +1276,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
     <section id="companion-releases" class="section-block" aria-labelledby="crucible-quartet-heading">
       <div class="section-header">
         <span class="eyebrow">The 2015–2017 Reignition &amp; 30th-Anniversary Homecoming Cycle</span>
-        <h2 id="crucible-quartet-heading">Companion Releases in The Listening Room</h2>
+        <h2 id="crucible-quartet-heading">Companion Releases in RaggieSoft Engine Room</h2>
         <p style="margin: 0; color: var(--text-secondary);">
           Explore the complete comeback and homecoming chapter surrounding May 21, 2016—from 2015&rsquo;s studio return <em>Reignition</em> and the out-of-state arena tour document <em>Reignition Live</em> to the 16-song campus archival anthology <em>The Forger&rsquo;s Call</em>.
         </p>
@@ -1312,7 +1312,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
           <div class="btn-row" style="margin-top: 0.5rem;">
             <a href="${escapeHtml(c.url)}" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
               <i class="ph-bold ph-headphones" aria-hidden="true"></i>
-              <span>Open in The Listening Room ↗</span>
+              <span>Open in RaggieSoft Engine Room ↗</span>
             </a>
           </div>
         </article>`;
@@ -1371,9 +1371,9 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
     <!-- BOTTOM CALL TO ACTION -->
     <section class="hero-card" aria-labelledby="crucible-closing-cta" style="text-align: center;">
       <span class="eyebrow">Two Front-Row Perspectives &bull; Onstage &amp; Section 104, Row A</span>
-      <h2 id="crucible-closing-cta">Listen in The Listening Room &amp; Read Both Companion Novels</h2>
+      <h2 id="crucible-closing-cta">Listen in RaggieSoft Engine Room &amp; Read Both Companion Novels</h2>
       <p class="lead" style="margin-left: auto; margin-right: auto;">
-        Stream the live recordings with synchronized sing-along lyrics in The Listening Room, then experience May 21, 2016 from both sides of the fifty-yard line: Ryan O&rsquo;Connell&rsquo;s onstage view in <em>The Stardust Engine</em> and sophomore Jordan Fuller&rsquo;s accessible front-row view in <em>The Eleventh Child</em>.
+        Stream the live recordings with synchronized sing-along lyrics in RaggieSoft Engine Room, then experience May 21, 2016 from both sides of the fifty-yard line: Ryan O&rsquo;Connell&rsquo;s onstage view in <em>The Stardust Engine</em> and sophomore Jordan Fuller&rsquo;s accessible front-row view in <em>The Eleventh Child</em>.
       </p>
       <div class="btn-row" style="justify-content: center;">
         <a
@@ -1384,7 +1384,7 @@ export function renderLiveAtTheCruciblePage(stardustAlbums) {
           rel="noopener noreferrer"
         >
           <i class="ph-bold ph-headphones" aria-hidden="true"></i>
-          <span>Open Live at the Crucible in The Listening Room! ↗</span>
+          <span>Open Live at the Crucible in RaggieSoft Engine Room! ↗</span>
         </a>
         <a
           href="https://books.raggiesoft.com/stardust-engine/book-6-reignition-live-at-the-crucible-2015-2016/chapter-1-live-at-the-crucible-may-21-2016/part-1-protocol-t-10-the-15m-lockout-operation-anvil"
@@ -1570,7 +1570,7 @@ export function renderLiveAtTheCrucibleDiscPages(stardustAlbums) {
     <div class="callout-box card-accent-cyan" role="note" aria-label="Story-World Concert Archive Notice" style="margin-top: 0; margin-bottom: 1.25rem; padding: 0.9rem 1.2rem;">
       <p style="margin: 0; font-size: 0.87rem; color: var(--text-secondary);">
         <i class="ph-duotone ph-planet" aria-hidden="true"></i>
-        <strong>Story-World Multimedia Concert Dossier:</strong> <em>The Stardust Engine</em>, <em>Commonwealth Polytechnic Institute (CPI)</em>, and <em>The Crucible</em> exist exclusively in the fictional <strong>Ocean View Archives</strong> &amp; <strong>Engine Room Records</strong> universe by Michael P. Ragsdale. Explore all ${disc.tracks.length} live songs and lyrics on Disc ${disc.discNum} online inside <a href="${escapeHtml(discStreamUrl)}" target="_blank" rel="noopener noreferrer"><strong>The Listening Room</strong></a>.
+        <strong>Story-World Multimedia Concert Dossier:</strong> <em>The Stardust Engine</em>, <em>Commonwealth Polytechnic Institute (CPI)</em>, and <em>The Crucible</em> exist exclusively in the fictional <strong>Ocean View Archives</strong> &amp; <strong>Engine Room Records</strong> universe by Michael P. Ragsdale. Explore all ${disc.tracks.length} live songs and lyrics on Disc ${disc.discNum} online inside <a href="${escapeHtml(discStreamUrl)}" target="_blank" rel="noopener noreferrer"><strong>RaggieSoft Engine Room</strong></a>.
       </p>
     </div>
 
@@ -1584,7 +1584,7 @@ export function renderLiveAtTheCrucibleDiscPages(stardustAlbums) {
     <section class="hero-card" aria-labelledby="crucible-disc-page-hero-heading">
       <div class="boxset-hero-grid">
         <div class="boxset-hero-art-col">
-          <a href="${escapeHtml(discStreamUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Open ${escapeHtml(disc.meta.shortTitle)} in The Listening Room">
+          <a href="${escapeHtml(discStreamUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Open ${escapeHtml(disc.meta.shortTitle)} in RaggieSoft Engine Room">
             <img
               src="${escapeHtml(disc.meta.coverArtUrl)}"
               alt="${escapeHtml(disc.meta.coverAlt)}"
@@ -1616,7 +1616,7 @@ export function renderLiveAtTheCrucibleDiscPages(stardustAlbums) {
               rel="noopener noreferrer"
             >
               <i class="ph-bold ph-headphones" aria-hidden="true"></i>
-              <span>Open Disc ${disc.discNum} at The Listening Room! (${disc.tracks.length} Songs) ↗</span>
+              <span>Open Disc ${disc.discNum} at RaggieSoft Engine Room! (${disc.tracks.length} Songs) ↗</span>
             </a>
             ${standaloneBtnHtml}
             ${companionBookBtnHtml}
@@ -1648,7 +1648,7 @@ export function renderLiveAtTheCrucibleDiscPages(stardustAlbums) {
         <span class="eyebrow">Disc ${disc.discNum} Track-by-Track Stage Notes &bull; ${disc.tracks.length} Songs (${escapeHtml(disc.runtimeFormatted)})</span>
         <h2 id="crucible-disc-${disc.discNum}-tracklist-heading">Complete Setlist Dossier: ${escapeHtml(disc.meta.shortTitle)}</h2>
         <p style="margin: 0; color: var(--text-secondary);">
-          Open any song below to stream live audio or read full lyrics and stage banter in The Listening Room.
+          Open any song below to stream live audio or read full lyrics and stage banter in RaggieSoft Engine Room.
         </p>
       </div>
 

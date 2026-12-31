@@ -717,12 +717,12 @@ function buildStardustSite() {
           <span class="eyebrow">The Stardust Engine • Coordinates Not Found</span>
           <h1 id="stardust-404-heading">We Could Not Find That Page</h1>
           <p class="lead">
-            The band dossier, story archive, or fleet log you followed may have moved across the Stardust Engine portal or <a href="https://music.raggiesoft.com/the-stardust-engine">The Listening Room</a>.
+            The band dossier, story archive, or fleet log you followed may have moved across the Stardust Engine portal or <a href="https://music.raggiesoft.com/the-stardust-engine">RaggieSoft Engine Room</a>.
           </p>
           <div class="btn-row">
             <a href="/" class="btn btn-primary">🚀 Stardust Engine Home</a>
             <a href="/story" class="btn btn-gold">🗂️ Browse All 64 Story Dossiers</a>
-            <a href="https://music.raggiesoft.com/the-stardust-engine" class="btn">🎧 Listen in The Listening Room</a>
+            <a href="https://music.raggiesoft.com/the-stardust-engine" class="btn">🎧 Listen in RaggieSoft Engine Room</a>
             <a href="https://books.raggiesoft.com/stardust-engine" class="btn">📚 Read Companion Novel</a>
           </div>
         </section>`

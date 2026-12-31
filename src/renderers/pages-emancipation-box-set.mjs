@@ -64,7 +64,7 @@ const DISC_DOSSIER_METADATA = {
     summary:
       'Preserves the untouched thirteen-song August 1987 debut release—from the #2 title single held out of the top spot for six weeks by the summer novelty hit "La Rumba Loca" to the keyboard-only studio cut of "Another Night," the sped-up 95-second CD cut of "Out of Time," and Track 13\'s unpromoted FM radio request phenomenon "The Stardust Engine."',
     standaloneSlug: '1987-electric-color',
-    standaloneLabel: 'Open Original 1987 Album in The Listening Room',
+    standaloneLabel: 'Open Original 1987 Album in RaggieSoft Engine Room',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-3-ignition-the-1-00-cross-license-the-apex-years-1986-1989/ignition-the-1-00-cross-license-the-apex-years-1986-1989',
     companionBookLabel: 'Read Book 1, Chapter 3: The 1987 Electric Color Sessions',
@@ -107,11 +107,11 @@ const DISC_DOSSIER_METADATA = {
       'Cover artwork for Disc 2: Neon Hearts (Original April 1989 Studio Album) by The Stardust Engine',
     seoTitle: 'Disc 2: Neon Hearts (1989) | Emancipation Box Set',
     seoDescription:
-      'Explore Disc 2 of From Plastic Sky to Emancipation: Neon Hearts restored to its pure 10-song April 1989 sequence. Stream free in The Listening Room!',
+      'Explore Disc 2 of From Plastic Sky to Emancipation: Neon Hearts restored to its pure 10-song April 1989 sequence. Stream free in RaggieSoft Engine Room!',
     summary:
       'Restores the pure ten-song album sequence that shipped in April 1989 after Apex Records abruptly canceled February\'s forced gospel-pop single ("The Promise") and ordered an entire sophomore record built from scratch in forty-two days—moving both "The Promise" reels over to Disc 5 so Neon Hearts closes once more on "After the Show."',
     standaloneSlug: '1989-neon-hearts',
-    standaloneLabel: 'Open Neon Hearts in The Listening Room',
+    standaloneLabel: 'Open Neon Hearts in RaggieSoft Engine Room',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-1-analog-heart-teenager-in-the-valley-1978-1989/chapter-4-the-promise-the-six-week-neon-hearts-rush-the-glasses-concession-1989/part-1-count-your-blessings-cydele-s-worship-six-weeks-to-build-neon-hearts-from-scratch',
     companionBookLabel: 'Read Book 1, Chapter 4: Six Weeks to Build Neon Hearts',
@@ -158,7 +158,7 @@ const DISC_DOSSIER_METADATA = {
     summary:
       'Kept permanently in print by family vote as a historical receipt: the compromised twenty-five-minute Midwest Horizon Arena set where a label mixer buried Cassidy\'s four-second chorus chime response, forced the sole live performance of "If You Walked Away," and captured twenty-five-year-old Ryan introducing Cassidy onstage as his sister in front of fifteen Midwest radio directors.',
     standaloneSlug: '1990-live-in-chicago',
-    standaloneLabel: 'Open Live in Chicago in The Listening Room',
+    standaloneLabel: 'Open Live in Chicago in RaggieSoft Engine Room',
     companionBookUrl:
       'https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-forty-five-minutes-until-doors-the-thirty-minute-leash',
     companionBookLabel: 'Read Book 2, Chapter 1: The Thirty-Minute Box in Chicago',
@@ -673,7 +673,7 @@ function renderTrackRowHtml(tr, discNum) {
                     class="btn btn-primary boxset-track-play-btn"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Listen to ${escapeHtml(tr.title || '')}${tr.version ? ` (${escapeHtml(tr.version)})` : ''} in The Listening Room"
+                    aria-label="Listen to ${escapeHtml(tr.title || '')}${tr.version ? ` (${escapeHtml(tr.version)})` : ''} in RaggieSoft Engine Room"
                   >
                     <i class="ph-bold ph-headphones" aria-hidden="true"></i>
                     <span>Listen Now ↗</span>
@@ -715,7 +715,7 @@ function buildEmancipationNavigation({
     : BOX_SET_LISTENING_URL;
   const ctaButtonLabel = activeDisc
     ? `Play Disc ${activeDisc.discNum} in Listening Room!`
-    : 'Listen Now at The Listening Room!';
+    : 'Listen Now at RaggieSoft Engine Room!';
 
   const overviewNavSectionHtml =
     activeDisc === null
@@ -993,7 +993,7 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
                   rel="noopener noreferrer"
                 >
                   <i class="ph-bold ph-play-circle" aria-hidden="true"></i>
-                  <span>Play Disc ${disc.discNum} at The Listening Room ↗</span>
+                  <span>Play Disc ${disc.discNum} at RaggieSoft Engine Room ↗</span>
                 </a>
                 <a
                   href="${escapeHtml(disc.route)}"
@@ -1039,7 +1039,7 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
     <div class="callout-box card-accent-cyan" role="note" aria-label="Story-World Audio Archive Notice" style="margin-top: 0; margin-bottom: 1.5rem; padding: 0.9rem 1.2rem;">
       <p style="margin: 0; font-size: 0.87rem; color: var(--text-secondary);">
         <i class="ph-duotone ph-planet" aria-hidden="true"></i>
-        <strong>Story-World Multimedia Dossier:</strong> <em>The Stardust Engine</em>, <em>Apex Records</em>, <em>Northern Lakes Arena</em>, and <em>Stardust Studios</em> are fictional creations within the <strong>Ocean View Archives</strong> &amp; <strong>Engine Room Records</strong> universe by Michael P. Ragsdale. Stream all ${tracks.length} real-world full-length recordings, read synchronized lyrics, and download free albums online right inside <a href="${BOX_SET_LISTENING_URL}" target="_blank" rel="noopener noreferrer"><strong>The Listening Room</strong></a>.
+        <strong>Story-World Multimedia Dossier:</strong> <em>The Stardust Engine</em>, <em>Apex Records</em>, <em>Northern Lakes Arena</em>, and <em>Stardust Studios</em> are fictional creations within the <strong>Ocean View Archives</strong> &amp; <strong>Engine Room Records</strong> universe by Michael P. Ragsdale. Stream all ${tracks.length} real-world full-length recordings, read synchronized lyrics, and download free albums online right inside <a href="${BOX_SET_LISTENING_URL}" target="_blank" rel="noopener noreferrer"><strong>RaggieSoft Engine Room</strong></a>.
       </p>
     </div>
 
@@ -1047,7 +1047,7 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
     <section id="overview" class="hero-card" aria-labelledby="emancipation-hero-heading">
       <div class="boxset-hero-grid">
         <div class="boxset-hero-art-col">
-          <a href="${BOX_SET_LISTENING_URL}" target="_blank" rel="noopener noreferrer" aria-label="Listen to From Plastic Sky to Emancipation at The Listening Room">
+          <a href="${BOX_SET_LISTENING_URL}" target="_blank" rel="noopener noreferrer" aria-label="Listen to From Plastic Sky to Emancipation at RaggieSoft Engine Room">
             <img
               src="${escapeHtml(boxSetCoverUrl)}"
               alt="Box set cover artwork for From Plastic Sky to Emancipation by The Stardust Engine"
@@ -1087,7 +1087,7 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
               rel="noopener noreferrer"
             >
               <i class="ph-bold ph-headphones" aria-hidden="true"></i>
-              <span>Listen Now at The Listening Room! (${tracks.length} Songs) ↗</span>
+              <span>Listen Now at RaggieSoft Engine Room! (${tracks.length} Songs) ↗</span>
             </a>
             <a
               href="#disc-pages-gallery"
@@ -1173,10 +1173,10 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
     <!-- ALL SEVEN SEPTEMBER 19, 2012 EMANCIPATION DAY RELEASES -->
     <section id="companion-releases" class="section-block" aria-labelledby="quartet-heading">
       <div class="section-header">
-        <span class="eyebrow">Seven Simultaneous Hiatus Releases &bull; Stream Each Bonus Disc Standalone in The Listening Room</span>
+        <span class="eyebrow">Seven Simultaneous Hiatus Releases &bull; Stream Each Bonus Disc Standalone in RaggieSoft Engine Room</span>
         <h2 id="quartet-heading">The Complete September 19, 2012 Emancipation Suite</h2>
         <p style="margin: 0; color: var(--text-secondary);">
-          Alongside the flagship 7-disc box set, Engine Room Records issued every archival bonus volume—<em>Sunset Boulevard Neon</em>, <em>Draper &amp; Progress Blueprints</em>, <em>Without the Leash</em>, and <em>Live in Minneapolis</em>—plus both 2-Disc Deluxe Editions as standalone albums so listeners can stream or collect each disc on its own and bounce effortlessly between editions using <strong>Other Versions</strong> inside The Listening Room.
+          Alongside the flagship 7-disc box set, Engine Room Records issued every archival bonus volume—<em>Sunset Boulevard Neon</em>, <em>Draper &amp; Progress Blueprints</em>, <em>Without the Leash</em>, and <em>Live in Minneapolis</em>—plus both 2-Disc Deluxe Editions as standalone albums so listeners can stream or collect each disc on its own and bounce effortlessly between editions using <strong>Other Versions</strong> inside RaggieSoft Engine Room.
         </p>
       </div>
 
@@ -1210,7 +1210,7 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
           <div class="btn-row" style="margin-top: 0.5rem;">
             <a href="${escapeHtml(c.url)}" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
               <i class="ph-bold ph-headphones" aria-hidden="true"></i>
-              <span>Listen Now at The Listening Room ↗</span>
+              <span>Listen Now at RaggieSoft Engine Room ↗</span>
             </a>
           </div>
         </article>`;
@@ -1298,7 +1298,7 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
         <span class="eyebrow">Complete Track-by-Track Archival Ledger &bull; Discs 1–7 (${tracks.length} Songs)</span>
         <h2 id="master-tracklist-heading">Complete 7-Disc Box Set Dossier &amp; Listening Guide</h2>
         <p style="margin: 0; color: var(--text-secondary);">
-          Filter by disc, open any disc&rsquo;s dedicated page via its cover artwork on the right, or search any song title, take number, remix style, or story detail below—and click <strong>Listen Now</strong> on any row to stream that exact recording with synchronized lyrics in The Listening Room.
+          Filter by disc, open any disc&rsquo;s dedicated page via its cover artwork on the right, or search any song title, take number, remix style, or story detail below—and click <strong>Listen Now</strong> on any row to stream that exact recording with synchronized lyrics in RaggieSoft Engine Room.
         </p>
       </div>
 
@@ -1342,7 +1342,7 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
     <!-- BOTTOM CALL TO ACTION -->
     <section class="hero-card" aria-labelledby="emancipation-closing-cta" style="text-align: center;">
       <span class="eyebrow">Free Streaming &amp; Synchronized Sing-Along Lyrics</span>
-      <h2 id="emancipation-closing-cta">Experience All ${tracks.length} Recordings in The Listening Room</h2>
+      <h2 id="emancipation-closing-cta">Experience All ${tracks.length} Recordings in RaggieSoft Engine Room</h2>
       <p class="lead" style="margin-left: auto; margin-right: auto;">
         Stream every disc continuously, follow word-by-word synchronized lyrics on full-screen Stage View, or switch seamlessly between the 1987 &amp; 1989 originals, the 2-Disc Deluxe Editions, <em>Live in Minneapolis</em>, and the complete 7-Disc Box Set.
       </p>
@@ -1355,7 +1355,7 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
           rel="noopener noreferrer"
         >
           <i class="ph-bold ph-headphones" aria-hidden="true"></i>
-          <span>Listen Now at The Listening Room! ↗</span>
+          <span>Listen Now at RaggieSoft Engine Room! ↗</span>
         </a>
         <a
           href="https://music.raggiesoft.com/the-stardust-engine/2012-live-in-minneapolis"
@@ -1382,7 +1382,7 @@ export function renderEmancipationBoxSetPage(stardustAlbums) {
   return renderCosmicShell({
     title: 'From Plastic Sky to Emancipation | 7-Disc Box Set Dossier',
     description:
-      'Complete 7-disc, 72-song dossier for The Stardust Engine\'s From Plastic Sky to Emancipation box set. Stream free now in The Listening Room!',
+      'Complete 7-disc, 72-song dossier for The Stardust Engine\'s From Plastic Sky to Emancipation box set. Stream free now in RaggieSoft Engine Room!',
     canonicalPath: '/emancipation-box-set',
     ogImage: boxSetOgImage,
     sidebarHtml,
@@ -1538,7 +1538,7 @@ export function renderEmancipationDiscPages(stardustAlbums) {
     <div class="callout-box card-accent-cyan" role="note" aria-label="Story-World Audio Archive Notice" style="margin-top: 0; margin-bottom: 1.25rem; padding: 0.9rem 1.2rem;">
       <p style="margin: 0; font-size: 0.87rem; color: var(--text-secondary);">
         <i class="ph-duotone ph-planet" aria-hidden="true"></i>
-        <strong>Story-World Multimedia Dossier:</strong> <em>The Stardust Engine</em>, <em>Apex Records</em>, <em>Northern Lakes Arena</em>, and <em>Stardust Studios</em> are fictional creations within the <strong>Ocean View Archives</strong> &amp; <strong>Engine Room Records</strong> universe by Michael P. Ragsdale. Stream all ${disc.tracks.length} recordings on Disc ${disc.discNum} right inside <a href="${escapeHtml(discStreamUrl)}" target="_blank" rel="noopener noreferrer"><strong>The Listening Room</strong></a>.
+        <strong>Story-World Multimedia Dossier:</strong> <em>The Stardust Engine</em>, <em>Apex Records</em>, <em>Northern Lakes Arena</em>, and <em>Stardust Studios</em> are fictional creations within the <strong>Ocean View Archives</strong> &amp; <strong>Engine Room Records</strong> universe by Michael P. Ragsdale. Stream all ${disc.tracks.length} recordings on Disc ${disc.discNum} right inside <a href="${escapeHtml(discStreamUrl)}" target="_blank" rel="noopener noreferrer"><strong>RaggieSoft Engine Room</strong></a>.
       </p>
     </div>
 
@@ -1552,7 +1552,7 @@ export function renderEmancipationDiscPages(stardustAlbums) {
     <section class="hero-card" aria-labelledby="disc-page-hero-heading">
       <div class="boxset-hero-grid">
         <div class="boxset-hero-art-col">
-          <a href="${escapeHtml(discStreamUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Play Disc ${disc.discNum}: ${escapeHtml(disc.meta.shortTitle)} in The Listening Room">
+          <a href="${escapeHtml(discStreamUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Play Disc ${disc.discNum}: ${escapeHtml(disc.meta.shortTitle)} in RaggieSoft Engine Room">
             <img
               src="${escapeHtml(disc.meta.coverArtUrl)}"
               alt="${escapeHtml(disc.meta.coverAlt)}"
@@ -1584,7 +1584,7 @@ export function renderEmancipationDiscPages(stardustAlbums) {
               rel="noopener noreferrer"
             >
               <i class="ph-bold ph-headphones" aria-hidden="true"></i>
-              <span>Play Disc ${disc.discNum} at The Listening Room! (${disc.tracks.length} Songs) ↗</span>
+              <span>Play Disc ${disc.discNum} at RaggieSoft Engine Room! (${disc.tracks.length} Songs) ↗</span>
             </a>
             ${standaloneBtnHtml}
             ${companionBookBtnHtml}
@@ -1616,7 +1616,7 @@ export function renderEmancipationDiscPages(stardustAlbums) {
         <span class="eyebrow">Disc ${disc.discNum} Track-by-Track Liner Notes &bull; ${disc.tracks.length} Songs (${escapeHtml(disc.runtimeFormatted)})</span>
         <h2 id="disc-${disc.discNum}-tracklist-heading">Complete Song Dossier: ${escapeHtml(disc.meta.shortTitle)}</h2>
         <p style="margin: 0; color: var(--text-secondary);">
-          Click <strong>Listen Now</strong> on any song below to stream that exact recording with synchronized word-by-word lyrics in The Listening Room.
+          Click <strong>Listen Now</strong> on any song below to stream that exact recording with synchronized word-by-word lyrics in RaggieSoft Engine Room.
         </p>
       </div>
 
