@@ -488,8 +488,9 @@ export function renderCosmicShell({
             return Number.isFinite(nyYr) && nyYr > 2026 ? `2026&ndash;${nyYr}` : '2026';
           })()}</span> Michael P. Ragsdale / Engine Room Records. Code licensed under the
           <a href="https://opensource.org/licenses/MIT" target="_blank" rel="noopener noreferrer">MIT License</a>.
-          Creative narrative &amp; 128kbps web audio archives licensed under
-          <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> •
+          Creative narrative, song lyrics &amp; 128 kbps MP3 Community Archives licensed under
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>;
+          320 kbps / Lossless Studio Masters &amp; Story Cinema&trade; All Rights Reserved •
           <a href="https://raggiesoft.com/about/terms">Terms &amp; Licensing</a> •
           <a href="https://raggiesoft.com/about/privacy">Privacy Policy</a> •
           <a href="https://raggiesoft.com/about/ai-disclaimer">AI &amp; Creative Process | RaggieSoft Governance</a>.

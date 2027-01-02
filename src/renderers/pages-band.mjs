@@ -275,7 +275,7 @@ export function renderStardustHome(stardustAlbums) {
           <div>
             <h3>2. Discography &amp; Playlists (/discography)</h3>
             <p style="font-size: 0.9rem; color: var(--text-secondary);">
-              Explore all ${stardustAlbums.length} albums and curated playlists (<em>The Cosmic Tidal Lock Sound™</em> and <em>Before the Distance: The Story of John &amp; Erin</em>), with direct links to stream in High Quality and download free <strong>CC BY-SA 4.0 MP3 archives</strong> on <a href="https://music.raggiesoft.com/the-stardust-engine">music.raggiesoft.com</a>.
+              Explore all ${stardustAlbums.length} albums and curated playlists (<em>The Cosmic Tidal Lock Sound™</em> and <em>Before the Distance: The Story of John &amp; Erin</em>), with free <strong>128 kbps MP3 streaming &amp; CC BY-SA 4.0 Community Edition downloads</strong> (plus 320 kbps / Apple Lossless Collector Studio Masters &amp; Story Cinema&trade;) on <a href="https://music.raggiesoft.com/the-stardust-engine">music.raggiesoft.com</a>.
             </p>
           </div>
           <div class="btn-row">
@@ -546,7 +546,7 @@ export function renderDiscographyPage(stardustAlbums) {
       <span class="eyebrow">Chronological Catalog (1987–2016) • CC BY-SA 4.0 Free Downloads</span>
       <h1 id="discog-heading">Complete Discography &amp; Curated Story Playlists</h1>
       <p class="lead">
-        All High-Quality &amp; Data-Saver audio playback, synchronized lyrics, and free <strong>CC BY-SA 4.0 MP3 downloads</strong> (both full album downloads and individual songs) are hosted in <a href="https://music.raggiesoft.com/the-stardust-engine">RaggieSoft Engine Room</a>.
+        All 128 kbps MP3 streaming, synchronized lyrics, and free <strong>CC BY-SA 4.0 128 kbps MP3 Community Edition downloads</strong> (plus optional 320 kbps / Apple Lossless Collector Studio Masters &amp; Story Cinema&trade; presentations) are hosted in <a href="https://music.raggiesoft.com/the-stardust-engine">RaggieSoft Engine Room</a>.
       </p>
       <div class="btn-row">
         <a href="/emancipation-box-set" class="btn btn-gold">
